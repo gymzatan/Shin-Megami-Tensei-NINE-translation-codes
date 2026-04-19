@@ -1,0 +1,19 @@
+LICENSE PLACEHOLDER
+
+This file is a placeholder and is not a finalized open-source license.
+
+Before publishing this repository, replace this file with the actual license
+you choose for the code and project materials in this directory.
+
+Recommended process:
+
+1. Choose the license for your own code and documentation.
+2. Confirm that every bundled third-party file may be redistributed under that
+   license arrangement, or remove those files from the repository.
+3. Keep `docs/THIRD_PARTY_NOTICES.md` consistent with the final published contents.
+
+Important:
+
+- This placeholder does not grant reuse rights by itself.
+- Original game files are not covered by this placeholder.
+- Bundled font files may require separate review before redistribution.

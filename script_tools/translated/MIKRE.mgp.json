@@ -1,0 +1,317 @@
+{
+  "common": [],
+  "script_only": [],
+  "scriptf_only": [],
+  "different": [
+    {
+      "offset": 4897,
+      "script_offset": 4897,
+      "scriptf_offset": 4897,
+      "script_text": "ミランダ\nあいつがボスだわ\n<FF><02>\nいきましょう",
+      "scriptf_text": "ムビオラ\nあいつがボスだ\n<FF><02>\nいくぞ",
+      "script_length": 41,
+      "scriptf_length": 33,
+      "script_raw": "837e83898393835f82a082a282c282aa837b835882be82edff0282a282ab82dc82b582e582a4",
+      "scriptf_raw": "838083728349838982a082a282c282aa837b835882beff0282a282ad82bc",
+      "label": "FLOOR00",
+      "length": 41,
+      "parts": [
+        {
+          "offset": 5170,
+          "length": 8,
+          "raw_hex": "837e83898393835f",
+          "bytecode_offset": 4897,
+          "bytecode_length": 7,
+          "bytecode_raw": "0107000000ffff",
+          "bytecode_kind": "speaker"
+        },
+        {
+          "offset": 5179,
+          "length": 16,
+          "raw_hex": "82a082a282c282aa837b835882be82ed",
+          "bytecode_offset": 4904,
+          "bytecode_length": 3,
+          "bytecode_raw": "020100"
+        },
+        {
+          "offset": 5196,
+          "length": 2,
+          "raw_hex": "ff02",
+          "bytecode_offset": 4969,
+          "bytecode_length": 3,
+          "bytecode_raw": "020200"
+        },
+        {
+          "offset": 5199,
+          "length": 12,
+          "raw_hex": "82a282ab82dc82b582e582a4",
+          "bytecode_offset": 4972,
+          "bytecode_length": 3,
+          "bytecode_raw": "020300"
+        }
+      ],
+      "pages": [
+        {
+          "part_start": 0,
+          "part_count": 2,
+          "marker_offset": 4907,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        },
+        {
+          "part_start": 2,
+          "part_count": 2,
+          "marker_offset": 4975,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        }
+      ],
+      "storage_jp_lines": [
+        "ミランダ",
+        "あいつがボスだわ",
+        "<FF><02>",
+        "いきましょう"
+      ],
+      "storage_line_roles": [
+        "speaker",
+        "text",
+        "text",
+        "text"
+      ],
+      "part_line_map": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "original_offset": 5170,
+      "bytecode_region_start": 4886,
+      "bytecode_region_end": 4980,
+      "scene_idx": 1,
+      "scene_entry_index": 0,
+      "speaker": "ミランダ",
+      "speaker_source": "parts",
+      "body_text": "あいつがボスだわ\n<FF><02>\nいきましょう",
+      "vm_channel": "main",
+      "vm_text_family": "main_top",
+      "vm_slot_id": 7,
+      "vm_block_label": "FLOOR00",
+      "vm_block_start": 4886,
+      "vm_block_end": 4980,
+      "script_parts": [
+        {
+          "offset": 5170,
+          "length": 8,
+          "raw_hex": "837e83898393835f",
+          "bytecode_offset": 4897,
+          "bytecode_length": 7,
+          "bytecode_raw": "0107000000ffff",
+          "bytecode_kind": "speaker"
+        },
+        {
+          "offset": 5179,
+          "length": 16,
+          "raw_hex": "82a082a282c282aa837b835882be82ed",
+          "bytecode_offset": 4904,
+          "bytecode_length": 3,
+          "bytecode_raw": "020100"
+        },
+        {
+          "offset": 5196,
+          "length": 2,
+          "raw_hex": "ff02",
+          "bytecode_offset": 4969,
+          "bytecode_length": 3,
+          "bytecode_raw": "020200"
+        },
+        {
+          "offset": 5199,
+          "length": 12,
+          "raw_hex": "82a282ab82dc82b582e582a4",
+          "bytecode_offset": 4972,
+          "bytecode_length": 3,
+          "bytecode_raw": "020300"
+        }
+      ],
+      "script_pages": [
+        {
+          "part_start": 0,
+          "part_count": 2,
+          "marker_offset": 4907,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        },
+        {
+          "part_start": 2,
+          "part_count": 2,
+          "marker_offset": 4975,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        }
+      ],
+      "script_storage_jp_lines": [
+        "ミランダ",
+        "あいつがボスだわ",
+        "<FF><02>",
+        "いきましょう"
+      ],
+      "script_storage_line_roles": [
+        "speaker",
+        "text",
+        "text",
+        "text"
+      ],
+      "script_part_line_map": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "script_original_offset": 5170,
+      "script_bytecode_region_start": 4886,
+      "script_bytecode_region_end": 4980,
+      "script_scene_idx": 1,
+      "script_scene_entry_index": 0,
+      "script_speaker": "ミランダ",
+      "script_speaker_source": "parts",
+      "script_body_text": "あいつがボスだわ\n<FF><02>\nいきましょう",
+      "script_vm_channel": "main",
+      "script_vm_text_family": "main_top",
+      "script_vm_slot_id": 7,
+      "script_vm_block_label": "FLOOR00",
+      "script_vm_block_start": 4886,
+      "script_vm_block_end": 4980,
+      "scriptf_parts": [
+        {
+          "offset": 5170,
+          "length": 8,
+          "raw_hex": "8380837283498389",
+          "bytecode_offset": 4897,
+          "bytecode_length": 7,
+          "bytecode_raw": "0108000000ffff",
+          "bytecode_kind": "speaker"
+        },
+        {
+          "offset": 5179,
+          "length": 14,
+          "raw_hex": "82a082a282c282aa837b835882be",
+          "bytecode_offset": 4904,
+          "bytecode_length": 3,
+          "bytecode_raw": "020100"
+        },
+        {
+          "offset": 5194,
+          "length": 2,
+          "raw_hex": "ff02",
+          "bytecode_offset": 4969,
+          "bytecode_length": 3,
+          "bytecode_raw": "020200"
+        },
+        {
+          "offset": 5197,
+          "length": 6,
+          "raw_hex": "82a282ad82bc",
+          "bytecode_offset": 4972,
+          "bytecode_length": 3,
+          "bytecode_raw": "020300"
+        }
+      ],
+      "scriptf_pages": [
+        {
+          "part_start": 0,
+          "part_count": 2,
+          "marker_offset": 4907,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        },
+        {
+          "part_start": 2,
+          "part_count": 2,
+          "marker_offset": 4975,
+          "marker_length": 5,
+          "marker_raw": "04000080bf",
+          "stop_opcode": 4,
+          "stop_kind": "timed_wait",
+          "wait_source": "inline_float",
+          "wait_operand_seconds": -1.0,
+          "wait_base_seconds": 10.0,
+          "wait_timer_seconds": 10.033333333333333,
+          "wait_defaulted_to_10s": true
+        }
+      ],
+      "scriptf_storage_jp_lines": [
+        "ムビオラ",
+        "あいつがボスだ",
+        "<FF><02>",
+        "いくぞ"
+      ],
+      "scriptf_storage_line_roles": [
+        "speaker",
+        "text",
+        "text",
+        "text"
+      ],
+      "scriptf_part_line_map": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scriptf_original_offset": 5170,
+      "scriptf_bytecode_region_start": 4877,
+      "scriptf_bytecode_region_end": 4980,
+      "scriptf_scene_idx": 1,
+      "scriptf_scene_entry_index": 0,
+      "scriptf_speaker": "ムビオラ",
+      "scriptf_speaker_source": "parts",
+      "scriptf_body_text": "あいつがボスだ\n<FF><02>\nいくぞ",
+      "scriptf_vm_channel": "main",
+      "scriptf_vm_text_family": "main_top",
+      "scriptf_vm_slot_id": 8,
+      "scriptf_vm_block_label": "FLOOR00",
+      "scriptf_vm_block_start": 4877,
+      "scriptf_vm_block_end": 4980,
+      "script_english": "",
+      "script_speaker_en": "",
+      "script_body_en": "",
+      "scriptf_english": "",
+      "scriptf_speaker_en": "",
+      "scriptf_body_en": ""
+    }
+  ]
+}
