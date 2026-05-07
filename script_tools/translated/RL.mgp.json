@@ -142,15 +142,6 @@
       "scriptf_vm_block_end": 4560,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -938,39 +929,7 @@
       "scriptf_vm_block_end": 4742,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「您好，<FF><01>。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「您好，<FF><01>。",
-        "接待员「请尽情感受",
-        "　　　　理念空间的世界。",
-        "接待员「是<FF><01>吧。",
-        "　　　　已确认。",
-        "接待员「请享受",
-        "　　　　理念空间的生活。",
-        "接待员「是<FF><01>吧。",
-        "　　　　承蒙惠顾。",
-        "接待员「敬请多加",
-        "　　　　留意噪声威胁。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「您好，<FF><01>。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「您好，<FF><01>。",
-        "接待员「请尽情感受",
-        "　　　　理念空间的世界。",
-        "接待员「是<FF><01>吧。",
-        "　　　　已确认。",
-        "接待员「请享受",
-        "　　　　理念空间的生活。",
-        "接待员「是<FF><01>吧。",
-        "　　　　承蒙惠顾。",
-        "接待员「敬请多加",
-        "　　　　留意噪声威胁。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 5427,
@@ -1129,13 +1088,7 @@
       "scriptf_vm_block_end": 5456,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 5627,
@@ -1279,15 +1232,6 @@
       "scriptf_vm_block_end": 5633,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -1532,17 +1476,7 @@
       "scriptf_vm_block_end": 5668,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 5724,
@@ -1851,30 +1785,6 @@
       "scriptf_vm_block_end": 5828,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "交谈",
-        "交谈",
-        "交谈",
-        "里姬",
-        "里姬",
-        "潜入"
-      ],
-      "script_part_lines": [
-        "交谈",
-        "交谈",
-        "交谈",
-        "里姬",
-        "里姬",
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "交谈",
-        "交谈",
-        "交谈",
-        "里姬",
-        "里姬",
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -2053,18 +1963,6 @@
       "scriptf_vm_block_end": 6142,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "报上姓名",
-        "不报名字"
-      ],
-      "script_part_lines": [
-        "报上姓名",
-        "不报名字"
-      ],
-      "scriptf_part_lines": [
-        "报上姓名",
-        "不报名字"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -3563,73 +3461,7 @@
       "scriptf_vm_block_end": 6265,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「无法确认身份者",
-        "　　　　管理局禁用终端。",
-        "接待员「这也是理念空间的",
-        "　　　　犯罪防治措施。",
-        "　　　　请您知悉。",
-        "接待员「您是<FF><01><FF><02>对吧",
-        "　　　　确认完毕。",
-        "接待员「关于终端机的使用",
-        "　　　　说明注意事项。",
-        "接待员「您应该也知道",
-        "　　　　理念空间内容貌和",
-        "　　　　体型变更受管制…",
-        "接待员「无法进行",
-        "　　　　伪造身份的行为。",
-        "接待员「发型和服装方面",
-        "　　　　属于许可范围",
-        "　　　　可以自由变更。",
-        "接待员「非常抱歉",
-        "　　　　为防犯罪请谅解。",
-        "接待员「此外，最近噪声",
-        "　　　　频繁发生。",
-        "接待员「万一在理念空间内",
-        "　　　　遭遇噪声的话……",
-        "接待员「请到终端避难",
-        "　　　　返回现实世界。",
-        "接待员「另外，理念空间内",
-        "　　　　遭遇事故时",
-        "　　　　精神或出现异常…",
-        "接待员「最坏会人偶化",
-        "　　　　管理局概不负责",
-        "　　　　还请您知悉。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「无法确认身份者",
-        "　　　　管理局禁用终端。",
-        "接待员「这也是理念空间的",
-        "　　　　犯罪防治措施。",
-        "　　　　请您知悉。",
-        "接待员「您是<FF><01><FF><02>对吧",
-        "　　　　确认完毕。",
-        "接待员「关于终端机的使用",
-        "　　　　说明注意事项。",
-        "接待员「您应该也知道",
-        "　　　　理念空间内容貌和",
-        "　　　　体型变更受管制…",
-        "接待员「无法进行",
-        "　　　　伪造身份的行为。",
-        "接待员「发型和服装方面",
-        "　　　　属于许可范围",
-        "　　　　可以自由变更。",
-        "接待员「非常抱歉",
-        "　　　　为防犯罪请谅解。",
-        "接待员「此外，最近噪声",
-        "　　　　频繁发生。",
-        "接待员「万一在理念空间内",
-        "　　　　遭遇噪声的话……",
-        "接待员「请到终端避难",
-        "　　　　返回现实世界。",
-        "接待员「另外，理念空间内",
-        "　　　　遭遇事故时",
-        "　　　　精神或出现异常…",
-        "接待员「最坏会人偶化",
-        "　　　　管理局概不负责",
-        "　　　　还请您知悉。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 6259,
@@ -4103,33 +3935,7 @@
       "scriptf_vm_block_end": 6500,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "提问",
-        "能量协会",
-        "噪声　　　",
-        "人偶化　　",
-        "除骇者　",
-        "导航　　　",
-        "MAG",
-        "了解",
-        "了解",
-        "了解",
-        "了解"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "提问",
-        "能量协会",
-        "噪声　　　",
-        "人偶化　　",
-        "除骇者　",
-        "导航　　　",
-        "MAG",
-        "了解",
-        "了解",
-        "了解",
-        "了解"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 6495,
@@ -8422,197 +8228,7 @@
       "scriptf_vm_block_end": 7228,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「在生体能量协会",
-        "　　　　销售导航所需的",
-        "　　　　MAG。",
-        "接待员「需要MAG的话",
-        "　　　　请在协会购买。",
-        "接待员「该协会也收购",
-        "　　　　多余的MAG",
-        "　　　　如有不需要的……",
-        "接待员「有多余MAG的人",
-        "　　　　欢迎前来利用。",
-        "接待员「MAG与魔货的",
-        "　　　　兑换率时刻变动。",
-        "接待员「使用时请注意",
-        "　　　　兑换汇率。",
-        "接待员「所谓MAG",
-        "　　　　是导航所必需的",
-        "　　　　能量来源。",
-        "接待员「MAG归零时",
-        "　　　　导航体力被消耗",
-        "　　　　最终陷入濒死……",
-        "接待员「请务必注意",
-        "　　　　MAG的余量。",
-        "接待员「另外，MAG可在",
-        "　　　　生体能量协会",
-        "　　　　购买。",
-        "接待员「万一导航死亡",
-        "　　　　可在三叶草美容院",
-        "　　　　进行复活，但……",
-        "接待员「复活另外收费",
-        "　　　　请提前知悉。",
-        "接待员「所谓噪声",
-        "　　　　是理念空间产生的",
-        "　　　　程序错误。",
-        "接待员「以具现化出现",
-        "　　　　也会伤及用户。",
-        "接待员「负责应对噪声的",
-        "　　　　是中央管理局中",
-        "　　　　称为除骇者的人。",
-        "接待员「除骇者用管理局的",
-        "　　　　特殊导航",
-        "　　　　进行噪声清除。",
-        "接待员「在虚拟空间中遭受",
-        "　　　　精神冲击时……",
-        "接待员「就此陷入昏迷的",
-        "　　　　状态称为人偶化。",
-        "接待员「即肉体虽然存活",
-        "　　　　精神已死的状态。",
-        "接待员「主要在遭受噪声",
-        "　　　　伤害时易出现……",
-        "接待员「靠除骇者的努力",
-        "　　　　已控制在极低率。",
-        "接待员「所谓除骇者，是为",
-        "　　　　维护理念空间治安",
-        "　　　　组建的管理局员。",
-        "接待员「详情请直接",
-        "　　　　向管理局咨询。",
-        "接待员「所谓导航，是为",
-        "　　　　用户准备的",
-        "　　　　导航程序的通称。",
-        "接待员「导航主要在邮件和",
-        "　　　　引导方面有作用。",
-        "接待员「除骇者的导航",
-        "　　　　以清除噪声为主",
-        "　　　　采用高耐久型号。",
-        "接待员「普通用和除骇用",
-        "　　　　维持导航都需要",
-        "　　　　MAG。",
-        "接待员「MAG耗尽的话",
-        "　　　　导航功能会受损",
-        "　　　　请注意。",
-        "接待员「为免拥挤，秋叶原",
-        "　　　　竞技场和六本木",
-        "　　　　「杰尔法雷」……",
-        "接待员「须收纳导航",
-        "　　　　请注意。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「里姬的演唱会",
-        "　　　　在新宿ALTO前",
-        "　　　　请抓紧时间。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「请务必小心",
-        "　　　　噪声。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「里姬的演唱会",
-        "　　　　在新宿ALTO前",
-        "　　　　请抓紧时间。",
-        "接待员「另外，请务必",
-        "　　　　小心噪声。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「在生体能量协会",
-        "　　　　销售导航所需的",
-        "　　　　MAG。",
-        "接待员「需要MAG的话",
-        "　　　　请在协会购买。",
-        "接待员「该协会也收购",
-        "　　　　多余的MAG",
-        "　　　　如有不需要的……",
-        "接待员「有多余MAG的人",
-        "　　　　欢迎前来利用。",
-        "接待员「MAG与魔货的",
-        "　　　　兑换率时刻变动。",
-        "接待员「使用时请注意",
-        "　　　　兑换汇率。",
-        "接待员「所谓MAG",
-        "　　　　是导航所必需的",
-        "　　　　能量来源。",
-        "接待员「MAG归零时",
-        "　　　　导航体力被消耗",
-        "　　　　最终陷入濒死……",
-        "接待员「请务必注意",
-        "　　　　MAG的余量。",
-        "接待员「另外，MAG可在",
-        "　　　　生体能量协会",
-        "　　　　购买。",
-        "接待员「万一导航死亡",
-        "　　　　可在三叶草美容院",
-        "　　　　进行复活，但……",
-        "接待员「复活另外收费",
-        "　　　　请提前知悉。",
-        "接待员「所谓噪声",
-        "　　　　是理念空间产生的",
-        "　　　　程序错误。",
-        "接待员「以具现化出现",
-        "　　　　也会伤及用户。",
-        "接待员「负责应对噪声的",
-        "　　　　是中央管理局中",
-        "　　　　称为除骇者的人。",
-        "接待员「除骇者用管理局的",
-        "　　　　特殊导航",
-        "　　　　进行噪声清除。",
-        "接待员「在虚拟空间中遭受",
-        "　　　　精神冲击时……",
-        "接待员「就此陷入昏迷的",
-        "　　　　状态称为人偶化。",
-        "接待员「即肉体虽然存活",
-        "　　　　精神已死的状态。",
-        "接待员「主要在遭受噪声",
-        "　　　　伤害时易出现……",
-        "接待员「靠除骇者的努力",
-        "　　　　已控制在极低率。",
-        "接待员「所谓除骇者，是为",
-        "　　　　维护理念空间治安",
-        "　　　　组建的管理局员。",
-        "接待员「详情请直接",
-        "　　　　向管理局咨询。",
-        "接待员「所谓导航，是为",
-        "　　　　用户准备的",
-        "　　　　导航程序的通称。",
-        "接待员「导航主要在邮件和",
-        "　　　　引导方面有作用。",
-        "接待员「除骇者的导航",
-        "　　　　以清除噪声为主",
-        "　　　　采用高耐久型号。",
-        "接待员「普通用和除骇用",
-        "　　　　维持导航都需要",
-        "　　　　MAG。",
-        "接待员「MAG耗尽的话",
-        "　　　　导航功能会受损",
-        "　　　　请注意。",
-        "接待员「为免拥挤，秋叶原",
-        "　　　　竞技场和六本木",
-        "　　　　「杰尔法雷」……",
-        "接待员「须收纳导航",
-        "　　　　请注意。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「里姬的演唱会",
-        "　　　　在新宿ALTO前",
-        "　　　　请抓紧时间。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「请务必小心",
-        "　　　　噪声。",
-        "接待员「那么，请慢慢",
-        "　　　　享受理念空间。",
-        "接待员「里姬的演唱会",
-        "　　　　在新宿ALTO前",
-        "　　　　请抓紧时间。",
-        "接待员「另外，请务必",
-        "　　　　小心噪声。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13576,
@@ -8771,13 +8387,7 @@
       "scriptf_vm_block_end": 13586,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13663,
@@ -8936,13 +8546,7 @@
       "scriptf_vm_block_end": 13673,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13792,
@@ -9185,24 +8789,6 @@
       "scriptf_vm_block_end": 13858,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "取到了",
-        "取到了",
-        "没取到",
-        "没取到"
-      ],
-      "script_part_lines": [
-        "取到了",
-        "取到了",
-        "没取到",
-        "没取到"
-      ],
-      "scriptf_part_lines": [
-        "取到了",
-        "取到了",
-        "没取到",
-        "没取到"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -9351,13 +8937,7 @@
       "scriptf_vm_block_end": 15364,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 15374,
@@ -9600,17 +9180,7 @@
       "scriptf_vm_block_end": 15410,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「马上有任务了",
-        "　　到总部来一趟。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「马上有任务了",
-        "　　到总部来一趟。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 15451,
@@ -9754,15 +9324,6 @@
       "scriptf_vm_block_end": 15443,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -10007,17 +9568,7 @@
       "scriptf_vm_block_end": 15478,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 15794,
@@ -10164,13 +9715,7 @@
       "scriptf_vm_block_end": 15821,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 15831,
@@ -10602,25 +10147,7 @@
       "scriptf_vm_block_end": 16009,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "ＣＡＬＬ",
-        "菲莉丝「改变主意了吗？",
-        "　　　　决心当除骇者",
-        "　　　　请来总部找我。",
-        "菲莉丝「中央管理局会将此",
-        "　　　　视为您的决断。",
-        "怎么办？"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "ＣＡＬＬ",
-        "菲莉丝「改变主意了吗？",
-        "　　　　决心当除骇者",
-        "　　　　请来总部找我。",
-        "菲莉丝「中央管理局会将此",
-        "　　　　视为您的决断。",
-        "怎么办？"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 15924,
@@ -10896,27 +10423,6 @@
       "scriptf_vm_block_end": 16009,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "前往",
-        "前往",
-        "不去",
-        "不去",
-        "不去"
-      ],
-      "script_part_lines": [
-        "前往",
-        "前往",
-        "不去",
-        "不去",
-        "不去"
-      ],
-      "scriptf_part_lines": [
-        "前往",
-        "前往",
-        "不去",
-        "不去",
-        "不去"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -11674,39 +11180,7 @@
       "scriptf_vm_block_end": 16223,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "菲莉丝「那我在这里等您。",
-        "菲莉丝「考虑了很久呢。",
-        "　　　　不过您终究还是",
-        "　　　　做出决断，很好。",
-        "菲莉丝「那我在这里等您。",
-        "菲莉丝「真是遗憾。",
-        "　　　　不过命运",
-        "　　　　是无处可逃的。",
-        "菲莉丝「您似乎还在犹豫。",
-        "菲莉丝「这也难怪。",
-        "　　　　但坦然面对现实",
-        "　　　　您会好受许多的。",
-        "菲莉丝「还是早下决心",
-        "　　　　为好。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "菲莉丝「那我在这里等您。",
-        "菲莉丝「考虑了很久呢。",
-        "　　　　不过您终究还是",
-        "　　　　做出决断，很好。",
-        "菲莉丝「那我在这里等您。",
-        "菲莉丝「真是遗憾。",
-        "　　　　不过命运",
-        "　　　　是无处可逃的。",
-        "菲莉丝「您似乎还在犹豫。",
-        "菲莉丝「这也难怪。",
-        "　　　　但坦然面对现实",
-        "　　　　您会好受许多的。",
-        "菲莉丝「还是早下决心",
-        "　　　　为好。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 16254,
@@ -11850,15 +11324,6 @@
       "scriptf_vm_block_end": 16246,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -12103,17 +11568,7 @@
       "scriptf_vm_block_end": 16281,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17360,
@@ -12260,13 +11715,7 @@
       "scriptf_vm_block_end": 17365,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17464,
@@ -12443,15 +11892,7 @@
       "scriptf_vm_block_end": 17460,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "移动",
-        "碰头地点"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "移动",
-        "碰头地点"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17491,
@@ -12610,13 +12051,7 @@
       "scriptf_vm_block_end": 17506,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "碰头地点"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "碰头地点"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17684,
@@ -12775,13 +12210,7 @@
       "scriptf_vm_block_end": 17687,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18034,
@@ -12940,13 +12369,7 @@
       "scriptf_vm_block_end": 18045,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "碰头地点"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "碰头地点"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18221,
@@ -13105,13 +12528,7 @@
       "scriptf_vm_block_end": 18211,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教支部"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教支部"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18583,
@@ -13270,13 +12687,7 @@
       "scriptf_vm_block_end": 18558,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "终端室"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "终端室"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 22199,
@@ -13435,13 +12846,7 @@
       "scriptf_vm_block_end": 22178,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教支部"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教支部"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 24329,
@@ -13600,13 +13005,7 @@
       "scriptf_vm_block_end": 24299,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27057,
@@ -13765,13 +13164,7 @@
       "scriptf_vm_block_end": 26941,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "真东京"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "真东京"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27239,
@@ -14014,19 +13407,7 @@
       "scriptf_vm_block_end": 27111,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "移动",
-        "办公区",
-        "工厂地带",
-        "住宅区"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "移动",
-        "办公区",
-        "工厂地带",
-        "住宅区"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27303,
@@ -14185,13 +13566,7 @@
       "scriptf_vm_block_end": 27175,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "工厂地带"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "工厂地带"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27381,
@@ -14401,17 +13776,7 @@
       "scriptf_vm_block_end": 27300,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "移动",
-        "办公区",
-        "住宅区"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "移动",
-        "办公区",
-        "住宅区"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27458,
@@ -14570,13 +13935,7 @@
       "scriptf_vm_block_end": 27373,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "办公区"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "办公区"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27541,
@@ -14786,17 +14145,7 @@
       "scriptf_vm_block_end": 27469,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "移动",
-        "工厂地带",
-        "住宅区"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "移动",
-        "工厂地带",
-        "住宅区"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27630,
@@ -14955,13 +14304,7 @@
       "scriptf_vm_block_end": 27554,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "住宅区"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "住宅区"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 27762,
@@ -15120,13 +14463,7 @@
       "scriptf_vm_block_end": 27704,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28380,
@@ -15270,15 +14607,6 @@
       "scriptf_vm_block_end": 28311,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -15523,17 +14851,7 @@
       "scriptf_vm_block_end": 28346,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28453,
@@ -15688,13 +15006,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "真东京"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "真东京"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28464,
@@ -15849,13 +15161,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "真东京"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "真东京"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 32031,
@@ -16014,13 +15320,7 @@
       "scriptf_vm_block_end": 32135,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 32310,
@@ -16263,24 +15563,6 @@
       "scriptf_vm_block_end": 32482,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "否定",
-        "否定",
-        "肯定",
-        "肯定"
-      ],
-      "script_part_lines": [
-        "否定",
-        "否定",
-        "肯定",
-        "肯定"
-      ],
-      "scriptf_part_lines": [
-        "否定",
-        "否定",
-        "肯定",
-        "肯定"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -16426,15 +15708,6 @@
       "scriptf_vm_block_end": 32894,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -16679,17 +15952,7 @@
       "scriptf_vm_block_end": 32929,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 34876,
@@ -16848,13 +16111,7 @@
       "scriptf_vm_block_end": 34937,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 35741,
@@ -17031,18 +16288,6 @@
       "scriptf_vm_block_end": 35770,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
-      "script_part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
-      "scriptf_part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17188,15 +16433,6 @@
       "scriptf_vm_block_end": 35857,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17342,15 +16578,6 @@
       "scriptf_vm_block_end": 35939,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17511,13 +16738,7 @@
       "scriptf_vm_block_end": 38871,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 39349,
@@ -17661,15 +16882,6 @@
       "scriptf_vm_block_end": 39328,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17830,13 +17042,7 @@
       "scriptf_vm_block_end": 41001,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 42350,
@@ -17995,13 +17201,7 @@
       "scriptf_vm_block_end": 42344,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 42623,
@@ -18178,18 +17378,6 @@
       "scriptf_vm_block_end": 42583,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
-      "script_part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
-      "scriptf_part_lines": [
-        "去秋叶原",
-        "去六本木"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -18335,15 +17523,6 @@
       "scriptf_vm_block_end": 42670,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -18489,15 +17668,6 @@
       "scriptf_vm_block_end": 42763,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -18658,13 +17828,7 @@
       "scriptf_vm_block_end": 43947,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 44601,
@@ -18808,15 +17972,6 @@
       "scriptf_vm_block_end": 44457,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -19061,17 +18216,7 @@
       "scriptf_vm_block_end": 44492,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 46277,
@@ -19230,13 +18375,7 @@
       "scriptf_vm_block_end": 46144,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 46539,
@@ -19440,18 +18579,6 @@
       "scriptf_vm_block_end": 46418,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入",
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入",
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入",
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -19696,17 +18823,7 @@
       "scriptf_vm_block_end": 46453,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 47196,
@@ -19865,13 +18982,7 @@
       "scriptf_vm_block_end": 47081,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 50176,
@@ -20030,13 +19141,7 @@
       "scriptf_vm_block_end": 49939,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "龙宫城"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "龙宫城"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 50608,
@@ -20726,35 +19831,7 @@
       "scriptf_vm_block_end": 50382,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "【菲莉丝】　",
-        "　　找到你们了　",
-        "　【菲莉丝】　",
-        "　　如果不在海上　　",
-        "　　那就只剩海里了",
-        "　【菲莉丝】　",
-        "　　没想到这种设施　　",
-        "　　居然还保留着…　　",
-        "　【菲莉丝】　",
-        "　　不过这也是最后了　",
-        "　【菲莉丝】　",
-        "　　再见了，各位"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "【菲莉丝】　",
-        "　　找到你们了　",
-        "　【菲莉丝】　",
-        "　　如果不在海上　　",
-        "　　那就只剩海里了",
-        "　【菲莉丝】　",
-        "　　没想到这种设施　　",
-        "　　居然还保留着…　　",
-        "　【菲莉丝】　",
-        "　　不过这也是最后了　",
-        "　【菲莉丝】　",
-        "　　再见了，各位"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 52089,
@@ -20913,13 +19990,7 @@
       "scriptf_vm_block_end": 51802,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 52767,
@@ -21063,15 +20134,6 @@
       "scriptf_vm_block_end": 52467,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -21316,17 +20378,7 @@
       "scriptf_vm_block_end": 52502,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 54607,
@@ -21470,15 +20522,6 @@
       "scriptf_vm_block_end": 54341,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -21723,17 +20766,7 @@
       "scriptf_vm_block_end": 54376,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 55302,
@@ -21892,13 +20925,7 @@
       "scriptf_vm_block_end": 55057,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 56500,
@@ -22057,13 +21084,7 @@
       "scriptf_vm_block_end": 56280,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 56974,
@@ -22222,13 +21243,7 @@
       "scriptf_vm_block_end": 56764,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 57008,
@@ -22438,15 +21453,7 @@
       "scriptf_vm_block_end": 56777,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "内藤「鼓的头部数据出了。",
-        "内藤「请看显示器。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "内藤「鼓的头部数据出了。",
-        "内藤「请看显示器。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 58180,
@@ -22607,13 +21614,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 58335,
@@ -22757,15 +21758,6 @@
       "scriptf_vm_block_end": 58064,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -23010,17 +22002,7 @@
       "scriptf_vm_block_end": 58099,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 59145,
@@ -23179,13 +22161,7 @@
       "scriptf_vm_block_end": 58880,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 60192,
@@ -23346,13 +22322,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "盖亚教设施"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "盖亚教设施"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 60581,
@@ -23589,21 +22559,6 @@
       "scriptf_vm_block_end": 60381,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
-      "script_part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -23848,17 +22803,7 @@
       "scriptf_vm_block_end": 60433,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 62207,
@@ -24017,13 +22962,7 @@
       "scriptf_vm_block_end": 61843,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 62678,
@@ -24184,13 +23123,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 63351,
@@ -24367,18 +23300,6 @@
       "scriptf_vm_block_end": 62873,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "回得去",
-        "回不去"
-      ],
-      "script_part_lines": [
-        "回得去",
-        "回不去"
-      ],
-      "scriptf_part_lines": [
-        "回得去",
-        "回不去"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -24524,15 +23445,6 @@
       "scriptf_vm_block_end": 63298,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -24693,13 +23605,7 @@
       "scriptf_vm_block_end": 66377,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 67303,
@@ -24858,13 +23764,7 @@
       "scriptf_vm_block_end": 66893,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 68499,
@@ -25023,13 +23923,7 @@
       "scriptf_vm_block_end": 68146,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "画廊多佩尔的地下仓库"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 68958,
@@ -25266,21 +24160,6 @@
       "scriptf_vm_block_end": 68787,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
-      "script_part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "去",
-        "不去",
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -25525,17 +24404,7 @@
       "scriptf_vm_block_end": 68839,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 70941,
@@ -25694,13 +24563,7 @@
       "scriptf_vm_block_end": 70487,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 71054,
@@ -25840,13 +24703,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 71490,
@@ -26005,13 +24862,7 @@
       "scriptf_vm_block_end": 70899,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 71606,
@@ -26151,13 +25002,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 72002,
@@ -26318,13 +25163,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 72115,
@@ -26464,13 +25303,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 72551,
@@ -26629,13 +25462,7 @@
       "scriptf_vm_block_end": 71817,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 72667,
@@ -26775,13 +25602,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 73063,
@@ -26940,13 +25761,7 @@
       "scriptf_vm_block_end": 72323,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 73161,
@@ -27086,13 +25901,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 73597,
@@ -27251,13 +26060,7 @@
       "scriptf_vm_block_end": 72735,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 73703,
@@ -27397,13 +26200,7 @@
       "speaker_en": "",
       "body_en": "",
       "script_english": "",
-      "script_part_lines": [
-        "视野开阔的地方"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "视野开阔的地方"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 74098,
@@ -27550,13 +26347,7 @@
       "scriptf_vm_block_end": 73239,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 74421,
@@ -27700,15 +26491,6 @@
       "scriptf_vm_block_end": 73549,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -27953,17 +26735,7 @@
       "scriptf_vm_block_end": 73584,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 75727,
@@ -28110,13 +26882,7 @@
       "scriptf_vm_block_end": 74856,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 76072,
@@ -28260,15 +27026,6 @@
       "scriptf_vm_block_end": 75188,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -28513,17 +27270,7 @@
       "scriptf_vm_block_end": 75223,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 77042,
@@ -28670,13 +27417,7 @@
       "scriptf_vm_block_end": 76169,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 77370,
@@ -28835,13 +27576,7 @@
       "scriptf_vm_block_end": 76507,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 77470,
@@ -28985,15 +27720,6 @@
       "scriptf_vm_block_end": 76584,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -29238,17 +27964,7 @@
       "scriptf_vm_block_end": 76619,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 78922,
@@ -29395,13 +28111,7 @@
       "scriptf_vm_block_end": 78043,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 79289,
@@ -29548,13 +28258,7 @@
       "scriptf_vm_block_end": 78389,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 79304,
@@ -29893,21 +28597,7 @@
       "scriptf_vm_block_end": 78442,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「醒了吗，<FF><02>。",
-        "鼓「有任务。",
-        "　　请尽快前往管理局",
-        "　　司令室报到。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「醒了吗，<FF><02>。",
-        "鼓「有任务。",
-        "　　请尽快前往管理局",
-        "　　司令室报到。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 79399,
@@ -30051,15 +28741,6 @@
       "scriptf_vm_block_end": 78486,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -30304,17 +28985,7 @@
       "scriptf_vm_block_end": 78521,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 80987,
@@ -30461,13 +29132,7 @@
       "scriptf_vm_block_end": 80113,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 81204,
@@ -30611,15 +29276,6 @@
       "scriptf_vm_block_end": 80305,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -30864,17 +29520,7 @@
       "scriptf_vm_block_end": 80340,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 82128,
@@ -31033,13 +29679,7 @@
       "scriptf_vm_block_end": 81246,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 82377,
@@ -31186,13 +29826,7 @@
       "scriptf_vm_block_end": 81449,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 82392,
@@ -31561,21 +30195,7 @@
       "scriptf_vm_block_end": 81503,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「<FF><02>，昨晚睡得好吗？",
-        "鼓「有件事要告诉你。",
-        "鼓「请立刻前往",
-        "　　管理局司令室报到。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「<FF><02>，昨晚睡得好吗？",
-        "鼓「有件事要告诉你。",
-        "鼓「请立刻前往",
-        "　　管理局司令室报到。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 82477,
@@ -31719,15 +30339,6 @@
       "scriptf_vm_block_end": 81536,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -31972,17 +30583,7 @@
       "scriptf_vm_block_end": 81571,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 83435,
@@ -32129,13 +30730,7 @@
       "scriptf_vm_block_end": 82507,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 83548,
@@ -32279,15 +30874,6 @@
       "scriptf_vm_block_end": 82607,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -32532,17 +31118,7 @@
       "scriptf_vm_block_end": 82642,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 84102,
@@ -32689,13 +31265,7 @@
       "scriptf_vm_block_end": 83190,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 84350,
@@ -32839,15 +31409,6 @@
       "scriptf_vm_block_end": 83389,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -33092,17 +31653,7 @@
       "scriptf_vm_block_end": 83424,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 85438,
@@ -33261,13 +31812,7 @@
       "scriptf_vm_block_end": 84465,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 85613,
@@ -33411,15 +31956,6 @@
       "scriptf_vm_block_end": 84626,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -33664,17 +32200,7 @@
       "scriptf_vm_block_end": 84661,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 86235,
@@ -33821,13 +32347,7 @@
       "scriptf_vm_block_end": 85261,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "家"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "家"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 86250,
@@ -34133,19 +32653,7 @@
       "scriptf_vm_block_end": 85311,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「<FF><02>，火速前往",
-        "　　司令室集合。",
-        "鼓「有重要的事情。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "ＣＡＬＬ",
-        "鼓「<FF><02>，火速前往",
-        "　　司令室集合。",
-        "鼓「有重要的事情。"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 86342,
@@ -34289,15 +32797,6 @@
       "scriptf_vm_block_end": 85355,
       "english": "",
       "body_en": "",
-      "part_lines": [
-        "潜入"
-      ],
-      "script_part_lines": [
-        "潜入"
-      ],
-      "scriptf_part_lines": [
-        "潜入"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -34542,17 +33041,7 @@
       "scriptf_vm_block_end": 85390,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "接待员「欢迎使用。",
-        "接待员「请慢慢",
-        "　　　　享受理念空间。"
-      ]
+      "scriptf_english": ""
     }
   ],
   "script_only": [
@@ -40374,15 +38863,7 @@
       "script_english": "",
       "scriptf_english": "",
       "script_body_en": "",
-      "scriptf_body_en": "",
-      "script_part_lines": [
-        "赞成原木　　　　　",
-        "反对原木"
-      ],
-      "scriptf_part_lines": [
-        "赞成菫　　　　　　",
-        "反对菫"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 17902,

@@ -6,8 +6,7 @@ from typing import Dict, Iterable, List, Optional, Set, Tuple
 
 
 SCRIPT_DIR = Path(__file__).parent
-CACHE_DIR = SCRIPT_DIR / "cache"
-CANONICAL_TRANSLATION_CACHE = CACHE_DIR / "translation_cache.json"
+CANONICAL_TRANSLATION_CACHE = SCRIPT_DIR / "translation_cache.json"
 TRANSLATED_DIR = SCRIPT_DIR / "translated"
 _EXACT_TRANSLATED_BLOCK_TEXTS: Optional[Dict[str, Dict[int, Set[str]]]] = None
 JP_HARD_BLOCK_END = tuple("。！？?!…」』】）》")
@@ -150,27 +149,27 @@ def iter_script_block_pairs(data: dict) -> Iterable[tuple[int, str, str]]:
         for entry in data.get(cat, []):
             offset = entry.get("offset")
             jp = entry.get("text")
-            en = entry.get("english")
+            cn = entry.get("english")
             if not isinstance(offset, int) or isinstance(offset, bool):
                 continue
             if not isinstance(jp, str) or not jp:
                 continue
-            yield offset, jp, str(en or "")
+            yield offset, jp, str(cn or "")
 
     for entry in data.get("different", []):
         offset = entry.get("offset")
         if not isinstance(offset, int) or isinstance(offset, bool):
             continue
 
-        for jp_key, cn_key in (
+        for jp_key, en_key in (
             ("script_text", "script_english"),
             ("scriptf_text", "scriptf_english"),
         ):
             jp = entry.get(jp_key)
-            en = entry.get(cn_key)
+            cn = entry.get(en_key)
             if not isinstance(jp, str) or not jp:
                 continue
-            yield offset, jp, str(en or "")
+            yield offset, jp, str(cn or "")
 
 
 def _is_jp_name_char(ch: str) -> bool:
@@ -213,40 +212,40 @@ def is_speaker_marker_line(text: str) -> bool:
 def _split_entry_units(
     offset: int,
     jp: str,
-    en: str,
+    cn: str,
     parts: object,
 ) -> List[Tuple[int, str, str, bool]]:
     lines = jp.splitlines()
     if len(lines) <= 1:
-        return [(offset, jp, en, is_speaker_marker_line(jp))]
+        return [(offset, jp, cn, is_speaker_marker_line(jp))]
 
     if not isinstance(parts, list) or len(parts) != len(lines):
-        return [(offset, jp, en, False)]
+        return [(offset, jp, cn, False)]
 
     part_offsets: List[int] = []
     for part in parts:
         if not isinstance(part, dict):
-            return [(offset, jp, en, False)]
+            return [(offset, jp, cn, False)]
         part_offset = part.get("offset")
         if not isinstance(part_offset, int) or isinstance(part_offset, bool):
-            return [(offset, jp, en, False)]
+            return [(offset, jp, cn, False)]
         part_offsets.append(part_offset)
 
     last_line = lines[-1].strip()
     if not is_speaker_marker_line(last_line):
-        return [(offset, jp, en, False)]
+        return [(offset, jp, cn, False)]
 
     body_jp = "\n".join(lines[:-1]).strip()
     speaker_jp = last_line
     if not body_jp:
-        return [(part_offsets[-1], speaker_jp, en.strip(), True)]
+        return [(part_offsets[-1], speaker_jp, cn.strip(), True)]
 
-    cn_lines = en.splitlines()
-    if len(cn_lines) == len(lines):
-        body_en = "\n".join(cn_lines[:-1]).strip()
-        speaker_en = cn_lines[-1].strip()
+    en_lines = cn.splitlines()
+    if len(en_lines) == len(lines):
+        body_en = "\n".join(en_lines[:-1]).strip()
+        speaker_en = en_lines[-1].strip()
     else:
-        body_en = en
+        body_en = cn
         speaker_en = ""
 
     return [
@@ -260,12 +259,12 @@ def iter_structured_script_units(data: dict) -> Iterable[tuple[int, str, str, bo
         for entry in data.get(cat, []):
             offset = entry.get("offset")
             jp = entry.get("text")
-            en = entry.get("english")
+            cn = entry.get("english")
             if not isinstance(offset, int) or isinstance(offset, bool):
                 continue
             if not isinstance(jp, str) or not jp:
                 continue
-            yield from _split_entry_units(offset, jp, str(en or ""), entry.get("parts"))
+            yield from _split_entry_units(offset, jp, str(cn or ""), entry.get("parts"))
 
     for entry in data.get("different", []):
         offset = entry.get("offset")
@@ -273,15 +272,15 @@ def iter_structured_script_units(data: dict) -> Iterable[tuple[int, str, str, bo
             continue
 
         parts = entry.get("parts")
-        for jp_key, cn_key in (
+        for jp_key, en_key in (
             ("script_text", "script_english"),
             ("scriptf_text", "scriptf_english"),
         ):
             jp = entry.get(jp_key)
-            en = entry.get(cn_key)
+            cn = entry.get(en_key)
             if not isinstance(jp, str) or not jp:
                 continue
-            yield from _split_entry_units(offset, jp, str(en or ""), parts)
+            yield from _split_entry_units(offset, jp, str(cn or ""), parts)
 
 
 def _last_nonempty_line(text: str) -> str:
@@ -304,7 +303,7 @@ def _jp_visible_len(text: str) -> int:
     return len(text.replace(" ", "").replace("　", ""))
 
 
-def _cn_visible_len(text: str) -> int:
+def _en_visible_len(text: str) -> int:
     return len(text.replace(" ", "").replace("　", ""))
 
 
@@ -343,7 +342,7 @@ def _find_cache_break_after_punct(line: str, limit: int = CN_CACHE_LINE_LIMIT) -
 
     before_or_at_limit = [
         split_at for split_at in split_positions
-        if _cn_visible_len(line[:split_at]) <= limit
+        if _en_visible_len(line[:split_at]) <= limit
     ]
     if before_or_at_limit:
         return before_or_at_limit[-1]
@@ -351,19 +350,19 @@ def _find_cache_break_after_punct(line: str, limit: int = CN_CACHE_LINE_LIMIT) -
     return split_positions[0]
 
 
-def normalize_cache_cn_linebreaks(jp: str, en: str) -> str:
-    if not isinstance(jp, str) or not isinstance(en, str) or not en:
-        return en
+def normalize_cache_en_linebreaks(jp: str, cn: str) -> str:
+    if not isinstance(jp, str) or not isinstance(cn, str) or not cn:
+        return cn
 
-    while "……" in en:
-        en = en.replace("……", "…")
+    while "……" in cn:
+        cn = cn.replace("……", "…")
 
     jp_breaks = jp.count("\n")
-    cn_breaks = en.count("\n")
-    if jp_breaks <= cn_breaks:
-        return en
+    en_breaks = cn.count("\n")
+    if jp_breaks <= en_breaks:
+        return cn
 
-    lines = en.splitlines()
+    lines = cn.splitlines()
     target_line_count = jp_breaks + 1
 
     while len(lines) < target_line_count:
@@ -373,7 +372,7 @@ def normalize_cache_cn_linebreaks(jp: str, en: str) -> str:
             if changed:
                 next_lines.append(line)
                 continue
-            if _cn_visible_len(line) <= CN_CACHE_LINE_LIMIT:
+            if _en_visible_len(line) <= CN_CACHE_LINE_LIMIT:
                 next_lines.append(line)
                 continue
             split_at = _find_cache_break_after_punct(line)
@@ -495,17 +494,17 @@ def sort_cache_entries(entries: Iterable[dict]) -> List[dict]:
         if not isinstance(raw_entry, dict):
             continue
         jp = raw_entry.get("jp")
-        en = raw_entry.get("en")
-        if not isinstance(jp, str) or not isinstance(en, str):
+        cn = raw_entry.get("en")
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
-        en = normalize_cache_cn_linebreaks(jp, en)
+        cn = normalize_cache_en_linebreaks(jp, cn)
         refs = filter_exact_translated_block_refs(jp, normalize_cache_refs(raw_entry.get("refs")))
         if not refs:
             continue
         normalized.append(
             {
                 "jp": jp,
-                "en": en,
+                "en": cn,
                 "refs": refs,
                 **_copy_cache_record_extras(raw_entry),
             }
@@ -525,7 +524,7 @@ def load_canonical_cache_records() -> Dict[str, dict]:
     if isinstance(data, dict) and isinstance(data.get("entries"), list):
         raw_entries = data["entries"]
     elif isinstance(data, dict):
-        raw_entries = [{"jp": jp, "en": en, "refs": []} for jp, en in data.items()]
+        raw_entries = [{"jp": jp, "en": cn, "refs": []} for jp, cn in data.items()]
     else:
         raw_entries = []
 
@@ -533,8 +532,8 @@ def load_canonical_cache_records() -> Dict[str, dict]:
         if not isinstance(raw_entry, dict):
             continue
         jp = raw_entry.get("jp")
-        en = raw_entry.get("en")
-        if not isinstance(jp, str) or not isinstance(en, str):
+        cn = raw_entry.get("en")
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
 
         refs = normalize_cache_refs(raw_entry.get("refs"))
@@ -542,7 +541,7 @@ def load_canonical_cache_records() -> Dict[str, dict]:
         if existing is None:
             records[jp] = {
                 "jp": jp,
-                "en": en,
+                "en": cn,
                 "refs": refs,
                 **_copy_cache_record_extras(raw_entry),
             }
@@ -550,7 +549,7 @@ def load_canonical_cache_records() -> Dict[str, dict]:
 
         existing["refs"] = normalize_cache_refs([*existing.get("refs", []), *refs])
         if not existing.get("en"):
-            existing["en"] = en
+            existing["en"] = cn
         _merge_cache_record_extras(existing, raw_entry)
 
     return records
@@ -577,8 +576,8 @@ def build_canonical_cache_records_from_translated() -> Dict[str, dict]:
         except Exception:
             continue
 
-        for offset, jp, en in iter_grouped_script_block_pairs(data):
-            if not jp or not en:
+        for offset, jp, cn in iter_grouped_script_block_pairs(data):
+            if not jp or not cn:
                 continue
             ref = make_cache_ref(path.name, offset)
             if ref is None:
@@ -588,7 +587,7 @@ def build_canonical_cache_records_from_translated() -> Dict[str, dict]:
             if record is None:
                 records[jp] = {
                     "jp": jp,
-                    "en": en,
+                    "en": cn,
                     "refs": [ref],
                 }
                 continue
@@ -597,7 +596,7 @@ def build_canonical_cache_records_from_translated() -> Dict[str, dict]:
             refs.append(ref)
             record["refs"] = normalize_cache_refs(refs)
             if not record.get("en"):
-                record["en"] = en
+                record["en"] = cn
 
     for record in records.values():
         record["refs"] = normalize_cache_refs(record.get("refs"))
@@ -632,8 +631,8 @@ def save_canonical_cache(
     current = load_canonical_cache_records()
     next_records: Dict[str, dict] = {}
 
-    for jp, en in cache.items():
-        if not isinstance(jp, str) or not isinstance(en, str):
+    for jp, cn in cache.items():
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
 
         refs = refs_by_jp.get(jp) if refs_by_jp is not None else current.get(jp, {}).get("refs", [])
@@ -642,7 +641,7 @@ def save_canonical_cache(
             continue
         next_records[jp] = {
             "jp": jp,
-            "en": en,
+            "en": cn,
             "refs": refs,
             **_copy_cache_record_extras(current.get(jp, {})),
         }

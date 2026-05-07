@@ -8,8 +8,8 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 
 SCRIPT_DIR = Path(__file__).parent
-DEFAULT_TRANSLATED_DIR = SCRIPT_DIR / "translated"
 CACHE_DIR = SCRIPT_DIR / "cache"
+DEFAULT_TRANSLATED_DIR = SCRIPT_DIR / "translated"
 DEFAULT_CANONICAL_CACHE = CACHE_DIR / "translation_cache.json"
 DEFAULT_EVE_CACHE = CACHE_DIR / "EVE_cache.json"
 DEFAULT_RL_CACHE = CACHE_DIR / "RL_cache.json"
@@ -62,23 +62,23 @@ def _load_existing_index(
 
     unique_by_side_jp: Dict[Tuple[str, str], dict] = {}
     for key, records in unique_by_side_jp_candidates.items():
-        cn_values = {
+        en_values = {
             str(record.get("en") or "")
             for record in records
             if isinstance(record, dict) and str(record.get("en") or "")
         }
-        if len(cn_values) != 1:
+        if len(en_values) != 1:
             continue
         unique_by_side_jp[key] = records[0]
 
     unique_by_jp: Dict[str, dict] = {}
     for jp, records in unique_by_jp_candidates.items():
-        cn_values = {
+        en_values = {
             str(record.get("en") or "")
             for record in records
             if isinstance(record, dict) and str(record.get("en") or "")
         }
-        if len(cn_values) != 1:
+        if len(en_values) != 1:
             continue
         unique_by_jp[jp] = records[0]
 
@@ -99,18 +99,27 @@ def _copy_key(item: dict, key: str, *, side: str, diff: bool) -> object:
         return item.get(f"{side}_{key}", item.get(key))
     if side == "common":
         return item.get(key)
-    return item.get(key)
+    return item.get(f"{side}_{key}", item.get(key))
 
 
-def _copy_cn(item: dict, *, side: str, diff: bool) -> str:
+def _copy_en(item: dict, *, side: str, diff: bool) -> str:
     if diff:
         return str(item.get(f"{side}_english") or "")
+    if side in {"script", "scriptf"}:
+        return str(item.get(f"{side}_english", item.get("english")) or "")
     return str(item.get("english") or "")
 
 
 def _make_entry(item: dict, *, file_name: str, category: str, side: str, diff: bool) -> Optional[dict]:
-    text_key = f"{side}_text" if diff else ("text" if category != "different" else f"{side}_text")
-    offset_key = f"{side}_offset" if diff else "offset"
+    if diff:
+        text_key = f"{side}_text"
+        offset_key = f"{side}_offset"
+    elif category == "common" and side in {"script", "scriptf"}:
+        text_key = f"{side}_text" if f"{side}_text" in item else "text"
+        offset_key = f"{side}_offset" if f"{side}_offset" in item else "offset"
+    else:
+        text_key = "text"
+        offset_key = "offset"
     jp = item.get(text_key)
     offset = item.get(offset_key, item.get("offset"))
     if not isinstance(offset, int) or isinstance(offset, bool):
@@ -124,7 +133,7 @@ def _make_entry(item: dict, *, file_name: str, category: str, side: str, diff: b
         "side": side,
         "offset": int(offset),
         "jp": jp,
-        "en": _copy_cn(item, side=side, diff=diff),
+        "en": _copy_en(item, side=side, diff=diff),
         "speaker_en": "",
         "body_en": "",
     }
@@ -170,10 +179,13 @@ def _iter_cache_entries(json_path: Path) -> Iterable[Tuple[str, dict]]:
         for item in data.get(category, []):
             if not isinstance(item, dict):
                 continue
-            side = "common" if category == "common" else ("script" if category == "script_only" else "scriptf")
-            entry = _make_entry(item, file_name=json_path.name, category=category, side=side, diff=False)
-            if isinstance(entry, dict):
-                results.append((_entry_target(json_path.name), entry))
+            sides = ("common", "script", "scriptf") if category == "common" else (
+                ("script",) if category == "script_only" else ("scriptf",)
+            )
+            for side in sides:
+                entry = _make_entry(item, file_name=json_path.name, category=category, side=side, diff=False)
+                if isinstance(entry, dict):
+                    results.append((_entry_target(json_path.name), entry))
 
     for item in data.get("different", []):
         if not isinstance(item, dict):
@@ -241,16 +253,16 @@ def _normalize_speaker_fields(entries: List[dict]) -> None:
         if not isinstance(entry, dict):
             continue
         speaker = str(entry.get("speaker") or "").strip()
-        en = str(entry.get("en") or "")
+        cn = str(entry.get("en") or "")
         body_text = str(entry.get("body_text") or "")
         jp = str(entry.get("jp") or "")
         if not speaker:
             continue
         if body_text:
-            if jp.startswith(speaker + "\n") and "\n" in en:
-                speaker_candidates.setdefault(speaker, set()).add(en.split("\n", 1)[0])
+            if jp.startswith(speaker + "\n") and "\n" in cn:
+                speaker_candidates.setdefault(speaker, set()).add(cn.split("\n", 1)[0])
         elif jp.strip() == speaker:
-            speaker_candidates.setdefault(speaker, set()).add(en.strip())
+            speaker_candidates.setdefault(speaker, set()).add(cn.strip())
 
     speaker_map: Dict[str, str] = {}
     for speaker, values in speaker_candidates.items():
@@ -262,10 +274,10 @@ def _normalize_speaker_fields(entries: List[dict]) -> None:
         if not isinstance(entry, dict):
             continue
         speaker = str(entry.get("speaker") or "").strip()
-        en = str(entry.get("en") or "")
+        cn = str(entry.get("en") or "")
         body_text = str(entry.get("body_text") or "")
         jp = str(entry.get("jp") or "")
-        if not speaker or not en:
+        if not speaker or not cn:
             continue
 
         speaker_en = str(entry.get("speaker_en") or "")
@@ -273,23 +285,23 @@ def _normalize_speaker_fields(entries: List[dict]) -> None:
 
         if not speaker_en:
             body_line_count = len(body_text.splitlines()) if body_text else 0
-            cn_line_count = len(en.splitlines()) if en else 0
+            en_line_count = len(cn.splitlines()) if cn else 0
             if (
                 body_text
                 and jp.startswith(speaker + "\n")
-                and "\n" in en
-                and cn_line_count == body_line_count + 1
+                and "\n" in cn
+                and en_line_count == body_line_count + 1
             ):
-                speaker_en = en.split("\n", 1)[0]
+                speaker_en = cn.split("\n", 1)[0]
             else:
                 speaker_en = speaker_map.get(speaker, "")
 
         if body_text:
             if not body_en:
-                if speaker_en and en.startswith(speaker_en + "\n"):
-                    body_en = en[len(speaker_en) + 1:]
+                if speaker_en and cn.startswith(speaker_en + "\n"):
+                    body_en = cn[len(speaker_en) + 1:]
                 else:
-                    body_en = en
+                    body_en = cn
         else:
             body_en = ""
 
@@ -297,13 +309,13 @@ def _normalize_speaker_fields(entries: List[dict]) -> None:
 
         speaker_source = str(entry.get("speaker_source") or "")
         if speaker_source == "inherited":
-            en = body_en
+            cn = body_en
         elif speaker_en:
-            en = speaker_en + ("\n" + body_en if body_en else "")
+            cn = speaker_en + ("\n" + body_en if body_en else "")
         elif body_en:
-            en = body_en
+            cn = body_en
 
-        entry["en"] = en
+        entry["en"] = cn
         entry["speaker_en"] = speaker_en
         entry["body_en"] = body_en
 
@@ -319,12 +331,12 @@ def _write_cache(path: Path, entries: List[dict]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="从 fresh 提取结果重建 cache 结构底座")
     parser.add_argument("--translated-dir", type=Path, default=DEFAULT_TRANSLATED_DIR)
-    parser.add_argument("--existing-canonical-cache", type=Path, default=DEFAULT_CANONICAL_CACHE)
-    parser.add_argument("--existing-eve-cache", type=Path, default=DEFAULT_EVE_CACHE)
-    parser.add_argument("--existing-rl-cache", type=Path, default=DEFAULT_RL_CACHE)
-    parser.add_argument("--canonical-cache", type=Path, default=DEFAULT_CANONICAL_CACHE)
-    parser.add_argument("--eve-cache", type=Path, default=DEFAULT_EVE_CACHE)
-    parser.add_argument("--rl-cache", type=Path, default=DEFAULT_RL_CACHE)
+    parser.add_argument("--existing-canonical", type=Path, default=DEFAULT_CANONICAL_CACHE)
+    parser.add_argument("--existing-eve", type=Path, default=DEFAULT_EVE_CACHE)
+    parser.add_argument("--existing-rl", type=Path, default=DEFAULT_RL_CACHE)
+    parser.add_argument("--canonical", type=Path, default=DEFAULT_CANONICAL_CACHE)
+    parser.add_argument("--eve", type=Path, default=DEFAULT_EVE_CACHE)
+    parser.add_argument("--rl", type=Path, default=DEFAULT_RL_CACHE)
     args = parser.parse_args()
 
     json_files = _collect_json_files(args.translated_dir)
@@ -332,9 +344,9 @@ def main() -> None:
         raise SystemExit(f"没有可处理的提取 JSON: {args.translated_dir}")
 
     existing_indexes = {
-        "canonical": _load_existing_index(args.existing_canonical_cache),
-        "eve": _load_existing_index(args.existing_eve_cache),
-        "rl": _load_existing_index(args.existing_rl_cache),
+        "canonical": _load_existing_index(args.existing_canonical),
+        "eve": _load_existing_index(args.existing_eve),
+        "rl": _load_existing_index(args.existing_rl),
     }
     grouped_entries: Dict[str, List[dict]] = {
         "canonical": [],
@@ -359,19 +371,19 @@ def main() -> None:
     for entries in grouped_entries.values():
         _normalize_speaker_fields(entries)
 
-    _write_cache(args.canonical_cache, grouped_entries["canonical"])
-    _write_cache(args.eve_cache, grouped_entries["eve"])
-    _write_cache(args.rl_cache, grouped_entries["rl"])
+    _write_cache(args.canonical, grouped_entries["canonical"])
+    _write_cache(args.eve, grouped_entries["eve"])
+    _write_cache(args.rl, grouped_entries["rl"])
 
     print("从 fresh 提取结果重建 cache")
     for target, path in (
-        ("canonical", args.canonical_cache),
-        ("eve", args.eve_cache),
-        ("rl", args.rl_cache),
+        ("canonical", args.canonical),
+        ("eve", args.eve),
+        ("rl", args.rl),
     ):
         print(
             f"  {path.name}: 条目 {len(grouped_entries[target])}, "
-            f"沿用现有中文 {carried_counts[target]}"
+            f"沿用现有英文 {carried_counts[target]}"
         )
 
 

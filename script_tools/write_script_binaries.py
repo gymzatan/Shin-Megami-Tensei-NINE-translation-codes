@@ -404,6 +404,7 @@ def merge_original_control_tokens(
             and int(value) == 0xFF
             and next_kind == "ctrl"
             and 0x01 <= int(next_value) <= 0x0B
+            and int(next_value) != 0x07
         )
 
     def _layout_stream(
@@ -679,7 +680,7 @@ def iter_side_entries(
     own_cat = "scriptf_only" if is_scriptf else "script_only"
     payloads: List[Dict[str, object]] = []
 
-    def add_payload(item: dict, *, diff: bool, base_owner: str, shared_common: bool = False) -> None:
+    def add_payload(item: dict, *, diff: bool, base_owner: str, category: str, shared_common: bool = False) -> None:
         def side_value(key: str, *, allow_base_fallback: bool = True) -> object:
             side_key = f"{side}_{key}"
             if side_key in item:
@@ -693,9 +694,9 @@ def iter_side_entries(
         side_speaker_en_key = f"{side}_speaker_en"
         side_body_en_key = f"{side}_body_en"
         if shared_common:
-            english_value = str(item.get("english") or "")
-            speaker_en_value = str(item.get("speaker_en") or "")
-            body_en_value = str(item.get("body_en") or "")
+            english_value = str(item.get(side_english_key) or item.get("english") or "")
+            speaker_en_value = str(item.get(side_speaker_en_key) or item.get("speaker_en") or "")
+            body_en_value = str(item.get(side_body_en_key) or item.get("body_en") or "")
         else:
             english_key = side_english_key if side_english_key in item else "english"
             english_value = str(item.get(english_key) or "")
@@ -725,6 +726,7 @@ def iter_side_entries(
             "speaker": side_value("speaker"),
             "speaker_source": side_value("speaker_source"),
             "body_text": side_value("body_text"),
+            "category": category,
         }
         if include_empty or payload["english"]:
             payloads.append(payload)
@@ -736,12 +738,13 @@ def iter_side_entries(
                     item,
                     diff=False,
                     base_owner="script" if cat == "common" else side,
+                    category=cat,
                     shared_common=(cat == "common"),
                 )
 
     for item in json_data.get("different", []):
         if isinstance(item, dict):
-            add_payload(item, diff=True, base_owner="script")
+            add_payload(item, diff=True, base_owner="script", category="different")
 
     return payloads
 
@@ -1297,7 +1300,7 @@ def infer_implicit_layout_rewrite(
         total_required_speakers += speaker_visible_capacity
 
     if total_required_speakers > 0 and len(translated_visible_lines) < total_required_speakers:
-        return None, None, "中文行数少于必需的 speaker 槽位，无法隐式重排"
+        return None, None, "英文行数少于必需的 speaker 槽位，无法隐式重排"
 
     if len(translated_visible_lines) <= 0:
         return None, None, ""
@@ -1336,7 +1339,7 @@ def infer_implicit_layout_rewrite(
         if insert_template_index is None:
             insert_template_index = fallback_insert_template_index
         if insert_template_index is None:
-            return None, None, "中文行数超出原始页面容量，且不存在可复用的无 speaker 页面模板，无法隐式重排"
+            return None, None, "英文行数超出原始页面容量，且不存在可复用的无 speaker 页面模板，无法隐式重排"
         insert_page_capacity = int(body_capacities[insert_template_index])
         extra_body_lines = len(body_lines) - total_body_capacity
         extra_page_count = (int(extra_body_lines) + int(insert_page_capacity) - 1) // int(insert_page_capacity)
@@ -1445,7 +1448,7 @@ def infer_implicit_layout_rewrite(
 
     plan = _search_layout(0, 0, 0, 0)
     if plan is None:
-        return None, None, "中文行无法按页面模板分配，无法隐式重排"
+        return None, None, "英文行无法按页面模板分配，无法隐式重排"
 
     translated_payloads: List[str] = []
     target_page_specs: List[Dict[str, object]] = []
@@ -1503,7 +1506,7 @@ def infer_implicit_layout_rewrite(
         body_cursor += int(body_count)
 
     if speaker_cursor != total_required_speakers or body_cursor != len(body_lines):
-        return None, None, "中文行分配后仍有残留，无法隐式重排"
+        return None, None, "英文行分配后仍有残留，无法隐式重排"
 
     target_pages, error = normalize_target_pages(
         target_page_specs,
@@ -1594,7 +1597,7 @@ def _seed_residue_replacements_from_part_lines(
         replacements[int(local_idx)] = encoded
 
 
-def patch_mgp_event_local_idx(
+def patch_mgp_event_local_idx_v2(
     scene_nested: bytearray,
     scene_abs_start: int,
     part: dict,
@@ -1618,6 +1621,19 @@ def patch_mgp_event_local_idx(
     if rel_offset < 0 or rel_offset + int(bytecode_length) > len(scene_nested):
         return False
 
+    raw_hex = str(part.get("bytecode_raw") or "")
+    if raw_hex:
+        try:
+            expected_raw = bytes.fromhex(raw_hex)
+        except ValueError:
+            return False
+        if bytes(scene_nested[rel_offset:rel_offset + len(expected_raw)]) != expected_raw:
+            return False
+
+    decoded_length = opcode_length(bytes(scene_nested), rel_offset, len(scene_nested))
+    if decoded_length != int(bytecode_length):
+        return False
+
     opcode = scene_nested[rel_offset]
     if opcode == 0x01 and int(bytecode_length) >= 7:
         struct.pack_into("<H", scene_nested, rel_offset + 3, new_local_idx)
@@ -1626,6 +1642,25 @@ def patch_mgp_event_local_idx(
         struct.pack_into("<H", scene_nested, rel_offset + 1, new_local_idx)
         return True
     return False
+
+
+def _collect_part_bytecode_starts(
+    entries: Sequence[Dict[str, object]],
+    *,
+    scene_abs_start: int,
+) -> Set[int]:
+    starts: Set[int] = set()
+    for payload in entries:
+        parts = payload.get("parts")
+        if not isinstance(parts, list):
+            continue
+        for part in parts:
+            if not isinstance(part, dict):
+                continue
+            bytecode_offset = part.get("bytecode_offset")
+            if isinstance(bytecode_offset, int) and not isinstance(bytecode_offset, bool):
+                starts.add(int(bytecode_offset) - int(scene_abs_start))
+    return starts
 
 
 def _build_local_text_block(records: Sequence[bytes], *, file_name: str, offset: Optional[int] = None) -> bytes:
@@ -1988,7 +2023,7 @@ def _plan_layout_rewrite_slices(
             if body_target_templates is None or len(body_target_templates) != body_target_count:
                 fail(
                     file_name,
-                    f"第 {page_idx + 1} 页无法为中文正文选择合法模板",
+                    f"第 {page_idx + 1} 页无法为英文正文选择合法模板",
                     offset=payload.get("offset"),
                 )
         else:
@@ -2625,7 +2660,7 @@ def _rewrite_scene_code(
     return bytes(new_code), relocated_labels
 
 
-def _rewrite_single_scene_nested(
+def _rewrite_single_scene_nested_v2(
     *,
     scene,
     entries: Sequence[Dict[str, object]],
@@ -2643,8 +2678,8 @@ def _rewrite_single_scene_nested(
     for payload in entries:
         # Skip entries with no JP text (empty side of "different" entries)
         jp_text = str(payload.get("text") or "").strip()
-        cn_text = str(payload.get("english") or "").strip()
-        if not jp_text and not cn_text:
+        en_text = str(payload.get("english") or "").strip()
+        if not jp_text and not en_text:
             continue
         parts = ensure_parts(payload)
         if not parts:
@@ -2765,16 +2800,31 @@ def _rewrite_single_scene_nested(
                 patch_tasks.append((dict(part), int(assigned_local_idx)))
 
     source_code = bytearray(scene.code)
-    reachable_event_starts = {
-        int(offset) for offset in _collect_reachable_event_starts_for_rewrite(scene)
-    }
+    reachable_event_spans: List[Tuple[int, int]] = []
+    for event_start in _collect_reachable_event_starts_for_rewrite(scene):
+        event = decode_opcode_event(scene, int(event_start))
+        if event is None or event.length <= 0:
+            continue
+        reachable_event_spans.append((int(event_start), int(event_start) + int(event.length)))
     for part, new_local_idx in patch_tasks:
         bytecode_offset = part.get("bytecode_offset")
-        if isinstance(bytecode_offset, int) and not isinstance(bytecode_offset, bool):
+        bytecode_length = part.get("bytecode_length")
+        if (
+            isinstance(bytecode_offset, int)
+            and not isinstance(bytecode_offset, bool)
+            and isinstance(bytecode_length, int)
+            and not isinstance(bytecode_length, bool)
+            and int(bytecode_length) > 0
+        ):
             rel_offset = int(bytecode_offset) - int(scene_abs_start)
-            if int(rel_offset) not in reachable_event_starts:
+            rel_end = rel_offset + int(bytecode_length)
+            overlaps_reachable = any(
+                start != rel_offset and rel_offset < end and rel_end > start
+                for start, end in reachable_event_spans
+            )
+            if overlaps_reachable:
                 continue
-        if not patch_mgp_event_local_idx(source_code, scene_abs_start, part, new_local_idx):
+        if not patch_mgp_event_local_idx_v2(source_code, scene_abs_start, part, new_local_idx):
             pass  # Clone repoint inside rewrite slice — already handled by layout rewrite
 
     rewritten_code, relocated_labels = _rewrite_scene_code(
@@ -2879,6 +2929,9 @@ def apply_exact_mgs(
         )
 
         replacements: Dict[int, bytes] = {}
+        clone_records: List[bytes] = []
+        clone_aliases: Dict[Tuple[int, bytes], int] = {}
+        patch_tasks: List[Tuple[dict, int]] = []
         applied = 0
 
         for payload in filtered_entries:
@@ -2921,69 +2974,40 @@ def apply_exact_mgs(
                 entry_prefix,
                 entry_suffix,
             )
-            if isinstance(preferred_part_lines, list) and len(preferred_part_lines) == len(indices):
+            explicit_part_lines = isinstance(preferred_part_lines, list) and len(preferred_part_lines) == len(indices)
+            if explicit_part_lines:
                 raw_lines = [str(line or "") for line in preferred_part_lines]
             else:
-                raw_lines = _collapse_mgs_placeholder_prefix_lines(
-                    split_mgs_text_to_lines(english)
-                )
-                raw_lines = legacy_normalize_mgs_candidate_lines(orig_text, raw_lines, entry_orig_lines)
+                raw_lines = split_mgs_text_to_lines(english)
+                if len(raw_lines) != len(indices):
+                    fail(
+                        backup_path.name,
+                        "MGS 源行数与原始 slot 数不一致: "
+                        f"{len(raw_lines)} -> {len(indices)}; "
+                        f"raw_lines={raw_lines!r}; original_slots={entry_orig_lines!r}",
+                        offset=offset,
+                    )
 
             entry_tokens: List[List[Tuple[str, object]]]
             raw_direct_compatible = len(raw_lines) == len(indices)
-            if raw_direct_compatible:
+            if raw_direct_compatible and not explicit_part_lines:
                 for raw_line, original_line in zip(raw_lines, entry_orig_lines):
                     raw_signature = _control_signature(raw_line)
                     original_signature = _control_signature(original_line)
                     if raw_signature != original_signature:
-                        raw_direct_compatible = False
-                        break
-            if raw_direct_compatible:
-                entry_tokens = [tokenize_line(line) for line in raw_lines]
-            else:
-                lines = _collapse_mgs_placeholder_prefix_lines(
-                    [legacy_strip_control_markup(line) for line in raw_lines]
-                )
-                lines = [line for line in lines if not is_nonvisible_storage_line(line)]
-                lines = legacy_normalize_mgs_candidate_lines(orig_text, lines, entry_orig_lines)
-
-                expanded_lines: Optional[List[str]] = None
-                if not lines and all(is_nonvisible_storage_line(line) for line in entry_orig_lines):
-                    expanded_lines = list(entry_orig_lines)
-                elif lines and len(lines) != len(indices):
-                    expanded_lines = expand_visible_lines_to_parts(
-                        payload,
-                        parts,
-                        lines,
-                        entry_orig_lines,
-                    )
-                    if expanded_lines is None:
-                        expanded_lines = expand_single_repeated_visible_line_to_parts(
-                            lines,
-                            entry_orig_lines,
-                        )
-                elif len(lines) == len(indices):
-                    expanded_lines = list(lines)
-
-                if expanded_lines is not None:
-                    entry_tokens = [tokenize_line(line) for line in expanded_lines]
-                else:
-                    lines_tokens = [tokenize_line(line) for line in lines]
-                    success, entry_tokens, error = legacy_reflow_mgs_tokens(
-                        lines_tokens,
-                        len(indices),
-                        entry_orig_lines,
-                    )
-                    if not success:
                         fail(
                             backup_path.name,
-                            error or "MGS重排失败",
+                            "MGS 非显式 part_lines 的控制码布局不一致: "
+                            f"{raw_signature!r} -> {original_signature!r}; "
+                            f"raw_line={raw_line!r}; original_slot={original_line!r}",
                             offset=offset,
                         )
+            entry_tokens = [tokenize_line(line) for line in raw_lines]
 
             entry_tokens = merge_original_control_tokens(
                 "\n".join(entry_orig_lines),
                 entry_tokens,
+                preserve_visible_placeholder_positions=isinstance(preferred_part_lines, list),
             )
 
             try:
@@ -2997,23 +3021,78 @@ def apply_exact_mgs(
                 orig_ff += backup_data[entry["offset"]:entry["end"]].count(0xFF)
             new_ff = sum(chunk.count(0xFF) for chunk in encoded_entries)
             if orig_ff != new_ff:
-                fail(backup_path.name, "控制码数量变化", offset=offset)
+                fail(
+                    backup_path.name,
+                    f"控制码数量变化: {orig_ff} -> {new_ff}; "
+                    f"raw_lines={raw_lines!r}; encoded={[chunk.hex() for chunk in encoded_entries]!r}",
+                    offset=offset,
+                )
 
-            # 共享 text record 去重：同一 slot 只写第一次（first-write-wins）
-            # 游戏二进制中同一 text record 可被多个 bytecode 引用，只需写一次
-            for idx, encoded in zip(indices, encoded_entries):
-                if idx not in replacements:
-                    replacements[idx] = encoded
+            part_refs = parts if len(parts) == len(indices) else [{} for _ in indices]
+            for part, idx, encoded in zip(part_refs, indices, encoded_entries):
+                assigned_idx = clone_aliases.get((int(idx), encoded))
+                if assigned_idx is None:
+                    existing_encoded = replacements.get(int(idx))
+                    if existing_encoded is None or existing_encoded == encoded:
+                        replacements[int(idx)] = encoded
+                        assigned_idx = int(idx)
+                    else:
+                        assigned_idx = len(scene.local_texts) + len(clone_records)
+                        clone_records.append(encoded)
+                    clone_aliases[(int(idx), encoded)] = int(assigned_idx)
+                if int(assigned_idx) != int(idx):
+                    patch_tasks.append((dict(part), int(assigned_idx)))
             applied += 1
+
+        source_code = bytearray(scene.code)
+        scene_abs_start = int(scene.scene_start) + int(scene.nested_offset)
+        reachable_event_spans: List[Tuple[int, int]] = []
+        known_part_starts = _collect_part_bytecode_starts(filtered_entries, scene_abs_start=scene_abs_start)
+        for event_start in _collect_reachable_event_starts_for_rewrite(scene):
+            event = decode_opcode_event(scene, int(event_start))
+            if event is None or event.length <= 0:
+                continue
+            reachable_event_spans.append((int(event_start), int(event_start) + int(event.length)))
+        for part, new_local_idx in patch_tasks:
+            bytecode_offset = part.get("bytecode_offset")
+            bytecode_length = part.get("bytecode_length")
+            if (
+                isinstance(bytecode_offset, int)
+                and not isinstance(bytecode_offset, bool)
+                and isinstance(bytecode_length, int)
+                and not isinstance(bytecode_length, bool)
+                and int(bytecode_length) > 0
+            ):
+                rel_offset = int(bytecode_offset) - int(scene_abs_start)
+                rel_end = rel_offset + int(bytecode_length)
+                overlaps_reachable = any(
+                    start != rel_offset and rel_offset < end and rel_end > start
+                    for start, end in reachable_event_spans
+                )
+                overlaps_part_start = any(
+                    start != rel_offset and rel_offset < start < rel_end
+                    for start in known_part_starts
+                )
+                if overlaps_reachable or overlaps_part_start:
+                    continue
+            if not patch_mgp_event_local_idx_v2(source_code, scene_abs_start, part, new_local_idx):
+                fail(
+                    backup_path.name,
+                    "MGS clone repoint failed bytecode validation",
+                    offset=part.get("bytecode_offset") if isinstance(part.get("bytecode_offset"), int) else None,
+                )
 
         records: List[bytes] = []
         for idx, record in enumerate(scene.local_texts):
             records.append(replacements.get(idx, bytes(record.raw)))
+        records.extend(clone_records)
         new_text_block = _build_local_text_block(records, file_name=backup_path.name)
         child_block = scene.nested[scene.child_table_start:scene.target_label_table_start]
         target_block = scene.nested[scene.target_label_table_start:]
+        prefix = bytearray(backup_data[:scene.text_start])
+        prefix[:scene.code_end] = source_code
         rebuilt = bytearray()
-        rebuilt.extend(backup_data[:scene.text_start])
+        rebuilt.extend(prefix)
         rebuilt.extend(new_text_block)
         rebuilt.extend(child_block)
         rebuilt.extend(target_block)
@@ -3030,10 +3109,10 @@ def apply_exact_mgs(
         if len(reparsed) != 1:
             fail(backup_path.name, "MGS重建后scene解析失败")
         reparsed_scene = reparsed[0]
-        if len(reparsed_scene.local_texts) != len(scene.local_texts):
+        if len(reparsed_scene.local_texts) != len(records):
             fail(
                 backup_path.name,
-                f"MGS重建后local_text数量变化: {len(scene.local_texts)} -> {len(reparsed_scene.local_texts)}",
+                f"MGS重建后local_text数量不符合预期: {len(records)} -> {len(reparsed_scene.local_texts)}",
             )
         for idx, (old_record, new_record) in enumerate(zip(scene.local_texts, reparsed_scene.local_texts)):
             old_visible = legacy_mgs_raw_chunk_has_vm_visible_text(bytes(old_record.raw))
@@ -3086,7 +3165,7 @@ def apply_exact_mgp(
         scene_entries = entries_by_scene.get(int(scene.scene_idx), [])
         if scene_entries:
             try:
-                rebuilt_nested = _rewrite_single_scene_nested(
+                rebuilt_nested = _rewrite_single_scene_nested_v2(
                     scene=scene,
                     entries=scene_entries,
                     char_map=char_map,
@@ -3121,7 +3200,7 @@ def apply_exact_mgp(
     return bytes(rebuilt), len(entries)
 
 
-def apply_json_to_script_exact(
+def apply_json_to_script_v2(
     backup_path: Path,
     json_data: dict,
     char_map: Dict[str, bytes],
@@ -3140,7 +3219,7 @@ def apply_json_to_script_exact(
     fail(backup_path.name, "不支持的脚本类型")
 
 
-def apply_all_scripts_exact(
+def apply_all_scripts_v2(
     *,
     translated_dir: Path,
     output_dir: Path,
@@ -3163,7 +3242,7 @@ def apply_all_scripts_exact(
     char_map = load_tbl(resolved_tbl)
     print(f"加载字符表: {resolved_tbl}")
     print(f"  字符数: {len(char_map)}")
-    print("  策略: independent exact writeback，不调用旧 apply_json_to_script")
+    print("  策略: v2 独立 exact 写回，不调用旧 apply_json_to_script")
 
     json_files = collect_json_files(translated_dir, include_rl)
     if not json_files:
@@ -3191,7 +3270,7 @@ def apply_all_scripts_exact(
 
         backup_script = backup_script_dir / base_name
         if backup_script.exists():
-            rebuilt, applied = apply_json_to_script_exact(backup_script, json_data, char_map, is_scriptf=False)
+            rebuilt, applied = apply_json_to_script_v2(backup_script, json_data, char_map, is_scriptf=False)
             total_applied += applied
             if not dry_run:
                 (script_out / base_name).write_bytes(rebuilt)
@@ -3199,7 +3278,7 @@ def apply_all_scripts_exact(
 
         backup_scriptf = backup_scriptf_dir / base_name
         if backup_scriptf.exists():
-            rebuilt, applied = apply_json_to_script_exact(backup_scriptf, json_data, char_map, is_scriptf=True)
+            rebuilt, applied = apply_json_to_script_v2(backup_scriptf, json_data, char_map, is_scriptf=True)
             total_applied += applied
             if not dry_run:
                 (scriptf_out / base_name).write_bytes(rebuilt)
@@ -3210,7 +3289,7 @@ def apply_all_scripts_exact(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="SMT NINE independent exact writeback")
+    parser = argparse.ArgumentParser(description="SMT NINE v2 独立 exact 写回")
     parser.add_argument("--translated-dir", type=Path, default=DEFAULT_TRANSLATED_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--backup-media-dir", type=Path, default=DEFAULT_BACKUP_MEDIA_DIR)
@@ -3219,7 +3298,7 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
-    apply_all_scripts_exact(
+    apply_all_scripts_v2(
         translated_dir=args.translated_dir,
         output_dir=args.output_dir,
         backup_media_dir=args.backup_media_dir,

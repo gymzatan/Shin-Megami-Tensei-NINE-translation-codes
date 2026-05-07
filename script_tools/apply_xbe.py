@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-SMT NINE XBE文件汉化写入工具
+SMT NINE XBE文件英文翻译写入工具
 
-将翻译后的中文写回XBE文件
+将翻译后的英文写回XBE文件
 使用 sysfont_cn.tbl 码表进行编码
 """
 
@@ -26,7 +26,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 
 # 配置
 SCRIPT_DIR = Path(__file__).parent
-TRANSLATIONS_PATH = SCRIPT_DIR / "sources" / "xbe_strings.json"
+TRANSLATED_DIR = SCRIPT_DIR / "translated"
 OUTPUT_DIR = SCRIPT_DIR / "output"
 BACKUP_XBE_PATH = SCRIPT_DIR.parent / "backup" / "default.xbe"
 TBL_CANDIDATES = [
@@ -437,6 +437,8 @@ def sanitize_translation_text(reference: str, text: str, percent_marks: Optional
     """Strip obvious review noise and normalize symbol variants before encoding."""
     if not text:
         return ""
+    if not text.strip():
+        return text
 
     cleaned = text.strip()
     if cleaned.startswith("修正后的译文："):
@@ -555,31 +557,31 @@ def _count_edge_zensp(text: str) -> tuple[int, int]:
     return lead, trail
 
 
-def _match_edge_zensp(jp: str, en: str) -> str:
+def _match_edge_zensp(jp: str, cn: str) -> str:
     """Match JP padded line width with fullwidth spaces, line by line."""
-    if not en:
-        return en
+    if not cn:
+        return cn
 
     jp_lines = jp.replace('\r\n', '\n').replace('\r', '\n').split('\n')
-    cn_lines = en.replace('\r\n', '\n').replace('\r', '\n').split('\n')
+    en_lines = cn.replace('\r\n', '\n').replace('\r', '\n').split('\n')
 
-    if len(jp_lines) != len(cn_lines):
-        return en
+    if len(jp_lines) != len(en_lines):
+        return cn
 
     adjusted: List[str] = []
     zen = '\u3000'
 
-    for jp_line, cn_line in zip(jp_lines, cn_lines):
+    for jp_line, en_line in zip(jp_lines, en_lines):
         jp_lead, jp_trail = _count_edge_zensp(jp_line)
-        cn_lead, cn_trail = _count_edge_zensp(cn_line)
+        en_lead, en_trail = _count_edge_zensp(en_line)
 
         if jp_lead == 0 and jp_trail == 0:
-            adjusted.append(cn_line)
+            adjusted.append(en_line)
             continue
 
-        start = cn_lead
-        end = len(cn_line) - cn_trail if cn_trail else len(cn_line)
-        core = cn_line[start:end]
+        start = en_lead
+        end = len(en_line) - en_trail if en_trail else len(en_line)
+        core = en_line[start:end]
 
         line = zen * jp_lead + core + zen * jp_trail
         delta = len(jp_line) - len(line)
@@ -711,7 +713,7 @@ def iter_encoded_units(text: str):
 
 
 def encode_text(text: str, char_map: Dict[str, bytes]) -> Tuple[bytes, List[str]]:
-    """使用TBL编码中文文本
+    """使用TBL编码英文文本
 
     Args:
         text: 要编码的文本
@@ -836,7 +838,7 @@ def apply_translations(
         dry_run: 只检查不写入
     """
     if translations_path is None:
-        translations_path = TRANSLATIONS_PATH
+        translations_path = TRANSLATED_DIR / "xbe_strings.json"
 
     if not translations_path.exists():
         print(f"错误: 翻译文件不存在: {translations_path}")
@@ -949,7 +951,7 @@ def apply_translations(
             # 补齐 JP 行两侧的全角空格，避免界面布局字符串缩窄
             english = _match_edge_zensp(japanese, english)
 
-            # 编码中文
+            # 编码英文
             encoded, missing = encode_text(english, char_map)
             if prefix_bytes:
                 encoded = prefix_bytes + encoded
@@ -1026,9 +1028,9 @@ def apply_translations(
         print(f"\n超长条目摘要 (共{len(overflow_items)}条):")
         for item in overflow_items[:20]:
             jp = item['japanese'][:15] + '...' if len(item['japanese']) > 15 else item['japanese']
-            en = item['english'][:15] + '...' if len(item['english']) > 15 else item['english']
+            cn = item['english'][:15] + '...' if len(item['english']) > 15 else item['english']
             ml = item.get('max_length', item['orig_length'])
-            print(f"  [{item['category']}] +{item['overflow']}B (max={ml}): {jp} → {en}")
+            print(f"  [{item['category']}] +{item['overflow']}B (max={ml}): {jp} → {cn}")
         if len(overflow_items) > 20:
             print(f"  ... 还有 {len(overflow_items) - 20} 条")
     else:
@@ -1048,7 +1050,7 @@ def apply_translations(
 def main():
     import argparse
 
-    parser = argparse.ArgumentParser(description='SMT NINE XBE汉化写入工具')
+    parser = argparse.ArgumentParser(description='SMT NINE XBE英文翻译写入工具')
     parser.add_argument('--xbe', type=Path,
                         default=BACKUP_XBE_PATH,
                         help='原始XBE文件路径')
@@ -1056,7 +1058,7 @@ def main():
                         default=OUTPUT_DIR / 'default.xbe',
                         help='输出XBE文件路径')
     parser.add_argument('--translations', type=Path,
-                        default=TRANSLATIONS_PATH,
+                        default=TRANSLATED_DIR / 'xbe_strings.json',
                         help='翻译JSON路径')
     parser.add_argument('--tbl', type=Path,
                         help='写回使用的TBL文件路径（默认自动优先选择扩容后的完整表）')

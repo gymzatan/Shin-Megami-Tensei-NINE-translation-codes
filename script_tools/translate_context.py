@@ -3,7 +3,7 @@
 SMT NINE 逐条上下文翻译工具
 
 每个条目单独调用 API，附带前后各5条上下文。
-读取 extracted/（合并格式），保存为分类 dict（供 write_script_binaries.py 使用）。
+读取 extracted/（合并格式），保存为分类 dict（与 apply_scripts_json.py 兼容）。
 
 用法:
   python translate_context.py              # 增量翻译（只翻译未翻译条目）
@@ -189,7 +189,7 @@ GLOSSARY = """\
 - 原文中的特殊符号（⊇ ⊃ ⊆ ∪ ∮ ∟ ⊿ 等）是游戏控制码/特殊字形，必须逐字原样保留
 - 绝对不能把一个符号替换成另一个（例如不能把 ⊃ 写成 ⊇，它们是不同符号）
 - <FF><07> 等尖括号控制码是运行时变量，必须原样保留
-- 翻译时只翻译日文/中文文字部分，所有符号保持与原文完全一致"""
+- 翻译时只翻译日文/英文文字部分，所有符号保持与原文完全一致"""
 
 
 def build_single_prompt(text: str,
@@ -199,26 +199,26 @@ def build_single_prompt(text: str,
 
     Args:
         text: 待翻译的日文文本（可能含 \\n 表示多行）
-        ctx_before: 上文条目列表，每项 (日文, 中文或None)
+        ctx_before: 上文条目列表，每项 (日文, 英文或None)
         ctx_after: 下文条目列表，每项为日文文本
     """
     lines_list = text.split('\n')
     n_lines = len(lines_list)
 
     parts = [
-        "请将以下日文游戏台词翻译成简体中文。这是《真女神转生NINE》。\n",
+        "请将以下日文游戏台词翻译成简体英文。这是《真女神转生NINE》。\n",
         GLOSSARY, "\n",
         "翻译要求：",
-        "1. 保持角色的语域（register）：古风角色用文言/半文言中文（如 ござらぬ→岂非/不曾、ワラワ→妾身、ぞえ→矣/呀、おる→在此），现代角色用自然口语",
-        "2. 语调保留（重要！）：日文角色的发音特征必须用中文音译保留，不可抹平！",
+        "1. 保持角色的语域（register）：古风角色用文言/半文言英文（如 ござらぬ→岂非/不曾、ワラワ→妾身、ぞえ→矣/呀、おる→在此），现代角色用自然口语",
+        "2. 语调保留（重要！）：日文角色的发音特征必须用英文音译保留，不可抹平！",
         "   - 走音/口齿不清：うぉれ(俺)→呜我、うぉまえ(お前)→呜你、すぉれ→嗖那、なずぇ→为嘛、どぅぉ→咋",
         "   - 拖音：ぁぁ/ァァ/ぅぅ→用重复字表现，如 だぁぁ→啊啊、るるるぅ→了了了",
-        "   - 口癖/语尾词：原样用中文拟声词保留，如 ホ～→ho～、くぁ→呱",
+        "   - 口癖/语尾词：原样用英文拟声词保留，如 ホ～→ho～、くぁ→呱",
         "   - 外来语走音：はぁとうぉぉみんぐ(heart warming)→嗨特呜噢明古（走音音译，不意译）",
         "   - 注意区分语法助词和拟声：かえ（＝かい，古风疑问助词）→不音译，翻成疑问句。もー/もう（够了/真是/都）→不是拟声词，翻成'真是/不/可'等副词",
-        "   - 绝对禁止罗马字！不得在中文译文中出现日语罗马字（如yo,ne,wa,de,na,ee,no,ka,sa,da,kedo,desho等）。语气助词必须翻成中文：よ→呀/哟、ね→呢/呐、わ→哇/呀、の→的/呢、か→吗、さ→啦、ぞ→哦、ぜ→啊、だ→呀、な→呀/呐",
-        "   - 关键原则：角色说话含糊就翻得含糊，角色拖音就翻出拖音，不要'修正'成流利中文",
-        "3. 标点规则：日文台词故意不加句号，中文保留这种节奏",
+        "   - 绝对禁止罗马字！不得在英文译文中出现日语罗马字（如yo,ne,wa,de,na,ee,no,ka,sa,da,kedo,desho等）。语气助词必须翻成英文：よ→呀/哟、ね→呢/呐、わ→哇/呀、の→的/呢、か→吗、さ→啦、ぞ→哦、ぜ→啊、だ→呀、な→呀/呐",
+        "   - 关键原则：角色说话含糊就翻得含糊，角色拖音就翻出拖音，不要'修正'成流利英文",
+        "3. 标点规则：日文台词故意不加句号，英文保留这种节奏",
         "   - 不加句号！原文没有句号，译文也不加句号",
         "   - 连续多行构成一句话时：中间行有自然停顿→加逗号，紧密相连→不加标点",
         "   - 问号（？）：原文有？或疑问语气（か、の、だろう、かい、かな等疑问助词）→加？",
@@ -232,9 +232,9 @@ def build_single_prompt(text: str,
     # 上文参考
     if ctx_before:
         parts.append("\n【上文参考（不翻译）】")
-        for jp, en in ctx_before:
-            if en:
-                parts.append(f"{jp} → {en}")
+        for jp, cn in ctx_before:
+            if cn:
+                parts.append(f"{jp} → {cn}")
             else:
                 parts.append(jp)
 
@@ -288,7 +288,7 @@ def parse_single_result(result: str, n_lines: int) -> Optional[str]:
         if stripped == '---':
             continue
         # 跳过明显的元信息
-        if stripped.startswith('翻译') or stripped.startswith('译文') or stripped.startswith('中文'):
+        if stripped.startswith('翻译') or stripped.startswith('译文') or stripped.startswith('英文'):
             continue
         valid_lines.append(stripped)
 
@@ -347,11 +347,11 @@ def translate_single_entry(text: str,
 
     Args:
         text: 待翻译日文
-        ctx_before: 上文 (日文, 中文|None) 列表
+        ctx_before: 上文 (日文, 英文|None) 列表
         ctx_after: 下文日文列表
 
     Returns:
-        中文翻译或 None
+        英文翻译或 None
     """
     n_lines = len(text.split('\n'))
     prompt = build_single_prompt(text, ctx_before, ctx_after)
@@ -434,13 +434,13 @@ def build_route_items(data: dict, route: str) -> List[RouteItem]:
 
     # different
     text_key = 'script_text' if route == 'script' else 'scriptf_text'
-    cn_key = 'script_english' if route == 'script' else 'scriptf_english'
+    en_key = 'script_english' if route == 'script' else 'scriptf_english'
     raw_key = 'script_raw' if route == 'script' else 'scriptf_raw'
 
     for i, item in enumerate(data.get('different', [])):
         ri = RouteItem(item['offset'], _get_length(item, raw_key),
-                       item.get(text_key, ''), 'different', i, cn_key)
-        ri.english = item.get(cn_key, '')
+                       item.get(text_key, ''), 'different', i, en_key)
+        ri.english = item.get(en_key, '')
         items.append(ri)
 
     items.sort(key=lambda x: x.offset)
@@ -465,7 +465,7 @@ def write_back(data: dict, route_items: List[RouteItem]):
 # ─── 保存与加载 ────────────────────────────────────────
 
 def save_categorized(data: dict, output_path: Path):
-    """保存分类格式 JSON（供 write_script_binaries.py 使用）"""
+    """保存分类格式 JSON（与 apply_scripts_json.py 兼容）"""
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
@@ -510,9 +510,9 @@ def load_existing_translations(data: dict, output_path: Path):
             ex_map = {item.get('offset'): item.get('english', '')
                       for item in existing.get(cat, []) if item.get('english')}
             for item in data.get(cat, []):
-                en = ex_map.get(item.get('offset'))
-                if en:
-                    item['english'] = en
+                cn = ex_map.get(item.get('offset'))
+                if cn:
+                    item['english'] = cn
 
         for ex_item in existing.get('different', []):
             for item in data.get('different', []):
@@ -534,7 +534,7 @@ def needs_translation(ri: RouteItem, route: str, force: bool) -> bool:
         if route == 'scriptf' and ri.category == 'common':
             return False
         return True
-    # 增量模式：只翻译没有中文的
+    # 增量模式：只翻译没有英文的
     if ri.english:
         return False
     # scriptf 路线中 common 条目已在 script 路线翻译过
@@ -548,7 +548,7 @@ def translate_route(data: dict, route: str, filename: str,
                     text_dedup: dict = None) -> Tuple[int, int]:
     """翻译一条路线，返回 (new_translations, total_items)
 
-    text_dedup: 文本去重字典，key = entry.text.strip(), value = 中文翻译。
+    text_dedup: 文本去重字典，key = entry.text.strip(), value = 英文翻译。
                 日文文本完全匹配时复用翻译，避免重复调用 API。
     """
     if text_dedup is None:
@@ -593,8 +593,8 @@ def translate_route(data: dict, route: str, filename: str,
             ctx_before = []
             for ctx_ri in route_items[max(0, pos - CONTEXT_ENTRIES):pos]:
                 jp = ctx_ri.text.strip()
-                en = ctx_ri.english if ctx_ri.english else None
-                ctx_before.append((jp, en))
+                cn = ctx_ri.english if ctx_ri.english else None
+                ctx_before.append((jp, cn))
 
             ctx_after = []
             for ctx_ri in route_items[pos + 1:pos + 1 + CONTEXT_ENTRIES]:
@@ -603,14 +603,14 @@ def translate_route(data: dict, route: str, filename: str,
             # 调用 API
             print(f"    [{pos+1}/{total}] {text_key[:30]}...", end=" ", flush=True)
 
-            en = translate_single_entry(ri.text, ctx_before, ctx_after)
+            cn = translate_single_entry(ri.text, ctx_before, ctx_after)
             api_calls += 1
 
-            if en:
-                ri.english = en
-                text_dedup[text_key] = en
+            if cn:
+                ri.english = cn
+                text_dedup[text_key] = cn
                 new_count += 1
-                print(f"→ {en[:30]}")
+                print(f"→ {cn[:30]}")
             else:
                 print("失败")
 
@@ -770,7 +770,7 @@ def main():
     else:
         print("无需翻译的条目")
     print("=" * 60)
-    print("\n下一步: 运行 write_script_binaries.py 应用翻译")
+    print("\n下一步: 运行 apply_scripts_json.py 应用翻译")
 
 
 if __name__ == '__main__':

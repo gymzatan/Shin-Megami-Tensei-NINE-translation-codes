@@ -151,13 +151,7 @@
       "scriptf_vm_block_end": 1490,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "武器屋"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "武器屋"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 1513,
@@ -310,13 +304,7 @@
       "scriptf_vm_block_end": 1572,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "武器屋"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "武器屋"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 2847,
@@ -554,19 +542,9 @@
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "script_part_lines": [
-        "武器屋",
-        "欢迎光临！",
-        "要买什么？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "scriptf_part_lines": [
-        "武器屋",
-        "欢迎光临！",
-        "要买什么？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 2893,
@@ -760,18 +738,6 @@
       "scriptf_vm_block_start": 2868,
       "scriptf_vm_block_end": 2908,
       "english": "",
-      "part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "script_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -1011,19 +977,9 @@
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "script_part_lines": [
-        "防具屋",
-        "欢迎光临！",
-        "要买什么？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "scriptf_part_lines": [
-        "防具屋",
-        "欢迎光临！",
-        "要买什么？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 3013,
@@ -1217,18 +1173,6 @@
       "scriptf_vm_block_start": 2988,
       "scriptf_vm_block_end": 3028,
       "english": "",
-      "part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "script_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -1468,19 +1412,9 @@
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "script_part_lines": [
-        "道具屋",
-        "欢迎光临！",
-        "要买什么？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "scriptf_part_lines": [
-        "道具屋",
-        "欢迎光临！",
-        "要买什么？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 3133,
@@ -1674,18 +1608,6 @@
       "scriptf_vm_block_start": 3108,
       "scriptf_vm_block_end": 3148,
       "english": "",
-      "part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "script_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "谢谢惠顾！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -1925,19 +1847,9 @@
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "script_part_lines": [
-        "恢复屋",
-        "欢迎光临！",
-        "今天需要什么服务？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "scriptf_part_lines": [
-        "恢复屋",
-        "欢迎光临！",
-        "今天需要什么服务？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 3253,
@@ -2131,18 +2043,6 @@
       "scriptf_vm_block_start": 3228,
       "scriptf_vm_block_end": 3268,
       "english": "",
-      "part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
-      "script_part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -2382,19 +2282,9 @@
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "script_part_lines": [
-        "生体能量协会",
-        "欢迎光临！",
-        "今天需要什么服务？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "scriptf_part_lines": [
-        "生体能量协会",
-        "欢迎光临！",
-        "今天需要什么服务？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 3373,
@@ -2588,18 +2478,6 @@
       "scriptf_vm_block_start": 3348,
       "scriptf_vm_block_end": 3388,
       "english": "",
-      "part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
-      "script_part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "欢迎再来！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -2754,13 +2632,7 @@
       "scriptf_vm_block_end": 3507,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 3507,
@@ -2913,13 +2785,7 @@
       "scriptf_vm_block_end": 3553,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 3553,
@@ -3072,13 +2938,7 @@
       "scriptf_vm_block_end": 3599,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 3599,
@@ -3231,13 +3091,7 @@
       "scriptf_vm_block_end": 3613,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 3622,
@@ -3390,13 +3244,7 @@
       "scriptf_vm_block_end": 3651,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 3714,
@@ -3549,13 +3397,7 @@
       "scriptf_vm_block_end": 3743,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "欢迎光临！"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "欢迎光临！"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 5124,
@@ -3956,33 +3798,6 @@
       "scriptf_vm_block_start": 4916,
       "scriptf_vm_block_end": 5170,
       "english": "",
-      "part_lines": [
-        "　",
-        "管理局那帮人",
-        "居然说恶魔",
-        "不过是程序而已",
-        "这种谎言大行其道的",
-        "理念空间",
-        "绝不能容忍其存在！"
-      ],
-      "script_part_lines": [
-        "　",
-        "管理局那帮人",
-        "居然说恶魔",
-        "不过是程序而已",
-        "这种谎言大行其道的",
-        "理念空间",
-        "绝不能容忍其存在！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "管理局那帮人",
-        "居然说恶魔",
-        "不过是程序而已",
-        "这种谎言大行其道的",
-        "理念空间",
-        "绝不能容忍其存在！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -4568,42 +4383,6 @@
       "scriptf_vm_block_start": 5173,
       "scriptf_vm_block_end": 5285,
       "english": "",
-      "part_lines": [
-        "　",
-        "我的任务",
-        "是在管理局内部",
-        "收集情报",
-        "我只要稍微",
-        "放个电",
-        "管理局那帮",
-        "色鬼老头",
-        "就一下子沦陷了",
-        "呵呵〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "我的任务",
-        "是在管理局内部",
-        "收集情报",
-        "我只要稍微",
-        "放个电",
-        "管理局那帮",
-        "色鬼老头",
-        "就一下子沦陷了",
-        "呵呵〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "我的任务",
-        "是在管理局内部",
-        "收集情报",
-        "我只要稍微",
-        "放个电",
-        "管理局那帮",
-        "色鬼老头",
-        "就一下子沦陷了",
-        "呵呵〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -5114,39 +4893,6 @@
       "scriptf_vm_block_start": 5652,
       "scriptf_vm_block_end": 6134,
       "english": "",
-      "part_lines": [
-        "　",
-        "听好了，你们",
-        "所谓的「导航」",
-        "其实是恶魔",
-        "以为人类能用",
-        "程序来控制它们",
-        "这种想法",
-        "根本就是",
-        "大错特错！"
-      ],
-      "script_part_lines": [
-        "　",
-        "听好了，你们",
-        "所谓的「导航」",
-        "其实是恶魔",
-        "以为人类能用",
-        "程序来控制它们",
-        "这种想法",
-        "根本就是",
-        "大错特错！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听好了，你们",
-        "所谓的「导航」",
-        "其实是恶魔",
-        "以为人类能用",
-        "程序来控制它们",
-        "这种想法",
-        "根本就是",
-        "大错特错！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -5765,45 +5511,6 @@
       "scriptf_vm_block_start": 6137,
       "scriptf_vm_block_end": 6241,
       "english": "",
-      "part_lines": [
-        "　",
-        "虽然有很多人",
-        "称我们盖亚教徒",
-        "为恐怖分子",
-        "但我们是为了",
-        "建立理想国家",
-        "而战斗",
-        "并不是在",
-        "享受破坏",
-        "请不要",
-        "误解这一点"
-      ],
-      "script_part_lines": [
-        "　",
-        "虽然有很多人",
-        "称我们盖亚教徒",
-        "为恐怖分子",
-        "但我们是为了",
-        "建立理想国家",
-        "而战斗",
-        "并不是在",
-        "享受破坏",
-        "请不要",
-        "误解这一点"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "虽然有很多人",
-        "称我们盖亚教徒",
-        "为恐怖分子",
-        "但我们是为了",
-        "建立理想国家",
-        "而战斗",
-        "并不是在",
-        "享受破坏",
-        "请不要",
-        "误解这一点"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -6422,45 +6129,6 @@
       "scriptf_vm_block_start": 6244,
       "scriptf_vm_block_end": 6359,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "能够共存的世界…",
-        "我觉得那是个",
-        "无比美好的世界",
-        "然而",
-        "为此",
-        "必须将幼小的孩子",
-        "作为祭品",
-        "献上这件事",
-        "令人心痛"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "能够共存的世界…",
-        "我觉得那是个",
-        "无比美好的世界",
-        "然而",
-        "为此",
-        "必须将幼小的孩子",
-        "作为祭品",
-        "献上这件事",
-        "令人心痛"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "能够共存的世界…",
-        "我觉得那是个",
-        "无比美好的世界",
-        "然而",
-        "为此",
-        "必须将幼小的孩子",
-        "作为祭品",
-        "献上这件事",
-        "令人心痛"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -6591,16 +6259,7 @@
       "scriptf_vm_slot_id": 3585,
       "scriptf_vm_block_label": "MSG_03",
       "scriptf_vm_block_start": 6371,
-      "scriptf_vm_block_end": 6380,
-      "script_part_lines": [
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　"
-      ],
-      "part_lines": [
-        "　"
-      ]
+      "scriptf_vm_block_end": 6380
     },
     {
       "offset": 7431,
@@ -7109,39 +6768,6 @@
       "scriptf_vm_block_start": 6979,
       "scriptf_vm_block_end": 7515,
       "english": "",
-      "part_lines": [
-        "　",
-        "我们要继承",
-        "伟大的",
-        "五岛大人的精神！",
-        "为此",
-        "要向弥赛亚教徒",
-        "所统治的",
-        "理念空间",
-        "发动进攻！"
-      ],
-      "script_part_lines": [
-        "　",
-        "我们要继承",
-        "伟大的",
-        "五岛大人的精神！",
-        "为此",
-        "要向弥赛亚教徒",
-        "所统治的",
-        "理念空间",
-        "发动进攻！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "我们要继承",
-        "伟大的",
-        "五岛大人的精神！",
-        "为此",
-        "要向弥赛亚教徒",
-        "所统治的",
-        "理念空间",
-        "发动进攻！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -7619,36 +7245,6 @@
       "scriptf_vm_block_start": 7518,
       "scriptf_vm_block_end": 7619,
       "english": "",
-      "part_lines": [
-        "　",
-        "我曾经",
-        "与五岛大人",
-        "并肩作战过",
-        "那位大人的伟大",
-        "其思想的崇高",
-        "没有人比我更清楚",
-        "啊，五岛大人…"
-      ],
-      "script_part_lines": [
-        "　",
-        "我曾经",
-        "与五岛大人",
-        "并肩作战过",
-        "那位大人的伟大",
-        "其思想的崇高",
-        "没有人比我更清楚",
-        "啊，五岛大人…"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "我曾经",
-        "与五岛大人",
-        "并肩作战过",
-        "那位大人的伟大",
-        "其思想的崇高",
-        "没有人比我更清楚",
-        "啊，五岛大人…"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -8126,36 +7722,6 @@
       "scriptf_vm_block_start": 7622,
       "scriptf_vm_block_end": 7712,
       "english": "",
-      "part_lines": [
-        "　",
-        "别因为我是女人",
-        "就小瞧我",
-        "比起那些男人",
-        "我对自己的力气",
-        "可是相当自信的",
-        "不信的话",
-        "要不要试试？"
-      ],
-      "script_part_lines": [
-        "　",
-        "别因为我是女人",
-        "就小瞧我",
-        "比起那些男人",
-        "我对自己的力气",
-        "可是相当自信的",
-        "不信的话",
-        "要不要试试？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "别因为我是女人",
-        "就小瞧我",
-        "比起那些男人",
-        "我对自己的力气",
-        "可是相当自信的",
-        "不信的话",
-        "要不要试试？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -8286,16 +7852,7 @@
       "scriptf_vm_slot_id": 3585,
       "scriptf_vm_block_label": "MSG_03",
       "scriptf_vm_block_start": 7724,
-      "scriptf_vm_block_end": 7735,
-      "script_part_lines": [
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　"
-      ],
-      "part_lines": [
-        "　"
-      ]
+      "scriptf_vm_block_end": 7735
     },
     {
       "offset": 8658,
@@ -8555,24 +8112,6 @@
       "scriptf_vm_block_start": 8367,
       "scriptf_vm_block_end": 8695,
       "english": "",
-      "part_lines": [
-        "　",
-        "前方的圣堂中",
-        "有通往魔界的",
-        "传送门"
-      ],
-      "script_part_lines": [
-        "　",
-        "前方的圣堂中",
-        "有通往魔界的",
-        "传送门"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "前方的圣堂中",
-        "有通往魔界的",
-        "传送门"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -8942,30 +8481,6 @@
       "scriptf_vm_block_start": 8695,
       "scriptf_vm_block_end": 8738,
       "english": "",
-      "part_lines": [
-        "　",
-        "通过仪式",
-        "献上祭品的话",
-        "恶魔就会",
-        "从门中",
-        "被送过来"
-      ],
-      "script_part_lines": [
-        "　",
-        "通过仪式",
-        "献上祭品的话",
-        "恶魔就会",
-        "从门中",
-        "被送过来"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "通过仪式",
-        "献上祭品的话",
-        "恶魔就会",
-        "从门中",
-        "被送过来"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -9509,42 +9024,6 @@
       "scriptf_vm_block_start": 8741,
       "scriptf_vm_block_end": 8837,
       "english": "",
-      "part_lines": [
-        "　",
-        "我的丈夫",
-        "仅仅因为",
-        "是盖亚教信徒",
-        "就遭到",
-        "弥赛亚教徒的",
-        "私刑杀害了",
-        "我",
-        "绝对不会原谅",
-        "那些弥赛亚教徒！"
-      ],
-      "script_part_lines": [
-        "　",
-        "我的丈夫",
-        "仅仅因为",
-        "是盖亚教信徒",
-        "就遭到",
-        "弥赛亚教徒的",
-        "私刑杀害了",
-        "我",
-        "绝对不会原谅",
-        "那些弥赛亚教徒！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "我的丈夫",
-        "仅仅因为",
-        "是盖亚教信徒",
-        "就遭到",
-        "弥赛亚教徒的",
-        "私刑杀害了",
-        "我",
-        "绝对不会原谅",
-        "那些弥赛亚教徒！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -10190,45 +9669,6 @@
       "scriptf_vm_block_start": 8840,
       "scriptf_vm_block_end": 8961,
       "english": "",
-      "part_lines": [
-        "　",
-        "被他人",
-        "管控的状态",
-        "活起来",
-        "或许更轻松",
-        "但那样的话",
-        "活着的意义",
-        "也就不复存在了",
-        "必须凭自己的力量",
-        "活下去才行！",
-        "　"
-      ],
-      "script_part_lines": [
-        "　",
-        "被他人",
-        "管控的状态",
-        "活起来",
-        "或许更轻松",
-        "但那样的话",
-        "活着的意义",
-        "也就不复存在了",
-        "必须凭自己的力量",
-        "活下去才行！",
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "被他人",
-        "管控的状态",
-        "活起来",
-        "或许更轻松",
-        "但那样的话",
-        "活着的意义",
-        "也就不复存在了",
-        "必须凭自己的力量",
-        "活下去才行！",
-        "　"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -10359,16 +9799,7 @@
       "scriptf_vm_slot_id": 3585,
       "scriptf_vm_block_label": "MSG_03",
       "scriptf_vm_block_start": 8964,
-      "scriptf_vm_block_end": 8973,
-      "script_part_lines": [
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　"
-      ],
-      "part_lines": [
-        "　"
-      ]
+      "scriptf_vm_block_end": 8973
     },
     {
       "offset": 9852,
@@ -10877,39 +10308,6 @@
       "scriptf_vm_block_start": 9520,
       "scriptf_vm_block_end": 9925,
       "english": "",
-      "part_lines": [
-        "　",
-        "得知了盖亚教的存在",
-        "了解到弥赛亚教",
-        "那充满欺骗的",
-        "统治体制的",
-        "真相时",
-        "我便认为弥赛亚教",
-        "应该被彻底",
-        "粉碎！"
-      ],
-      "script_part_lines": [
-        "　",
-        "得知了盖亚教的存在",
-        "了解到弥赛亚教",
-        "那充满欺骗的",
-        "统治体制的",
-        "真相时",
-        "我便认为弥赛亚教",
-        "应该被彻底",
-        "粉碎！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "得知了盖亚教的存在",
-        "了解到弥赛亚教",
-        "那充满欺骗的",
-        "统治体制的",
-        "真相时",
-        "我便认为弥赛亚教",
-        "应该被彻底",
-        "粉碎！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -11447,39 +10845,6 @@
       "scriptf_vm_block_start": 10445,
       "scriptf_vm_block_end": 10643,
       "english": "",
-      "part_lines": [
-        "　",
-        "前方设有",
-        "仪式的祭坛",
-        "您也请为了",
-        "引导理念空间",
-        "走向真正的解放",
-        "来参加",
-        "仪式吧",
-        "　"
-      ],
-      "script_part_lines": [
-        "　",
-        "前方设有",
-        "仪式的祭坛",
-        "您也请为了",
-        "引导理念空间",
-        "走向真正的解放",
-        "来参加",
-        "仪式吧",
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "前方设有",
-        "仪式的祭坛",
-        "您也请为了",
-        "引导理念空间",
-        "走向真正的解放",
-        "来参加",
-        "仪式吧",
-        "　"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -11610,16 +10975,7 @@
       "scriptf_vm_slot_id": 3585,
       "scriptf_vm_block_label": "MSG_01",
       "scriptf_vm_block_start": 10646,
-      "scriptf_vm_block_end": 10655,
-      "script_part_lines": [
-        "　"
-      ],
-      "scriptf_part_lines": [
-        "　"
-      ],
-      "part_lines": [
-        "　"
-      ]
+      "scriptf_vm_block_end": 10655
     },
     {
       "offset": 11580,
@@ -11772,13 +11128,7 @@
       "scriptf_vm_block_end": 11638,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 11622,
@@ -11946,13 +11296,7 @@
       "scriptf_vm_block_end": 11653,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 11643,
@@ -12105,13 +11449,7 @@
       "scriptf_vm_block_end": 11676,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 11664,
@@ -12249,13 +11587,7 @@
       "scriptf_vm_block_end": 11988,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 11683,
@@ -12449,18 +11781,6 @@
       "scriptf_vm_block_start": 11682,
       "scriptf_vm_block_end": 11714,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -12797,27 +12117,6 @@
       "scriptf_vm_block_start": 11717,
       "scriptf_vm_block_end": 11755,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间",
-        "里的恶魔",
-        "都是管理局的",
-        "爪牙呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间",
-        "里的恶魔",
-        "都是管理局的",
-        "爪牙呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间",
-        "里的恶魔",
-        "都是管理局的",
-        "爪牙呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -13154,27 +12453,6 @@
       "scriptf_vm_block_start": 11758,
       "scriptf_vm_block_end": 11801,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教说",
-        "要创造恶魔与人类",
-        "和睦共处的世界",
-        "是这样说的呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教说",
-        "要创造恶魔与人类",
-        "和睦共处的世界",
-        "是这样说的呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教说",
-        "要创造恶魔与人类",
-        "和睦共处的世界",
-        "是这样说的呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -13544,30 +12822,6 @@
       "scriptf_vm_block_start": 11804,
       "scriptf_vm_block_end": 11850,
       "english": "",
-      "part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "别人这样告诫我",
-        "唔〜",
-        "该怎么办呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "别人这样告诫我",
-        "唔〜",
-        "该怎么办呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "别人这样告诫我",
-        "唔〜",
-        "该怎么办呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -13970,33 +13224,6 @@
       "scriptf_vm_block_start": 11853,
       "scriptf_vm_block_end": 11902,
       "english": "",
-      "part_lines": [
-        "　",
-        "你知道吗",
-        "因为有稀罕东西",
-        "叫我去买呢",
-        "说只有这里",
-        "才买得到的",
-        "东西哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "你知道吗",
-        "因为有稀罕东西",
-        "叫我去买呢",
-        "说只有这里",
-        "才买得到的",
-        "东西哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你知道吗",
-        "因为有稀罕东西",
-        "叫我去买呢",
-        "说只有这里",
-        "才买得到的",
-        "东西哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -14258,24 +13485,6 @@
       "scriptf_vm_block_start": 11905,
       "scriptf_vm_block_end": 11940,
       "english": "",
-      "part_lines": [
-        "　",
-        "好像在前面",
-        "正在举行",
-        "献祭仪式呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "好像在前面",
-        "正在举行",
-        "献祭仪式呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "好像在前面",
-        "正在举行",
-        "献祭仪式呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -14537,24 +13746,6 @@
       "scriptf_vm_block_start": 11943,
       "scriptf_vm_block_end": 11978,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式的话",
-        "好像已经",
-        "开始了哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式的话",
-        "好像已经",
-        "开始了哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式的话",
-        "好像已经",
-        "开始了哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -14709,13 +13900,7 @@
       "scriptf_vm_block_end": 12721,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 12705,
@@ -14883,13 +14068,7 @@
       "scriptf_vm_block_end": 12736,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 12726,
@@ -15042,13 +14221,7 @@
       "scriptf_vm_block_end": 12759,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 12747,
@@ -15186,13 +14359,7 @@
       "scriptf_vm_block_end": 13082,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 12766,
@@ -15386,18 +14553,6 @@
       "scriptf_vm_block_start": 12765,
       "scriptf_vm_block_end": 12797,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -15842,33 +14997,6 @@
       "scriptf_vm_block_start": 12800,
       "scriptf_vm_block_end": 12849,
       "english": "",
-      "part_lines": [
-        "　",
-        "哈吼〜嗯",
-        "被驯养的恶魔",
-        "不过是只熊玩具吼〜",
-        "理念空间的恶魔",
-        "都是管理局的应声虫吼〜",
-        "简直就是废物吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "哈吼〜嗯",
-        "被驯养的恶魔",
-        "不过是只熊玩具吼〜",
-        "理念空间的恶魔",
-        "都是管理局的应声虫吼〜",
-        "简直就是废物吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "哈吼〜嗯",
-        "被驯养的恶魔",
-        "不过是只熊玩具吼〜",
-        "理念空间的恶魔",
-        "都是管理局的应声虫吼〜",
-        "简直就是废物吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -16238,30 +15366,6 @@
       "scriptf_vm_block_start": 12852,
       "scriptf_vm_block_end": 12898,
       "english": "",
-      "part_lines": [
-        "　",
-        "俺呀",
-        "去打听了吼〜",
-        "盖亚教说",
-        "要建恶魔与人和睦的",
-        "世界吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "俺呀",
-        "去打听了吼〜",
-        "盖亚教说",
-        "要建恶魔与人和睦的",
-        "世界吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "俺呀",
-        "去打听了吼〜",
-        "盖亚教说",
-        "要建恶魔与人和睦的",
-        "世界吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -16631,30 +15735,6 @@
       "scriptf_vm_block_start": 12901,
       "scriptf_vm_block_end": 12947,
       "english": "",
-      "part_lines": [
-        "　",
-        "哈呼〜嗯",
-        "俺想吃",
-        "蛋糕吼〜",
-        "这附近",
-        "没有蛋糕店吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "哈呼〜嗯",
-        "俺想吃",
-        "蛋糕吼〜",
-        "这附近",
-        "没有蛋糕店吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "哈呼〜嗯",
-        "俺想吃",
-        "蛋糕吼〜",
-        "这附近",
-        "没有蛋糕店吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17024,30 +16104,6 @@
       "scriptf_vm_block_start": 12950,
       "scriptf_vm_block_end": 12996,
       "english": "",
-      "part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "有家店在卖",
-        "稀罕东西吼〜",
-        "是只有这里",
-        "才能买到的东西吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "有家店在卖",
-        "稀罕东西吼〜",
-        "是只有这里",
-        "才能买到的东西吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "有家店在卖",
-        "稀罕东西吼〜",
-        "是只有这里",
-        "才能买到的东西吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17309,24 +16365,6 @@
       "scriptf_vm_block_start": 12999,
       "scriptf_vm_block_end": 13034,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说在那边",
-        "正在举行",
-        "祭品仪式吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说在那边",
-        "正在举行",
-        "祭品仪式吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说在那边",
-        "正在举行",
-        "祭品仪式吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17588,24 +16626,6 @@
       "scriptf_vm_block_start": 13037,
       "scriptf_vm_block_end": 13072,
       "english": "",
-      "part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "仪式已经",
-        "开始了吼〜"
-      ],
-      "script_part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "仪式已经",
-        "开始了吼〜"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "嘿〜吼〜",
-        "仪式已经",
-        "开始了吼〜"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -17760,13 +16780,7 @@
       "scriptf_vm_block_end": 13863,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13847,
@@ -17934,13 +16948,7 @@
       "scriptf_vm_block_end": 13878,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13868,
@@ -18093,13 +17101,7 @@
       "scriptf_vm_block_end": 13901,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13889,
@@ -18237,13 +17239,7 @@
       "scriptf_vm_block_end": 14207,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 13908,
@@ -18437,18 +17433,6 @@
       "scriptf_vm_block_start": 13907,
       "scriptf_vm_block_end": 13939,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -18851,33 +17835,6 @@
       "scriptf_vm_block_start": 13942,
       "scriptf_vm_block_end": 13986,
       "english": "",
-      "part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了",
-        "实在可悲",
-        "恶魔的骄傲",
-        "究竟去哪儿了"
-      ],
-      "script_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了",
-        "实在可悲",
-        "恶魔的骄傲",
-        "究竟去哪儿了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了",
-        "实在可悲",
-        "恶魔的骄傲",
-        "究竟去哪儿了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -19214,27 +18171,6 @@
       "scriptf_vm_block_start": 13989,
       "scriptf_vm_block_end": 14032,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造恶魔",
-        "与人类共存的世界",
-        "好像是这么说的"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造恶魔",
-        "与人类共存的世界",
-        "好像是这么说的"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造恶魔",
-        "与人类共存的世界",
-        "好像是这么说的"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -19571,27 +18507,6 @@
       "scriptf_vm_block_start": 14035,
       "scriptf_vm_block_end": 14078,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -19928,27 +18843,6 @@
       "scriptf_vm_block_start": 14081,
       "scriptf_vm_block_end": 14124,
       "english": "",
-      "part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -20210,24 +19104,6 @@
       "scriptf_vm_block_start": 14127,
       "scriptf_vm_block_end": 14162,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -20456,21 +19332,6 @@
       "scriptf_vm_block_start": 14165,
       "scriptf_vm_block_end": 14197,
       "english": "",
-      "part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
-      "script_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -20625,13 +19486,7 @@
       "scriptf_vm_block_end": 14950,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 14934,
@@ -20799,13 +19654,7 @@
       "scriptf_vm_block_end": 14965,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 14955,
@@ -20958,13 +19807,7 @@
       "scriptf_vm_block_end": 14988,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 14976,
@@ -21102,13 +19945,7 @@
       "scriptf_vm_block_end": 15297,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 14995,
@@ -21302,18 +20139,6 @@
       "scriptf_vm_block_start": 14994,
       "scriptf_vm_block_end": 15026,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -21716,33 +20541,6 @@
       "scriptf_vm_block_start": 15029,
       "scriptf_vm_block_end": 15073,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间的恶魔",
-        "都是管理局的",
-        "应声虫呢",
-        "恶魔的骄傲",
-        "究竟",
-        "去哪儿了呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间的恶魔",
-        "都是管理局的",
-        "应声虫呢",
-        "恶魔的骄傲",
-        "究竟",
-        "去哪儿了呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间的恶魔",
-        "都是管理局的",
-        "应声虫呢",
-        "恶魔的骄傲",
-        "究竟",
-        "去哪儿了呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -22079,27 +20877,6 @@
       "scriptf_vm_block_start": 15076,
       "scriptf_vm_block_end": 15119,
       "english": "",
-      "part_lines": [
-        "　",
-        "那个什么盖亚教",
-        "据说要建造一个",
-        "恶魔与人类",
-        "能够共存的世界呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "那个什么盖亚教",
-        "据说要建造一个",
-        "恶魔与人类",
-        "能够共存的世界呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "那个什么盖亚教",
-        "据说要建造一个",
-        "恶魔与人类",
-        "能够共存的世界呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -22436,27 +21213,6 @@
       "scriptf_vm_block_start": 15122,
       "scriptf_vm_block_end": 15165,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事！"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -22793,27 +21549,6 @@
       "scriptf_vm_block_start": 15168,
       "scriptf_vm_block_end": 15211,
       "english": "",
-      "part_lines": [
-        "　",
-        "要不要在这附近",
-        "逛逛买点东西呢",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "要不要在这附近",
-        "逛逛买点东西呢",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "要不要在这附近",
-        "逛逛买点东西呢",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -23075,24 +21810,6 @@
       "scriptf_vm_block_start": 15214,
       "scriptf_vm_block_end": 15249,
       "english": "",
-      "part_lines": [
-        "　",
-        "那边",
-        "正在举行",
-        "活祭仪式呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "那边",
-        "正在举行",
-        "活祭仪式呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "那边",
-        "正在举行",
-        "活祭仪式呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -23354,24 +22071,6 @@
       "scriptf_vm_block_start": 15252,
       "scriptf_vm_block_end": 15287,
       "english": "",
-      "part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经",
-        "开始了呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经",
-        "开始了呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经",
-        "开始了呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -23526,13 +22225,7 @@
       "scriptf_vm_block_end": 16048,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 16032,
@@ -23700,13 +22393,7 @@
       "scriptf_vm_block_end": 16063,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 16053,
@@ -23859,13 +22546,7 @@
       "scriptf_vm_block_end": 16086,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 16074,
@@ -24003,13 +22684,7 @@
       "scriptf_vm_block_end": 16378,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 16093,
@@ -24203,18 +22878,6 @@
       "scriptf_vm_block_start": 16092,
       "scriptf_vm_block_end": 16124,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -24476,24 +23139,6 @@
       "scriptf_vm_block_start": 16127,
       "scriptf_vm_block_end": 16157,
       "english": "",
-      "part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的",
-        "应声虫"
-      ],
-      "script_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的",
-        "应声虫"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的",
-        "应声虫"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -24830,27 +23475,6 @@
       "scriptf_vm_block_start": 16160,
       "scriptf_vm_block_end": 16203,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -25187,27 +23811,6 @@
       "scriptf_vm_block_start": 16206,
       "scriptf_vm_block_end": 16249,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -25544,27 +24147,6 @@
       "scriptf_vm_block_start": 16252,
       "scriptf_vm_block_end": 16295,
       "english": "",
-      "part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "要不要在这附近",
-        "买点什么呢？",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -25826,24 +24408,6 @@
       "scriptf_vm_block_start": 16298,
       "scriptf_vm_block_end": 16333,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -26072,21 +24636,6 @@
       "scriptf_vm_block_start": 16336,
       "scriptf_vm_block_end": 16368,
       "english": "",
-      "part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
-      "script_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "活祭仪式",
-        "似乎已经开始了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -26241,13 +24790,7 @@
       "scriptf_vm_block_end": 17057,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17041,
@@ -26415,13 +24958,7 @@
       "scriptf_vm_block_end": 17072,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17062,
@@ -26574,13 +25111,7 @@
       "scriptf_vm_block_end": 17095,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17083,
@@ -26718,13 +25249,7 @@
       "scriptf_vm_block_end": 17393,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 17102,
@@ -26918,18 +25443,6 @@
       "scriptf_vm_block_start": 17101,
       "scriptf_vm_block_end": 17133,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -27191,24 +25704,6 @@
       "scriptf_vm_block_start": 17136,
       "scriptf_vm_block_end": 17166,
       "english": "",
-      "part_lines": [
-        "　",
-        "据说理念空间的",
-        "恶魔都是管理局的",
-        "应声虫"
-      ],
-      "script_part_lines": [
-        "　",
-        "据说理念空间的",
-        "恶魔都是管理局的",
-        "应声虫"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "据说理念空间的",
-        "恶魔都是管理局的",
-        "应声虫"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -27545,27 +26040,6 @@
       "scriptf_vm_block_start": 17169,
       "scriptf_vm_block_end": 17212,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教据说",
-        "要建造一个",
-        "恶魔与人类",
-        "能够共存的世界"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教据说",
-        "要建造一个",
-        "恶魔与人类",
-        "能够共存的世界"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教据说",
-        "要建造一个",
-        "恶魔与人类",
-        "能够共存的世界"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -27902,27 +26376,6 @@
       "scriptf_vm_block_start": 17215,
       "scriptf_vm_block_end": 17258,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我",
-        "别听人类的话",
-        "真是",
-        "多管闲事啊"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我",
-        "别听人类的话",
-        "真是",
-        "多管闲事啊"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我",
-        "别听人类的话",
-        "真是",
-        "多管闲事啊"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -28292,30 +26745,6 @@
       "scriptf_vm_block_start": 17261,
       "scriptf_vm_block_end": 17307,
       "english": "",
-      "part_lines": [
-        "　",
-        "这里据说",
-        "有稀奇东西",
-        "只有这里",
-        "才能买到的",
-        "珍品哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "这里据说",
-        "有稀奇东西",
-        "只有这里",
-        "才能买到的",
-        "珍品哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "这里据说",
-        "有稀奇东西",
-        "只有这里",
-        "才能买到的",
-        "珍品哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -28577,24 +27006,6 @@
       "scriptf_vm_block_start": 17310,
       "scriptf_vm_block_end": 17345,
       "english": "",
-      "part_lines": [
-        "　",
-        "据说那边",
-        "正在举行",
-        "献祭仪式"
-      ],
-      "script_part_lines": [
-        "　",
-        "据说那边",
-        "正在举行",
-        "献祭仪式"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "据说那边",
-        "正在举行",
-        "献祭仪式"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -28856,24 +27267,6 @@
       "scriptf_vm_block_start": 17348,
       "scriptf_vm_block_end": 17383,
       "english": "",
-      "part_lines": [
-        "　",
-        "献祭仪式",
-        "据说已经",
-        "开始了"
-      ],
-      "script_part_lines": [
-        "　",
-        "献祭仪式",
-        "据说已经",
-        "开始了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "献祭仪式",
-        "据说已经",
-        "开始了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -29028,13 +27421,7 @@
       "scriptf_vm_block_end": 18100,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18084,
@@ -29202,13 +27589,7 @@
       "scriptf_vm_block_end": 18115,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18105,
@@ -29361,13 +27742,7 @@
       "scriptf_vm_block_end": 18138,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18126,
@@ -29505,13 +27880,7 @@
       "scriptf_vm_block_end": 18450,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 18145,
@@ -29705,18 +28074,6 @@
       "scriptf_vm_block_start": 18144,
       "scriptf_vm_block_end": 18176,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -30053,27 +28410,6 @@
       "scriptf_vm_block_start": 18179,
       "scriptf_vm_block_end": 18217,
       "english": "",
-      "part_lines": [
-        "　",
-        "废物？",
-        "嘿嘿嘿嘿",
-        "老子是废物",
-        "你才是蠢货嗒"
-      ],
-      "script_part_lines": [
-        "　",
-        "废物？",
-        "嘿嘿嘿嘿",
-        "老子是废物",
-        "你才是蠢货嗒"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "废物？",
-        "嘿嘿嘿嘿",
-        "老子是废物",
-        "你才是蠢货嗒"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -30335,24 +28671,6 @@
       "scriptf_vm_block_start": 18220,
       "scriptf_vm_block_end": 18255,
       "english": "",
-      "part_lines": [
-        "　",
-        "地球只有一个嘛",
-        "裂开就变俩啊啊",
-        "别分开嘛啊啊啊"
-      ],
-      "script_part_lines": [
-        "　",
-        "地球只有一个嘛",
-        "裂开就变俩啊啊",
-        "别分开嘛啊啊啊"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "地球只有一个嘛",
-        "裂开就变俩啊啊",
-        "别分开嘛啊啊啊"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -30722,30 +29040,6 @@
       "scriptf_vm_block_start": 18258,
       "scriptf_vm_block_end": 18304,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话啊啊啊",
-        "才不担心呢",
-        "老子谁的话",
-        "都不听的啊啊"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话啊啊啊",
-        "才不担心呢",
-        "老子谁的话",
-        "都不听的啊啊"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话啊啊啊",
-        "才不担心呢",
-        "老子谁的话",
-        "都不听的啊啊"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -31007,24 +29301,6 @@
       "scriptf_vm_block_start": 18307,
       "scriptf_vm_block_end": 18342,
       "english": "",
-      "part_lines": [
-        "　",
-        "闭嘴买就行了",
-        "老子偶尔也说",
-        "句正经话"
-      ],
-      "script_part_lines": [
-        "　",
-        "闭嘴买就行了",
-        "老子偶尔也说",
-        "句正经话"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "闭嘴买就行了",
-        "老子偶尔也说",
-        "句正经话"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -31394,30 +29670,6 @@
       "scriptf_vm_block_start": 18345,
       "scriptf_vm_block_end": 18391,
       "english": "",
-      "part_lines": [
-        "　",
-        "献祭仪式",
-        "正在举行呦呦",
-        "这话不能",
-        "说出口哦",
-        "嘿哈哈哈"
-      ],
-      "script_part_lines": [
-        "　",
-        "献祭仪式",
-        "正在举行呦呦",
-        "这话不能",
-        "说出口哦",
-        "嘿哈哈哈"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "献祭仪式",
-        "正在举行呦呦",
-        "这话不能",
-        "说出口哦",
-        "嘿哈哈哈"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -31787,30 +30039,6 @@
       "scriptf_vm_block_start": 18394,
       "scriptf_vm_block_end": 18440,
       "english": "",
-      "part_lines": [
-        "　",
-        "快点啊啊",
-        "还来得及哦哦",
-        "错过那艘船的话",
-        "还得再等三年",
-        "才能过奈何桥"
-      ],
-      "script_part_lines": [
-        "　",
-        "快点啊啊",
-        "还来得及哦哦",
-        "错过那艘船的话",
-        "还得再等三年",
-        "才能过奈何桥"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "快点啊啊",
-        "还来得及哦哦",
-        "错过那艘船的话",
-        "还得再等三年",
-        "才能过奈何桥"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -31965,13 +30193,7 @@
       "scriptf_vm_block_end": 19209,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 19193,
@@ -32139,13 +30361,7 @@
       "scriptf_vm_block_end": 19224,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 19214,
@@ -32298,13 +30514,7 @@
       "scriptf_vm_block_end": 19247,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 19235,
@@ -32442,13 +30652,7 @@
       "scriptf_vm_block_end": 19547,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 19254,
@@ -32642,18 +30846,6 @@
       "scriptf_vm_block_start": 19253,
       "scriptf_vm_block_end": 19285,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -32990,27 +31182,6 @@
       "scriptf_vm_block_start": 19288,
       "scriptf_vm_block_end": 19326,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔啊",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔啊",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔啊",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -33347,27 +31518,6 @@
       "scriptf_vm_block_start": 19329,
       "scriptf_vm_block_end": 19372,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔和人类",
-        "共同生活的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔和人类",
-        "共同生活的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔和人类",
-        "共同生活的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -33704,27 +31854,6 @@
       "scriptf_vm_block_start": 19375,
       "scriptf_vm_block_end": 19418,
       "english": "",
-      "part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "小伙伴这样说的",
-        "该怎么办呢？"
-      ],
-      "script_part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "小伙伴这样说的",
-        "该怎么办呢？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "人类的话什么的",
-        "不能听哦",
-        "小伙伴这样说的",
-        "该怎么办呢？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -34061,27 +32190,6 @@
       "scriptf_vm_block_start": 19421,
       "scriptf_vm_block_end": 19464,
       "english": "",
-      "part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "一定一定",
-        "叫我们买了再走呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "一定一定",
-        "叫我们买了再走呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "一定一定",
-        "叫我们买了再走呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -34343,24 +32451,6 @@
       "scriptf_vm_block_start": 19467,
       "scriptf_vm_block_end": 19502,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -34589,21 +32679,6 @@
       "scriptf_vm_block_start": 19505,
       "scriptf_vm_block_end": 19537,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -34758,13 +32833,7 @@
       "scriptf_vm_block_end": 20234,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 20218,
@@ -34932,13 +33001,7 @@
       "scriptf_vm_block_end": 20249,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 20239,
@@ -35091,13 +33154,7 @@
       "scriptf_vm_block_end": 20272,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 20260,
@@ -35235,13 +33292,7 @@
       "scriptf_vm_block_end": 20575,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 20279,
@@ -35435,18 +33486,6 @@
       "scriptf_vm_block_start": 20278,
       "scriptf_vm_block_end": 20310,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -35783,27 +33822,6 @@
       "scriptf_vm_block_start": 20313,
       "scriptf_vm_block_end": 20351,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔哦",
-        "都是被管理局",
-        "驯养的窝囊废哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔哦",
-        "都是被管理局",
-        "驯养的窝囊废哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔哦",
-        "都是被管理局",
-        "驯养的窝囊废哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -36140,27 +34158,6 @@
       "scriptf_vm_block_start": 20354,
       "scriptf_vm_block_end": 20397,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -36530,30 +34527,6 @@
       "scriptf_vm_block_start": 20400,
       "scriptf_vm_block_end": 20446,
       "english": "",
-      "part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
-      "script_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -36890,27 +34863,6 @@
       "scriptf_vm_block_start": 20449,
       "scriptf_vm_block_end": 20492,
       "english": "",
-      "part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "script_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -37172,24 +35124,6 @@
       "scriptf_vm_block_start": 20495,
       "scriptf_vm_block_end": 20530,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -37418,21 +35352,6 @@
       "scriptf_vm_block_start": 20533,
       "scriptf_vm_block_end": 20565,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -37587,13 +35506,7 @@
       "scriptf_vm_block_end": 21254,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 21238,
@@ -37761,13 +35674,7 @@
       "scriptf_vm_block_end": 21269,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 21259,
@@ -37920,13 +35827,7 @@
       "scriptf_vm_block_end": 21292,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 21280,
@@ -38064,13 +35965,7 @@
       "scriptf_vm_block_end": 21595,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 21299,
@@ -38264,18 +36159,6 @@
       "scriptf_vm_block_start": 21298,
       "scriptf_vm_block_end": 21330,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -38612,27 +36495,6 @@
       "scriptf_vm_block_start": 21333,
       "scriptf_vm_block_end": 21371,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔呢",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔呢",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔呢",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -38969,27 +36831,6 @@
       "scriptf_vm_block_start": 21374,
       "scriptf_vm_block_end": 21417,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -39359,30 +37200,6 @@
       "scriptf_vm_block_start": 21420,
       "scriptf_vm_block_end": 21466,
       "english": "",
-      "part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
-      "script_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "是这样说的",
-        "…那么",
-        "该怎么办呢？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -39719,27 +37536,6 @@
       "scriptf_vm_block_start": 21469,
       "scriptf_vm_block_end": 21512,
       "english": "",
-      "part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "script_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -40001,24 +37797,6 @@
       "scriptf_vm_block_start": 21515,
       "scriptf_vm_block_end": 21550,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说前面",
-        "在举行",
-        "献祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -40247,21 +38025,6 @@
       "scriptf_vm_block_start": 21553,
       "scriptf_vm_block_end": 21585,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "快走吧"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -40416,13 +38179,7 @@
       "scriptf_vm_block_end": 22278,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 22262,
@@ -40590,13 +38347,7 @@
       "scriptf_vm_block_end": 22293,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 22283,
@@ -40749,13 +38500,7 @@
       "scriptf_vm_block_end": 22316,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 22304,
@@ -40893,13 +38638,7 @@
       "scriptf_vm_block_end": 22651,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 22323,
@@ -41093,18 +38832,6 @@
       "scriptf_vm_block_start": 22322,
       "scriptf_vm_block_end": 22354,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -41474,30 +39201,6 @@
       "scriptf_vm_block_start": 22357,
       "scriptf_vm_block_end": 22398,
       "english": "",
-      "part_lines": [
-        "　",
-        "在理念空间里",
-        "逍遥度日的恶魔",
-        "是管理局的走狗！",
-        "是忘了热血青春的",
-        "窝囊废，混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "在理念空间里",
-        "逍遥度日的恶魔",
-        "是管理局的走狗！",
-        "是忘了热血青春的",
-        "窝囊废，混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "在理念空间里",
-        "逍遥度日的恶魔",
-        "是管理局的走狗！",
-        "是忘了热血青春的",
-        "窝囊废，混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -41900,33 +39603,6 @@
       "scriptf_vm_block_start": 22401,
       "scriptf_vm_block_end": 22450,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "一起打橄榄球",
-        "燃烧青春的世界",
-        "那就是盖亚教",
-        "追求的痛快世界",
-        "混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "一起打橄榄球",
-        "燃烧青春的世界",
-        "那就是盖亚教",
-        "追求的痛快世界",
-        "混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "一起打橄榄球",
-        "燃烧青春的世界",
-        "那就是盖亚教",
-        "追求的痛快世界",
-        "混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -42470,42 +40146,6 @@
       "scriptf_vm_block_start": 22453,
       "scriptf_vm_block_end": 22516,
       "english": "",
-      "part_lines": [
-        "　",
-        "你也别听",
-        "人类的话",
-        "他们这么说",
-        "…确实，老子",
-        "才不想对人类",
-        "言听计从",
-        "但你是老子青春的战友",
-        "怎么能背叛你",
-        "混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话",
-        "他们这么说",
-        "…确实，老子",
-        "才不想对人类",
-        "言听计从",
-        "但你是老子青春的战友",
-        "怎么能背叛你",
-        "混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话",
-        "他们这么说",
-        "…确实，老子",
-        "才不想对人类",
-        "言听计从",
-        "但你是老子青春的战友",
-        "怎么能背叛你",
-        "混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -42875,30 +40515,6 @@
       "scriptf_vm_block_start": 22519,
       "scriptf_vm_block_end": 22565,
       "english": "",
-      "part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的特产！",
-        "一定一定",
-        "买了再走！",
-        "听到没，混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的特产！",
-        "一定一定",
-        "买了再走！",
-        "听到没，混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的特产！",
-        "一定一定",
-        "买了再走！",
-        "听到没，混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -43160,24 +40776,6 @@
       "scriptf_vm_block_start": 22568,
       "scriptf_vm_block_end": 22603,
       "english": "",
-      "part_lines": [
-        "　",
-        "前面在举行",
-        "献祭仪式呢",
-        "混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "前面在举行",
-        "献祭仪式呢",
-        "混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "前面在举行",
-        "献祭仪式呢",
-        "混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -43439,24 +41037,6 @@
       "scriptf_vm_block_start": 22606,
       "scriptf_vm_block_end": 22641,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式已经开始了",
-        "别磨蹭了",
-        "快给老子走，混蛋！"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "别磨蹭了",
-        "快给老子走，混蛋！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式已经开始了",
-        "别磨蹭了",
-        "快给老子走，混蛋！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -43611,13 +41191,7 @@
       "scriptf_vm_block_end": 23552,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 23536,
@@ -43785,13 +41359,7 @@
       "scriptf_vm_block_end": 23567,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 23557,
@@ -43944,13 +41512,7 @@
       "scriptf_vm_block_end": 23590,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 23578,
@@ -44088,13 +41650,7 @@
       "scriptf_vm_block_end": 23907,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 23597,
@@ -44288,18 +41844,6 @@
       "scriptf_vm_block_start": 23596,
       "scriptf_vm_block_end": 23628,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -44636,27 +42180,6 @@
       "scriptf_vm_block_start": 23631,
       "scriptf_vm_block_end": 23669,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说理念空间里的",
-        "恶魔",
-        "都是被管理局",
-        "驯养的窝囊废"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -44993,27 +42516,6 @@
       "scriptf_vm_block_start": 23672,
       "scriptf_vm_block_end": 23715,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -45383,30 +42885,6 @@
       "scriptf_vm_block_start": 23718,
       "scriptf_vm_block_end": 23764,
       "english": "",
-      "part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "就这样被训了",
-        "…哟哟",
-        "该如何是好呢？"
-      ],
-      "script_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "就这样被训了",
-        "…哟哟",
-        "该如何是好呢？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说你也别听",
-        "人类的话",
-        "就这样被训了",
-        "…哟哟",
-        "该如何是好呢？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -45776,30 +43254,6 @@
       "scriptf_vm_block_start": 23767,
       "scriptf_vm_block_end": 23813,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我务必",
-        "买了再走呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我务必",
-        "买了再走呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我务必",
-        "买了再走呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -46061,24 +43515,6 @@
       "scriptf_vm_block_start": 23816,
       "scriptf_vm_block_end": 23851,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说前面",
-        "正在举行",
-        "活祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说前面",
-        "正在举行",
-        "活祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说前面",
-        "正在举行",
-        "活祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -46415,27 +43851,6 @@
       "scriptf_vm_block_start": 23854,
       "scriptf_vm_block_end": 23897,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "哦哦哦",
-        "得赶快去才行呀"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "哦哦哦",
-        "得赶快去才行呀"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "哦哦哦",
-        "得赶快去才行呀"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -46590,13 +44005,7 @@
       "scriptf_vm_block_end": 24628,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 24612,
@@ -46764,13 +44173,7 @@
       "scriptf_vm_block_end": 24643,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 24633,
@@ -46923,13 +44326,7 @@
       "scriptf_vm_block_end": 24666,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 24654,
@@ -47067,13 +44464,7 @@
       "scriptf_vm_block_end": 24991,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 24673,
@@ -47267,18 +44658,6 @@
       "scriptf_vm_block_start": 24672,
       "scriptf_vm_block_end": 24704,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -47615,27 +44994,6 @@
       "scriptf_vm_block_start": 24707,
       "scriptf_vm_block_end": 24745,
       "english": "",
-      "part_lines": [
-        "　",
-        "在理念空间里的",
-        "那些恶魔",
-        "都是被管理局",
-        "驯得没骨气的废物"
-      ],
-      "script_part_lines": [
-        "　",
-        "在理念空间里的",
-        "那些恶魔",
-        "都是被管理局",
-        "驯得没骨气的废物"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "在理念空间里的",
-        "那些恶魔",
-        "都是被管理局",
-        "驯得没骨气的废物"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -47972,27 +45330,6 @@
       "scriptf_vm_block_start": 24748,
       "scriptf_vm_block_end": 24791,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那就是盖亚教",
-        "所追求的世界哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -48470,36 +45807,6 @@
       "scriptf_vm_block_start": 24794,
       "scriptf_vm_block_end": 24851,
       "english": "",
-      "part_lines": [
-        "　",
-        "你也别听",
-        "人类的话什么的…",
-        "竟然不知天高地厚",
-        "敢对高贵的本公主",
-        "指手画脚",
-        "…话说回来",
-        "本公主该如何是好？"
-      ],
-      "script_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话什么的…",
-        "竟然不知天高地厚",
-        "敢对高贵的本公主",
-        "指手画脚",
-        "…话说回来",
-        "本公主该如何是好？"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话什么的…",
-        "竟然不知天高地厚",
-        "敢对高贵的本公主",
-        "指手画脚",
-        "…话说回来",
-        "本公主该如何是好？"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -48869,30 +46176,6 @@
       "scriptf_vm_block_start": 24854,
       "scriptf_vm_block_end": 24900,
       "english": "",
-      "part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我们务必",
-        "买了再走"
-      ],
-      "script_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我们务必",
-        "买了再走"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说这里有",
-        "别处买不到的",
-        "东西",
-        "叫我们务必",
-        "买了再走"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -49154,24 +46437,6 @@
       "scriptf_vm_block_start": 24903,
       "scriptf_vm_block_end": 24938,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说前面那边",
-        "正在进行",
-        "献祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说前面那边",
-        "正在进行",
-        "献祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说前面那边",
-        "正在进行",
-        "献祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -49475,24 +46740,6 @@
       "scriptf_vm_block_start": 24941,
       "scriptf_vm_block_end": 24981,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "…快走吧"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "…快走吧"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说仪式",
-        "已经开始了",
-        "…快走吧"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -49647,13 +46894,7 @@
       "scriptf_vm_block_end": 25746,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 25730,
@@ -49821,13 +47062,7 @@
       "scriptf_vm_block_end": 25761,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 25751,
@@ -49980,13 +47215,7 @@
       "scriptf_vm_block_end": 25784,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 25772,
@@ -50124,13 +47353,7 @@
       "scriptf_vm_block_end": 26101,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 25791,
@@ -50324,18 +47547,6 @@
       "scriptf_vm_block_start": 25790,
       "scriptf_vm_block_end": 25822,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -50705,30 +47916,6 @@
       "scriptf_vm_block_start": 25825,
       "scriptf_vm_block_end": 25866,
       "english": "",
-      "part_lines": [
-        "　",
-        "理念空间",
-        "里的恶魔",
-        "都被管理局",
-        "驯服了",
-        "毫无骨气"
-      ],
-      "script_part_lines": [
-        "　",
-        "理念空间",
-        "里的恶魔",
-        "都被管理局",
-        "驯服了",
-        "毫无骨气"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "理念空间",
-        "里的恶魔",
-        "都被管理局",
-        "驯服了",
-        "毫无骨气"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -51065,27 +48252,6 @@
       "scriptf_vm_block_start": 25869,
       "scriptf_vm_block_end": 25912,
       "english": "",
-      "part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那似乎就是",
-        "盖亚教的目标"
-      ],
-      "script_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那似乎就是",
-        "盖亚教的目标"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "恶魔与人类",
-        "共存的世界",
-        "那似乎就是",
-        "盖亚教的目标"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -51488,33 +48654,6 @@
       "scriptf_vm_block_start": 25915,
       "scriptf_vm_block_end": 25964,
       "english": "",
-      "part_lines": [
-        "　",
-        "你也别听",
-        "人类的话了",
-        "他们这样说了",
-        "…呜呜",
-        "本大爷该怎么办",
-        "真是愁死了"
-      ],
-      "script_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话了",
-        "他们这样说了",
-        "…呜呜",
-        "本大爷该怎么办",
-        "真是愁死了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你也别听",
-        "人类的话了",
-        "他们这样说了",
-        "…呜呜",
-        "本大爷该怎么办",
-        "真是愁死了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -51851,27 +48990,6 @@
       "scriptf_vm_block_start": 25967,
       "scriptf_vm_block_end": 26010,
       "english": "",
-      "part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "script_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "这里有别处",
-        "买不到的东西",
-        "叫我务必",
-        "买了再走"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -52133,24 +49251,6 @@
       "scriptf_vm_block_start": 26013,
       "scriptf_vm_block_end": 26048,
       "english": "",
-      "part_lines": [
-        "　",
-        "前面那边",
-        "好像正在搞",
-        "活祭仪式哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "前面那边",
-        "好像正在搞",
-        "活祭仪式哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "前面那边",
-        "好像正在搞",
-        "活祭仪式哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -52454,24 +49554,6 @@
       "scriptf_vm_block_start": 26051,
       "scriptf_vm_block_end": 26091,
       "english": "",
-      "part_lines": [
-        "　",
-        "仪式好像",
-        "已经开始了",
-        "快走！"
-      ],
-      "script_part_lines": [
-        "　",
-        "仪式好像",
-        "已经开始了",
-        "快走！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "仪式好像",
-        "已经开始了",
-        "快走！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -52626,13 +49708,7 @@
       "scriptf_vm_block_end": 26882,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 26866,
@@ -52800,13 +49876,7 @@
       "scriptf_vm_block_end": 26897,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 26887,
@@ -52959,13 +50029,7 @@
       "scriptf_vm_block_end": 26920,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 26908,
@@ -53103,13 +50167,7 @@
       "scriptf_vm_block_end": 27243,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 26927,
@@ -53303,18 +50361,6 @@
       "scriptf_vm_block_start": 26926,
       "scriptf_vm_block_end": 26958,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -53651,27 +50697,6 @@
       "scriptf_vm_block_start": 26961,
       "scriptf_vm_block_end": 26999,
       "english": "",
-      "part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的应声虫",
-        "一个个",
-        "都是没骨气的废物"
-      ],
-      "script_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的应声虫",
-        "一个个",
-        "都是没骨气的废物"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "都是管理局的应声虫",
-        "一个个",
-        "都是没骨气的废物"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -54182,39 +51207,6 @@
       "scriptf_vm_block_start": 27002,
       "scriptf_vm_block_end": 27062,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "真是信口开河",
-        "说得倒好听",
-        "要建恶魔与人类",
-        "能够共存的",
-        "世界给我们呢",
-        "真的话倒厉害",
-        "就是那帮人不可信"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "真是信口开河",
-        "说得倒好听",
-        "要建恶魔与人类",
-        "能够共存的",
-        "世界给我们呢",
-        "真的话倒厉害",
-        "就是那帮人不可信"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "真是信口开河",
-        "说得倒好听",
-        "要建恶魔与人类",
-        "能够共存的",
-        "世界给我们呢",
-        "真的话倒厉害",
-        "就是那帮人不可信"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -54617,33 +51609,6 @@
       "scriptf_vm_block_start": 27065,
       "scriptf_vm_block_end": 27114,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我",
-        "别听",
-        "人类的话",
-        "不过就我来说",
-        "听话的那个",
-        "其实是<FF><02>才对呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我",
-        "别听",
-        "人类的话",
-        "不过就我来说",
-        "听话的那个",
-        "其实是<FF><02>才对呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我",
-        "别听",
-        "人类的话",
-        "不过就我来说",
-        "听话的那个",
-        "其实是<FF><02>才对呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -54980,27 +51945,6 @@
       "scriptf_vm_block_start": 27117,
       "scriptf_vm_block_end": 27160,
       "english": "",
-      "part_lines": [
-        "　",
-        "说这里有稀罕物",
-        "叫我买了再走",
-        "据说是只有这里",
-        "才买得到的珍品"
-      ],
-      "script_part_lines": [
-        "　",
-        "说这里有稀罕物",
-        "叫我买了再走",
-        "据说是只有这里",
-        "才买得到的珍品"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "说这里有稀罕物",
-        "叫我买了再走",
-        "据说是只有这里",
-        "才买得到的珍品"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -55262,24 +52206,6 @@
       "scriptf_vm_block_start": 27163,
       "scriptf_vm_block_end": 27198,
       "english": "",
-      "part_lines": [
-        "　",
-        "那边的",
-        "活祭仪式",
-        "好像已经开始了"
-      ],
-      "script_part_lines": [
-        "　",
-        "那边的",
-        "活祭仪式",
-        "好像已经开始了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "那边的",
-        "活祭仪式",
-        "好像已经开始了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -55508,21 +52434,6 @@
       "scriptf_vm_block_start": 27201,
       "scriptf_vm_block_end": 27233,
       "english": "",
-      "part_lines": [
-        "　",
-        "活祭仪式",
-        "已经开始了"
-      ],
-      "script_part_lines": [
-        "　",
-        "活祭仪式",
-        "已经开始了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "活祭仪式",
-        "已经开始了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -55677,13 +52588,7 @@
       "scriptf_vm_block_end": 28068,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28052,
@@ -55851,13 +52756,7 @@
       "scriptf_vm_block_end": 28083,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28073,
@@ -56010,13 +52909,7 @@
       "scriptf_vm_block_end": 28106,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28094,
@@ -56154,13 +53047,7 @@
       "scriptf_vm_block_end": 28385,
       "english": "",
       "script_english": "",
-      "script_part_lines": [
-        "你好"
-      ],
-      "scriptf_english": "",
-      "scriptf_part_lines": [
-        "你好"
-      ]
+      "scriptf_english": ""
     },
     {
       "offset": 28113,
@@ -56354,18 +53241,6 @@
       "scriptf_vm_block_start": 28112,
       "scriptf_vm_block_end": 28144,
       "english": "",
-      "part_lines": [
-        "　",
-        "你好"
-      ],
-      "script_part_lines": [
-        "　",
-        "你好"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "你好"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -56627,24 +53502,6 @@
       "scriptf_vm_block_start": 28147,
       "scriptf_vm_block_end": 28177,
       "english": "",
-      "part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了"
-      ],
-      "script_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "理念空间的恶魔",
-        "被人说成是管理局的",
-        "傀儡了"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -56939,27 +53796,6 @@
       "scriptf_vm_block_start": 28180,
       "scriptf_vm_block_end": 28218,
       "english": "",
-      "part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
-      "script_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "盖亚教那帮人",
-        "说要建造一个",
-        "恶魔与人类",
-        "共存的世界呢"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -57296,27 +54132,6 @@
       "scriptf_vm_block_start": 28221,
       "scriptf_vm_block_end": 28264,
       "english": "",
-      "part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "script_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "有人叫我别听",
-        "人类的话",
-        "真是",
-        "多管闲事"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -57545,21 +54360,6 @@
       "scriptf_vm_block_start": 28267,
       "scriptf_vm_block_end": 28299,
       "english": "",
-      "part_lines": [
-        "　",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "script_part_lines": [
-        "　",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "据说这里有",
-        "独有的珍品哦"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -57821,24 +54621,6 @@
       "scriptf_vm_block_start": 28302,
       "scriptf_vm_block_end": 28337,
       "english": "",
-      "part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "script_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "听说那边",
-        "正在举行",
-        "活祭仪式"
-      ],
       "script_english": "",
       "scriptf_english": ""
     },
@@ -58100,24 +54882,6 @@
       "scriptf_vm_block_start": 28340,
       "scriptf_vm_block_end": 28375,
       "english": "",
-      "part_lines": [
-        "　",
-        "献祭仪式",
-        "似乎已经",
-        "开始了！"
-      ],
-      "script_part_lines": [
-        "　",
-        "献祭仪式",
-        "似乎已经",
-        "开始了！"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "献祭仪式",
-        "似乎已经",
-        "开始了！"
-      ],
       "script_english": "",
       "scriptf_english": ""
     }
@@ -58632,29 +55396,7 @@
       "script_english": "",
       "script_body_en": "",
       "scriptf_english": "",
-      "scriptf_body_en": "",
-      "script_part_lines": [
-        "　",
-        "前方那座教堂",
-        "正在举行",
-        "献祭仪式",
-        "今天的祭品",
-        "不是孩子嘛",
-        "嗯…偶尔来个",
-        "年轻女孩当祭品",
-        "也不错嘛"
-      ],
-      "scriptf_part_lines": [
-        "　",
-        "前方那座教堂",
-        "正在举行",
-        "献祭仪式",
-        "今天的祭品",
-        "不是孩子嘛",
-        "嗯…偶尔来个",
-        "年轻男人当祭品",
-        "也不错嘛"
-      ]
+      "scriptf_body_en": ""
     }
   ]
 }

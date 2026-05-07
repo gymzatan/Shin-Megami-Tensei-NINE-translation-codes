@@ -25,8 +25,8 @@ SMT: NINE (OG Xbox) sys_f24.xpr 中文字库构建脚本（“干净边框/无�
     --tbl-in sysfont.tbl ^
     --ttf SimSun.ttf ^
     --mapping-json final_game_f24.json ^
-    --demon-names-md "..\\reference\\SMT_NINE_demon_names.md" ^
-    --skill-names-md "..\\reference\\SMT_NINE_skill_names.md" ^
+    --demon-names-md "SMT_NINE_demon_names.md" ^
+    --skill-names-md "SMT_NINE_skill_names.md" ^
     --gb2312-n 3204 ^
     --out-xpr sys_f24_final_game.xpr ^
     --out-prefix final_game_f24
@@ -54,9 +54,6 @@ from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-
-SCRIPT_DIR = Path(__file__).resolve().parent
-REFERENCE_DIR = SCRIPT_DIR.parent / "reference"
 
 
 # -----------------------------
@@ -427,10 +424,10 @@ def main() -> None:
     ap.add_argument("--mapping-json", type=Path, default=None,
                     help="锁定已有字符->SJIS 映射，只重建字形，不重新分配槽位")
 
-    ap.add_argument("--demon-names-md", type=Path, default=REFERENCE_DIR / "SMT_NINE_demon_names.md",
-                    help="恶魔中译名 md（默认 ../reference/SMT_NINE_demon_names.md）")
-    ap.add_argument("--skill-names-md", type=Path, default=REFERENCE_DIR / "SMT_NINE_skill_names.md",
-                    help="技能中译名 md（默认 ../reference/SMT_NINE_skill_names.md）")
+    ap.add_argument("--demon-names-md", type=Path, default=Path("SMT_NINE_demon_names.md"),
+                    help="恶魔中译名 md（默认 SMT_NINE_demon_names.md）")
+    ap.add_argument("--skill-names-md", type=Path, default=Path("SMT_NINE_skill_names.md"),
+                    help="技能中译名 md（默认 SMT_NINE_skill_names.md）")
     ap.add_argument("--extra-chars-file", type=Path, default=None, help="额外补字文本（UTF-8，可选）")
     ap.add_argument("--common-chars-file", type=Path, default=Path("Common_3000.txt"),
                     help="常用字列表（UTF-8，默认 Common_3000.txt；仅取其中汉字）")

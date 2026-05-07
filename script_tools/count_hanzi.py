@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 统计所有翻译文件中 english 字段的汉字频率
-只统计中文翻译部分，不统计日文原文
+只统计英文翻译部分，不统计日文原文
 """
 
 import json
@@ -34,7 +34,7 @@ def is_hanzi(ch: str) -> bool:
 
 
 def extract_english_texts(data, texts: list):
-    """从JSON数据中提取所有中文翻译字段"""
+    """从JSON数据中提取所有英文翻译字段"""
     if isinstance(data, dict):
         for key, value in data.items():
             if key in {"english", "script_english", "scriptf_english"} and value and isinstance(value, str):
@@ -69,7 +69,7 @@ def load_tbl_chars(tbl_path: Path) -> set:
 
 
 def main():
-    # 收集所有中文翻译文本
+    # 收集所有英文翻译文本
     all_texts = []
     json_files = sorted(
         jf for jf in TRANSLATED_DIR.glob("*.json")
@@ -114,10 +114,9 @@ def main():
     sorted_all = counter.most_common()
 
     # 写出完整频率表
-    out_path = SCRIPT_DIR / "data" / "hanzi_frequency.txt"
-    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path = SCRIPT_DIR / "hanzi_frequency.txt"
     with open(out_path, 'w', encoding='utf-8') as f:
-        f.write(f"SMT NINE 中文翻译汉字频率统计\n")
+        f.write(f"SMT NINE 英文翻译汉字频率统计\n")
         f.write(f"{'='*50}\n")
         f.write(f"翻译文件数: {len(json_files)}\n")
         f.write(f"翻译条目数: {len(all_texts)}\n")

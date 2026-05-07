@@ -3,7 +3,7 @@
 Patch RTSScript.bin inside the xemu Xbox HDD (qcow2 + FATX).
 
 Usage:
-    python patch_hdd_rts.py <new_rts_file> --hdd <qcow2_path>
+    python patch_hdd_rts.py <new_rts_file> [--hdd <qcow2_path>]
 """
 import argparse
 import struct
@@ -204,8 +204,8 @@ def cluster_to_virt(data_area_virt, cluster_num, fatx_cluster_size):
 def main():
     ap = argparse.ArgumentParser(description='Patch RTSScript.bin in Xbox HDD qcow2')
     ap.add_argument('new_rts', type=Path, help='Path to new RTSScript.bin')
-    ap.add_argument('--hdd', type=Path, required=True,
-                    help='Path to the xemu HDD qcow2 image')
+    ap.add_argument('--hdd', type=Path,
+                    default=Path('xbox_hdd.qcow2'))
     ap.add_argument('--dry-run', action='store_true', help='Read-only, do not write')
     args = ap.parse_args()
 

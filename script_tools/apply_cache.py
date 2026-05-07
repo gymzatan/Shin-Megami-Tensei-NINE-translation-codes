@@ -18,8 +18,6 @@ CACHE_DIR = SCRIPT_DIR / "cache"
 DEFAULT_CANONICAL_CACHE_PATH = CACHE_DIR / "translation_cache.json"
 DEFAULT_EVE_CACHE_PATH = CACHE_DIR / "EVE_cache.json"
 DEFAULT_RL_CACHE_PATH = CACHE_DIR / "RL_cache.json"
-DEFAULT_EVE_WINDOW_AUTHORITY_CACHE_PATH: Path | None = None
-DEFAULT_RL_WINDOW_AUTHORITY_CACHE_PATH: Path | None = None
 DEFAULT_TRANSLATED_DIR = SCRIPT_DIR / "translated"
 
 _ZEN_SP = "\u3000"
@@ -186,7 +184,7 @@ def _normalize_cache_record_speaker_fields(record: dict) -> dict:
     def _line_key(value: object) -> str:
         return str(value or "").replace("\u3000", " ").strip()
 
-    en = str(normalized.get("en") or "")
+    cn = str(normalized.get("en") or "")
     speaker_en = str(normalized.get("speaker_en") or "")
     body_en = str(normalized.get("body_en") or "")
     speaker_source = str(normalized.get("speaker_source") or "")
@@ -206,13 +204,13 @@ def _normalize_cache_record_speaker_fields(record: dict) -> dict:
 
     if speaker_source == "inherited":
         if body_en:
-            en = body_en
+            cn = body_en
     elif speaker_en:
-        en = speaker_en + ("\n" + body_en if body_en else "")
+        cn = speaker_en + ("\n" + body_en if body_en else "")
     elif body_en:
-        en = body_en
+        cn = body_en
 
-    normalized["en"] = en
+    normalized["en"] = cn
     normalized["speaker_en"] = speaker_en
     normalized["body_en"] = body_en
     return normalized
@@ -226,7 +224,7 @@ def load_canonical_cache_records(cache_path: Path) -> Dict[str, List[dict]]:
     if isinstance(data, dict) and isinstance(data.get("entries"), list):
         raw_entries = data["entries"]
     elif isinstance(data, dict):
-        raw_entries = [{"jp": jp, "en": en, "refs": []} for jp, en in data.items()]
+        raw_entries = [{"jp": jp, "en": cn, "refs": []} for jp, cn in data.items()]
     else:
         raw_entries = []
 
@@ -235,13 +233,13 @@ def load_canonical_cache_records(cache_path: Path) -> Dict[str, List[dict]]:
         if not isinstance(raw_entry, dict):
             continue
         jp = raw_entry.get("jp")
-        en = raw_entry.get("en")
-        if not isinstance(jp, str) or not isinstance(en, str):
+        cn = raw_entry.get("en")
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
 
         record = {
             "jp": jp,
-            "en": en,
+            "en": cn,
             "refs": _normalize_refs(raw_entry.get("refs")),
             "ref_files": _normalize_ref_files(raw_entry.get("refs")),
             **_copy_cache_record_extras(raw_entry),
@@ -289,21 +287,21 @@ def load_exact_cache_records(cache_path: Path) -> Dict[tuple[str, str, int], dic
         side_name = _normalize_cache_side(raw_entry.get("side"))
         offset = raw_entry.get("offset")
         jp = raw_entry.get("jp")
-        en = raw_entry.get("en")
+        cn = raw_entry.get("en")
         if not isinstance(file_name, str) or not file_name.strip():
             continue
         if side_name is None:
             continue
         if not isinstance(offset, int) or isinstance(offset, bool):
             continue
-        if not isinstance(jp, str) or not isinstance(en, str):
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
         record = {
             "file": file_name.strip(),
             "side": side_name,
             "offset": int(offset),
             "jp": jp,
-            "en": en,
+            "en": cn,
             **_copy_cache_record_extras(raw_entry),
         }
         route = _normalize_cache_side(raw_entry.get("route"))
@@ -332,18 +330,18 @@ def load_exact_text_cache_records(cache_path: Path) -> Dict[str, List[dict]]:
         file_name = raw_entry.get("file")
         side_name = _normalize_cache_side(raw_entry.get("side"))
         jp = raw_entry.get("jp")
-        en = raw_entry.get("en")
+        cn = raw_entry.get("en")
         if not isinstance(file_name, str) or not file_name.strip():
             continue
         if side_name is None:
             continue
-        if not isinstance(jp, str) or not isinstance(en, str):
+        if not isinstance(jp, str) or not isinstance(cn, str):
             continue
         record = {
             "file": file_name.strip(),
             "side": side_name,
             "jp": jp,
-            "en": en,
+            "en": cn,
             "route": side_name,
             **_copy_cache_record_extras(raw_entry),
         }
@@ -373,13 +371,13 @@ def load_window_cache_records(cache_path: Path) -> Dict[tuple[str, str], dict]:
             continue
         if not isinstance(jp, str):
             continue
-        en = raw_entry.get("en")
-        if not isinstance(en, str):
+        cn = raw_entry.get("en")
+        if not isinstance(cn, str):
             continue
         route = _normalize_cache_side(raw_entry.get("route"))
         if route is None:
             route = "common"
-        record = {"jp": jp, "en": en, "route": route}
+        record = {"jp": jp, "en": cn, "route": route}
         for key, value in _copy_cache_record_extras(raw_entry).items():
             record[key] = value
         record = _normalize_cache_record_speaker_fields(record)
@@ -398,29 +396,17 @@ def load_cache_bundle(
     claude_rl_output_path: Sequence[Path] | Path,
 ) -> dict[str, object]:
     canonical = load_canonical_cache_records(canonical_cache_path)
-    eve_window_authority = (
-        load_window_cache_records(DEFAULT_EVE_WINDOW_AUTHORITY_CACHE_PATH)
-        if DEFAULT_EVE_WINDOW_AUTHORITY_CACHE_PATH is not None
-        and DEFAULT_EVE_WINDOW_AUTHORITY_CACHE_PATH.exists()
-        else {}
-    )
-    rl_window_authority = (
-        load_window_cache_records(DEFAULT_RL_WINDOW_AUTHORITY_CACHE_PATH)
-        if DEFAULT_RL_WINDOW_AUTHORITY_CACHE_PATH is not None
-        and DEFAULT_RL_WINDOW_AUTHORITY_CACHE_PATH.exists()
-        else {}
-    )
     return {
         "canonical": canonical,
         "canonical_exact": load_exact_cache_records(canonical_cache_path),
         "eve": load_window_cache_records(eve_cache_path),
         "eve_exact": load_exact_cache_records(eve_cache_path),
         "eve_text": load_exact_text_cache_records(eve_cache_path),
-        "eve_window_authority": eve_window_authority,
+        "eve_window_authority": {},
         "rl": load_window_cache_records(rl_cache_path),
         "rl_exact": load_exact_cache_records(rl_cache_path),
         "rl_text": load_exact_text_cache_records(rl_cache_path),
-        "rl_window_authority": rl_window_authority,
+        "rl_window_authority": {},
         "reviewed": load_reviewed_output_bundle(
             canonical_output_path=claude_canonical_output_path,
             eve_output_path=claude_eve_output_path,
@@ -433,17 +419,17 @@ def _is_rl_style(jp_lines: List[str]) -> bool:
     return len(jp_lines) >= 2 and all(line.startswith(_ZEN_SP) for line in jp_lines)
 
 
-def _apply_rl_padding(jp_text: str, cn_text: str) -> str:
+def _apply_rl_padding(jp_text: str, en_text: str) -> str:
     if _ZEN_SP not in jp_text:
-        return cn_text
+        return en_text
     jp_lines = jp_text.split("\n")
     if not _is_rl_style(jp_lines):
-        return cn_text
+        return en_text
 
-    cn_lines = cn_text.split("\n")
+    en_lines = en_text.split("\n")
     has_trailing = any(line.endswith(_ZEN_SP * 2) for line in jp_lines)
     padded: List[str] = []
-    for idx, cn_line in enumerate(cn_lines):
+    for idx, en_line in enumerate(en_lines):
         jp_line = jp_lines[idx] if idx < len(jp_lines) else None
         leading = 2
         if jp_line is not None:
@@ -453,7 +439,7 @@ def _apply_rl_padding(jp_text: str, cn_text: str) -> str:
                     leading += 1
                 else:
                     break
-        stripped = cn_line.strip(_ZEN_SP)
+        stripped = en_line.strip(_ZEN_SP)
         content = _ZEN_SP * leading + stripped
         if has_trailing and len(content) < _RL_LINE_WIDTH:
             content += _ZEN_SP * (_RL_LINE_WIDTH - len(content))
@@ -605,9 +591,9 @@ def _resolve_rl_window_body_record(
     if not candidates:
         return None
 
-    unique_cn = {str(record.get("en") or "") for record in candidates}
+    unique_en = {str(record.get("en") or "") for record in candidates}
     unique_speaker = {str(record.get("speaker_en") or "") for record in candidates}
-    if len(unique_cn) == 1 and len(unique_speaker) == 1:
+    if len(unique_en) == 1 and len(unique_speaker) == 1:
         return candidates[0]
     return None
 
@@ -619,14 +605,14 @@ def _resolve_rl_window_record(
     raw_text: str,
 ) -> Optional[dict]:
     def project_single_chunk(chunk: dict, record: dict) -> Optional[str]:
-        chunk_cn = str(record.get("en") or "")
+        chunk_en = str(record.get("en") or "")
         quote = str(chunk.get("quote") or "")
         if quote:
             speaker_en = str(record.get("speaker_en") or "")
             if not speaker_en:
                 return None
-            chunk_cn = _merge_rl_speaker_chunk(speaker_en, quote, chunk_cn)
-        return chunk_cn
+            chunk_en = _merge_rl_speaker_chunk(speaker_en, quote, chunk_en)
+        return chunk_en
 
     def project_chunk_span(chunks: List[dict], start_index: int) -> Optional[tuple[int, List[str]]]:
         for span in range(2, len(chunks) - start_index + 1):
@@ -642,14 +628,14 @@ def _resolve_rl_window_record(
             record = _resolve_rl_window_body_record(records, side_name=side_name, body=combined_body)
             if not isinstance(record, dict):
                 continue
-            cn_lines = str(record.get("en") or "").split("\n")
+            en_lines = str(record.get("en") or "").split("\n")
             expected_counts = [len(str(chunk.get("body") or "").split("\n")) for chunk in span_chunks]
-            if sum(expected_counts) != len(cn_lines):
+            if sum(expected_counts) != len(en_lines):
                 continue
             projected_span: List[str] = []
             cursor = 0
             for chunk, line_count in zip(span_chunks, expected_counts):
-                piece = "\n".join(cn_lines[cursor : cursor + line_count])
+                piece = "\n".join(en_lines[cursor : cursor + line_count])
                 cursor += line_count
                 piece_record = dict(record)
                 piece_record["en"] = piece
@@ -675,10 +661,10 @@ def _resolve_rl_window_record(
 
         record = _resolve_rl_window_body_record(records, side_name=side_name, body=body)
         if isinstance(record, dict):
-            chunk_cn = project_single_chunk(chunk, record)
-            if chunk_cn is None:
+            chunk_en = project_single_chunk(chunk, record)
+            if chunk_en is None:
                 return None
-            projected_chunks.append(chunk_cn)
+            projected_chunks.append(chunk_en)
             index += 1
             continue
 
@@ -798,19 +784,19 @@ def _load_reviewed_output_records(paths: Sequence[Path] | Path, *, expected_targ
                 file_name = entry.get("file")
                 side_name = _normalize_cache_side(entry.get("side"))
                 offset = entry.get("offset")
-                en = entry.get("en")
+                cn = entry.get("en")
                 if not isinstance(file_name, str) or not file_name.strip():
                     raise CacheSyncFailure(f"Claude 输出缺少 file: {path}:{line_no}")
                 if side_name is None:
                     raise CacheSyncFailure(f"Claude 输出 side 非法: {path}:{line_no}")
                 if not isinstance(offset, int) or isinstance(offset, bool):
                     raise CacheSyncFailure(f"Claude 输出 offset 非法: {path}:{line_no}")
-                if not isinstance(en, str):
-                    raise CacheSyncFailure(f"Claude 输出缺少 en: {path}:{line_no}")
+                if not isinstance(cn, str):
+                    raise CacheSyncFailure(f"Claude 输出缺少 cn: {path}:{line_no}")
 
                 key = (file_name.strip(), side_name, int(offset))
                 previous_source = record_sources.get(key)
-                if previous_source == path and key in records and records[key].get("en") != en:
+                if previous_source == path and key in records and records[key].get("en") != cn:
                     raise CacheSyncFailure(f"Claude 输出存在冲突重复键: {path}:{line_no}: {key}")
 
                 normalized = {
@@ -818,7 +804,7 @@ def _load_reviewed_output_records(paths: Sequence[Path] | Path, *, expected_targ
                     "file": key[0],
                     "side": side_name,
                     "offset": key[2],
-                    "en": en,
+                    "en": cn,
                 }
                 speaker_en = entry.get("speaker_en")
                 body_en = entry.get("body_en")
@@ -1017,11 +1003,11 @@ def _resolve_window_record(
         record = records.get((side_name, body_text)) or records.get(("common", body_text))
         if not isinstance(record, dict):
             return None
-        en = str(record.get("en") or "")
+        cn = str(record.get("en") or "")
         speaker_en = str(record.get("speaker_en") or "")
         if speaker and speaker_en:
             merged = dict(record)
-            merged["en"] = speaker_en + "\n" + en
+            merged["en"] = speaker_en + "\n" + cn
             return merged
         return record
     return None
@@ -1069,11 +1055,9 @@ def _print_cache_summary(cache_bundle: dict[str, object], *, group: str, path: P
     exact_records = cache_bundle.get(f"{group}_exact")
     text_records = cache_bundle.get(f"{group}_text")
     window_records = cache_bundle.get(group)
-    authority_records = cache_bundle.get(f"{group}_window_authority")
     print(f"  exact记录数: {len(exact_records) if isinstance(exact_records, dict) else 0}")
     print(f"  exact文本键数: {len(text_records) if isinstance(text_records, dict) else 0}")
     print(f"  当前window索引数: {len(window_records) if isinstance(window_records, dict) else 0}")
-    print(f"  旧window authority记录数: {len(authority_records) if isinstance(authority_records, dict) else 0}")
 
 
 def _sync_part_lines(
@@ -1114,7 +1098,7 @@ def _sync_part_lines(
 def _synthesize_option_part_lines(
     item: dict,
     *,
-    cn_text: str,
+    en_text: str,
     text_family_key: Optional[str],
     storage_lines_key: Optional[str],
     parts_key: str,
@@ -1133,7 +1117,7 @@ def _synthesize_option_part_lines(
         return None
 
     storage_lines = [str(line or "") for line in raw_storage_lines]
-    translated_lines = str(cn_text or "").split("\n") if cn_text else []
+    translated_lines = str(en_text or "").split("\n") if en_text else []
     if len(translated_lines) == expected_count:
         return translated_lines
 
@@ -1155,7 +1139,7 @@ def _synthesize_option_part_lines(
 def _synthesize_placeholder_part_lines(
     item: dict,
     *,
-    cn_text: str,
+    en_text: str,
     storage_lines_key: Optional[str],
     parts_key: str,
     part_line_map_key: str,
@@ -1173,34 +1157,35 @@ def _synthesize_placeholder_part_lines(
     if not any(_is_pure_placeholder_expansion_line(line) for line in storage_lines):
         return None
 
-    translated_lines = str(cn_text or "").split("\n") if cn_text else []
-    translatable_slot_count = sum(
-        1
-        for line in storage_lines
-        if not _is_nonvisible_option_line(line)
-        and not _is_pure_placeholder_expansion_line(line)
-    )
-    if translatable_slot_count != len(translated_lines):
-        return None
+    translated_lines = str(en_text or "").split("\n") if en_text else []
 
     replacement: List[str] = []
     translated_idx = 0
     for storage_line in storage_lines:
         if _is_pure_placeholder_expansion_line(storage_line):
+            if (
+                translated_idx < len(translated_lines)
+                and translated_lines[translated_idx] == storage_line
+            ):
+                translated_idx += 1
             replacement.append(storage_line)
             continue
         if _is_nonvisible_option_line(storage_line):
             replacement.append("")
             continue
+        if translated_idx >= len(translated_lines):
+            return None
         replacement.append(translated_lines[translated_idx])
         translated_idx += 1
+    if translated_idx != len(translated_lines):
+        return None
     return replacement
 
 
 def _synthesize_direct_part_lines(
     item: dict,
     *,
-    cn_text: str,
+    en_text: str,
     storage_lines_key: Optional[str],
     parts_key: str,
     part_line_map_key: str,
@@ -1215,7 +1200,7 @@ def _synthesize_direct_part_lines(
         return None
 
     storage_lines = [str(line or "") for line in raw_storage_lines]
-    translated_lines = str(cn_text or "").split("\n") if cn_text else []
+    translated_lines = str(en_text or "").split("\n") if en_text else []
     if len(translated_lines) != expected_count:
         return None
 
@@ -1233,7 +1218,7 @@ def _synthesize_direct_part_lines(
 def _synthesize_structural_slot_part_lines(
     item: dict,
     *,
-    cn_text: str,
+    en_text: str,
     storage_lines_key: Optional[str],
     parts_key: str,
     part_line_map_key: str,
@@ -1248,7 +1233,7 @@ def _synthesize_structural_slot_part_lines(
         return None
 
     storage_lines = [str(line or "") for line in raw_storage_lines]
-    translated_lines = str(cn_text or "").split("\n") if cn_text else []
+    translated_lines = str(en_text or "").split("\n") if en_text else []
     structural_slot_count = 0
     replacement: List[str] = []
     translated_idx = 0
@@ -1337,7 +1322,7 @@ def _derive_body_slot_line_counts(
 def _synthesize_body_mapped_part_lines(
     item: dict,
     *,
-    cn_text: str,
+    en_text: str,
     storage_lines_key: Optional[str],
     body_text_key: Optional[str],
     parts_key: str,
@@ -1361,7 +1346,7 @@ def _synthesize_body_mapped_part_lines(
     if counts is None or len(counts) != expected_count:
         return None
 
-    translated_lines = str(cn_text or "").split("\n") if cn_text else []
+    translated_lines = str(en_text or "").split("\n") if en_text else []
     if sum(counts) != len(translated_lines):
         return None
 
@@ -1381,7 +1366,7 @@ def _synthesize_body_mapped_part_lines(
     return replacement
 
 
-def _sync_common_side_cn_fields(item: dict, *, side: str) -> bool:
+def _sync_common_side_en_fields(item: dict, *, side: str) -> bool:
     changed = False
     for base_key, side_key in (
         ("english", f"{side}_english"),
@@ -1404,7 +1389,7 @@ def _sync_common_side_cn_fields(item: dict, *, side: str) -> bool:
 def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
     english = str(item.get("english") or "")
     body_en = str(item.get("body_en") or "")
-    target_cn = body_en if body_en else english
+    target_en = body_en if body_en else english
 
     part_lines_key = f"{side}_part_lines"
     existing_part_lines = item.get(part_lines_key)
@@ -1425,7 +1410,7 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
 
     synthesized = _synthesize_body_mapped_part_lines(
         item,
-        cn_text=target_cn,
+        en_text=target_en,
         storage_lines_key=f"{side}_storage_jp_lines",
         body_text_key=f"{side}_body_text",
         parts_key=parts_key,
@@ -1434,7 +1419,7 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
     if synthesized is None:
         synthesized = _synthesize_body_mapped_part_lines(
             item,
-            cn_text=target_cn,
+            en_text=target_en,
             storage_lines_key=f"{side}_storage_jp_lines",
             body_text_key="body_text",
             parts_key=parts_key,
@@ -1445,14 +1430,14 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
         synthesized = _synthesize_direct_part_lines(
             item,
             storage_lines_key=f"{side}_storage_jp_lines",
-            cn_text=english,
+            en_text=english,
             parts_key=parts_key,
             part_line_map_key=part_line_map_key,
         )
     if synthesized is None:
         synthesized = _synthesize_option_part_lines(
             item,
-            cn_text=english,
+            en_text=english,
             text_family_key=f"{side}_vm_text_family",
             storage_lines_key=f"{side}_storage_jp_lines",
             parts_key=parts_key,
@@ -1461,7 +1446,7 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
     if synthesized is None:
         synthesized = _synthesize_placeholder_part_lines(
             item,
-            cn_text=english,
+            en_text=english,
             storage_lines_key=f"{side}_storage_jp_lines",
             parts_key=parts_key,
             part_line_map_key=part_line_map_key,
@@ -1469,7 +1454,7 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
     if synthesized is None:
         synthesized = _synthesize_structural_slot_part_lines(
             item,
-            cn_text=english,
+            en_text=english,
             storage_lines_key=f"{side}_storage_jp_lines",
             parts_key=parts_key,
             part_line_map_key=part_line_map_key,
@@ -1482,15 +1467,15 @@ def _sync_common_side_part_lines(item: dict, *, side: str) -> bool:
     return True
 
 
-def _split_cn_components(
+def _split_en_components(
     *,
     item: dict,
-    cn_text: str,
+    en_text: str,
     speaker_source_key: Optional[str],
     speaker_key: Optional[str],
     body_text_key: Optional[str],
 ) -> tuple[str, str]:
-    if not cn_text:
+    if not en_text:
         return "", ""
     if isinstance(speaker_source_key, str) and speaker_source_key:
         item_speaker_source = str(item.get(speaker_source_key) or "")
@@ -1499,14 +1484,14 @@ def _split_cn_components(
     item_speaker = str(item.get(speaker_key) or "") if isinstance(speaker_key, str) else ""
     item_body_text = str(item.get(body_text_key) or "") if isinstance(body_text_key, str) else ""
     if item_speaker_source == "inherited":
-        return "", cn_text
+        return "", en_text
     if not item_speaker.strip() or not item_body_text.strip():
         return "", ""
     body_lines = item_body_text.split("\n")
-    cn_lines = cn_text.split("\n")
-    if len(cn_lines) != len(body_lines) + 1:
+    en_lines = en_text.split("\n")
+    if len(en_lines) != len(body_lines) + 1:
         return "", ""
-    return cn_lines[0], "\n".join(cn_lines[1:])
+    return en_lines[0], "\n".join(en_lines[1:])
 
 
 def _sync_item(
@@ -1541,7 +1526,7 @@ def _sync_item(
             return False, False
         synthesized = _synthesize_structural_slot_part_lines(
             item,
-            cn_text=str(item.get(english_key) or ""),
+            en_text=str(item.get(english_key) or ""),
             storage_lines_key=storage_lines_key,
             parts_key=parts_key,
             part_line_map_key=part_line_map_key,
@@ -1606,7 +1591,7 @@ def _sync_item(
         if part_lines_key and storage_lines_key and parts_key and part_line_map_key:
             synthesized_part_lines = _synthesize_structural_slot_part_lines(
                 item,
-                cn_text=str(item.get(english_key) or ""),
+                en_text=str(item.get(english_key) or ""),
                 storage_lines_key=storage_lines_key,
                 parts_key=parts_key,
                 part_line_map_key=part_line_map_key,
@@ -1628,7 +1613,7 @@ def _sync_item(
             changed = True
         return changed, False
 
-    cached_cn = str(record.get("en") or "")
+    cached_en = str(record.get("en") or "")
     if rl_mode:
         projected_rl_record: Optional[dict] = None
         window_records = cache_bundle.get(f"{cache_group}_window_authority")
@@ -1644,7 +1629,7 @@ def _sync_item(
                 projected_rl_record = projected
         if projected_rl_record is not None:
             record = {**record, **projected_rl_record}
-            cached_cn = str(record.get("en") or "")
+            cached_en = str(record.get("en") or "")
         # Cache CN already contains correct RL indentation;
         # skip _apply_rl_padding / _add_rl_speaker_indent to avoid double-processing.
 
@@ -1656,10 +1641,12 @@ def _sync_item(
         item_speaker_source = str(item.get("speaker_source") or "")
     item_speaker = str(item.get(speaker_key) or "") if isinstance(speaker_key, str) else ""
     item_body_text = str(item.get(body_text_key) or "") if isinstance(body_text_key, str) else ""
-    if cached_cn and (not cached_speaker_en and not cached_body_en):
-        inferred_speaker_en, inferred_body_en = _split_cn_components(
+    if item_body_text.strip() and cached_speaker_en and not cached_body_en and cached_en == cached_speaker_en:
+        return False, False
+    if cached_en and (not cached_speaker_en and not cached_body_en):
+        inferred_speaker_en, inferred_body_en = _split_en_components(
             item=item,
-            cn_text=cached_cn,
+            en_text=cached_en,
             speaker_source_key=speaker_source_key,
             speaker_key=speaker_key,
             body_text_key=body_text_key,
@@ -1670,15 +1657,15 @@ def _sync_item(
             cached_body_en = inferred_body_en
     if item_speaker_source == "inherited":
         if cached_body_en:
-            cached_cn = cached_body_en
-    elif item_speaker.strip() and cached_speaker_en:
-        cached_cn = cached_speaker_en + ("\n" + cached_body_en if cached_body_en else "")
+            cached_en = cached_body_en
+    elif item_speaker.strip() and cached_speaker_en and (cached_body_en or not item_body_text.strip()):
+        cached_en = cached_speaker_en + ("\n" + cached_body_en if cached_body_en else "")
     elif cached_body_en and not item_speaker.strip():
-        cached_cn = cached_body_en
+        cached_en = cached_body_en
 
     changed = False
-    if str(item.get(english_key) or "") != cached_cn:
-        item[english_key] = cached_cn
+    if str(item.get(english_key) or "") != cached_en:
+        item[english_key] = cached_en
         changed = True
     if isinstance(speaker_en_key, str):
         if str(item.get(speaker_en_key) or "") != cached_speaker_en:
@@ -1711,7 +1698,7 @@ def _sync_item(
         else:
             synthesized_part_lines = _synthesize_option_part_lines(
                 item,
-                cn_text=cached_cn,
+                en_text=cached_en,
                 text_family_key=text_family_key,
                 storage_lines_key=storage_lines_key,
                 parts_key=parts_key,
@@ -1723,7 +1710,7 @@ def _sync_item(
             elif synthesized_part_lines is None:
                 synthesized_part_lines = _synthesize_placeholder_part_lines(
                     item,
-                    cn_text=cached_cn,
+                    en_text=cached_en,
                     storage_lines_key=storage_lines_key,
                     parts_key=parts_key,
                     part_line_map_key=part_line_map_key,
@@ -1734,7 +1721,7 @@ def _sync_item(
             if synthesized_part_lines is None:
                 synthesized_part_lines = _synthesize_structural_slot_part_lines(
                     item,
-                    cn_text=cached_cn,
+                    en_text=cached_en,
                     storage_lines_key=storage_lines_key,
                     parts_key=parts_key,
                     part_line_map_key=part_line_map_key,
@@ -1845,7 +1832,7 @@ def _make_side_rows(data: dict, side_name: str) -> List[dict]:
 def _fill_sequence_rows(
     rows: Sequence[dict],
     *,
-    cn_text: str,
+    en_text: str,
 ) -> bool:
     if not rows:
         return False
@@ -1860,25 +1847,25 @@ def _fill_sequence_rows(
         if not body_text.strip():
             return False
         body_counts.append(len(body_text.split("\n")))
-    cn_lines = cn_text.split("\n")
+    en_lines = en_text.split("\n")
     expected_total = 1 + sum(body_counts)
-    if len(cn_lines) != expected_total:
+    if len(en_lines) != expected_total:
         return False
-    speaker_en = cn_lines[0]
+    speaker_en = en_lines[0]
     cursor = 1
     changed = False
     for index, row in enumerate(rows):
         line_count = body_counts[index]
-        body_en = "\n".join(cn_lines[cursor : cursor + line_count])
+        body_en = "\n".join(en_lines[cursor : cursor + line_count])
         cursor += line_count
         item = row["item"]
         english_key = str(row["english_key"])
         speaker_en_key = str(row["speaker_en_key"])
         body_en_key = str(row["body_en_key"])
         speaker_source = str(row.get("speaker_source") or "")
-        projected_cn = body_en if speaker_source == "inherited" else speaker_en + ("\n" + body_en if body_en else "")
+        projected_en = body_en if speaker_source == "inherited" else speaker_en + ("\n" + body_en if body_en else "")
         if not str(item.get(english_key) or "").strip():
-            item[english_key] = projected_cn
+            item[english_key] = projected_en
             changed = True
         if speaker_en_key and not str(item.get(speaker_en_key) or "").strip():
             item[speaker_en_key] = speaker_en
@@ -1889,7 +1876,7 @@ def _fill_sequence_rows(
     return changed
 
 
-def _project_canonical_sequence_cn(
+def _project_canonical_sequence_en(
     data: dict,
     *,
     file_name: str,
@@ -1949,10 +1936,10 @@ def _project_canonical_sequence_cn(
                 )
                 if not isinstance(record, dict):
                     continue
-                cn_text = str(record.get("en") or "")
-                if not cn_text.strip():
+                en_text = str(record.get("en") or "")
+                if not en_text.strip():
                     continue
-                if _fill_sequence_rows(candidate_rows, cn_text=cn_text):
+                if _fill_sequence_rows(candidate_rows, en_text=en_text):
                     changed_count += 1
                 matched = True
                 break
@@ -2023,7 +2010,35 @@ def sync_json_file(
             if cat == "common":
                 common_side_changed = False
                 for side in ("script", "scriptf"):
-                    if _sync_common_side_cn_fields(item, side=side):
+                    side_changed, side_found = _sync_item(
+                        item,
+                        file_name=path.name,
+                        cache_bundle=cache_bundle,
+                        cache_group=cache_group,
+                        rl_mode=rl_mode,
+                        side_name=side,
+                        text_key=f"{side}_text" if f"{side}_text" in item else "text",
+                        english_key=f"{side}_english",
+                        offset_key=f"{side}_offset" if f"{side}_offset" in item else "offset",
+                        speaker_source_key=f"{side}_speaker_source" if f"{side}_speaker_source" in item else "speaker_source",
+                        speaker_en_key=f"{side}_speaker_en",
+                        body_en_key=f"{side}_body_en",
+                        speaker_key=f"{side}_speaker" if f"{side}_speaker" in item else "speaker",
+                        body_text_key=f"{side}_body_text" if f"{side}_body_text" in item else "body_text",
+                        text_family_key=f"{side}_vm_text_family" if f"{side}_vm_text_family" in item else "vm_text_family",
+                        storage_lines_key=f"{side}_storage_jp_lines" if f"{side}_storage_jp_lines" in item else "storage_jp_lines",
+                        parts_key=f"{side}_parts" if f"{side}_parts" in item else "parts",
+                        part_line_map_key=f"{side}_part_line_map" if f"{side}_part_line_map" in item else "part_line_map",
+                        part_lines_key=f"{side}_part_lines",
+                        record_part_line_keys=(f"{side}_part_lines", "part_lines"),
+                        clear_unmatched=clear_unmatched,
+                    )
+                    if side_found:
+                        covered += 1
+                        if side_changed:
+                            common_side_changed = True
+                        continue
+                    if _sync_common_side_en_fields(item, side=side):
                         common_side_changed = True
                     if _sync_common_side_part_lines(item, side=side):
                         common_side_changed = True
@@ -2065,7 +2080,7 @@ def sync_json_file(
                 missing += 1
 
     if cache_group == "canonical":
-        projected = _project_canonical_sequence_cn(
+        projected = _project_canonical_sequence_en(
             data,
             file_name=path.name,
             cache_bundle=cache_bundle,
@@ -2113,11 +2128,10 @@ def main() -> None:
     print("=" * 60)
     print("以三份权威 cache 精确覆盖 translated")
     print("  规则: 默认精确读取 translation_cache / EVE_cache / RL_cache")
-    print("  规则: 若提供旧 authority cache 路径，也只作为兼容输入，不会覆盖 cache 的 exact 命中")
     print("  规则: 默认不读取任何 reviewed JSONL；只有显式传参时才按 (target_cache, file, side, offset) 精确补齐")
     print("  规则: canonical 按 file + offset + exact JP 命中；EVE/RL 按 exact JP 或 speaker+body exact 命中")
     if args.clear_unmatched:
-        print("  规则: 未命中权威 cache 的现有中文与 part_lines 会被清空")
+        print("  规则: 未命中权威 cache 的现有英文与 part_lines 会被清空")
     print("=" * 60)
     print()
     _print_cache_summary(cache_bundle, group="canonical", path=args.canonical_cache)

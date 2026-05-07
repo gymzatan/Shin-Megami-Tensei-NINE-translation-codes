@@ -6,9 +6,9 @@ This package keeps the current reproducible main chain, which means a small numb
 
 The package currently includes:
 
-- `SMTNINE_f24_clean_script/SimSun.ttf`
-- `SMTNINE_f24_clean_script/NSimSun.ttf`
-- `SMTNINE_f24_clean_script/simhei.ttf`
+- `font_pipeline/SimSun.ttf`
+- `font_pipeline/NSimSun.ttf`
+- `font_pipeline/simhei.ttf`
 
 Their role in the current workflow:
 
@@ -56,6 +56,6 @@ Do not redistribute these original assets with the source package unless you are
 
 If the goal is to publish source code instead of a complete runnable package, the safest approach is usually:
 
-1. keep the scripts, review files, caches, `translated_v2`, mapping tables, and documentation
+1. keep the scripts, review files, caches, `translated`, mapping tables, and documentation
 2. decide whether to remove `SimSun.ttf`, `NSimSun.ttf`, and `simhei.ttf`
 3. require users to provide their own original game dump and external tools

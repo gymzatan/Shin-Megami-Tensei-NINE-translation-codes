@@ -165,15 +165,9 @@
       "scriptf_vm_block_start": 54,
       "scriptf_vm_block_end": 69,
       "english": "",
-      "script_part_lines": [
-        "哎呀"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -413,19 +407,9 @@
       "english": "",
       "speaker_en": "",
       "body_en": "",
-      "script_part_lines": [
-        "哎呀",
-        "哎呀",
-        "要下来了吗？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀",
-        "哎呀",
-        "要下来了吗？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": ""
@@ -604,25 +588,13 @@
       "scriptf_vm_block_start": 146,
       "scriptf_vm_block_end": 185,
       "english": "",
-      "script_part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "body_en": "",
-      "part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ]
+      "body_en": ""
     },
     {
       "offset": 185,
@@ -774,15 +746,9 @@
       "scriptf_vm_block_start": 185,
       "scriptf_vm_block_end": 237,
       "english": "",
-      "script_part_lines": [
-        "哎呀"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -940,15 +906,9 @@
       "scriptf_vm_block_end": 248,
       "english": "",
       "speaker_en": "",
-      "script_part_lines": [
-        "希望有朝一日"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "希望有朝一日"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": ""
@@ -1178,27 +1138,12 @@
       "scriptf_vm_block_start": 290,
       "scriptf_vm_block_end": 327,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "还不",
-        "下去呀？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "还不",
-        "下去呀？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "还不",
-        "下去呀？"
-      ],
       "body_en": ""
     },
     {
@@ -1423,19 +1368,9 @@
       "scriptf_vm_block_start": 327,
       "scriptf_vm_block_end": 341,
       "english": "",
-      "script_part_lines": [
-        "我还",
-        "不累",
-        "没问题的"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "我还",
-        "不累",
-        "没问题的"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -1666,27 +1601,12 @@
       "scriptf_vm_block_start": 344,
       "scriptf_vm_block_end": 381,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "怎么了",
-        "要下来了吗？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "怎么了",
-        "要下来了吗？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "怎么了",
-        "要下来了吗？"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 401,
@@ -1862,25 +1782,13 @@
       "scriptf_vm_block_start": 381,
       "scriptf_vm_block_end": 420,
       "english": "",
-      "script_part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "body_en": "",
-      "part_lines": [
-        "不好意思，想下去",
-        "还想继续骑"
-      ]
+      "body_en": ""
     },
     {
       "offset": 420,
@@ -2032,15 +1940,9 @@
       "scriptf_vm_block_start": 420,
       "scriptf_vm_block_end": 448,
       "english": "",
-      "script_part_lines": [
-        "哎呀"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -2305,30 +2207,12 @@
       "scriptf_vm_block_start": 457,
       "scriptf_vm_block_end": 491,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "好的",
-        "若有机会",
-        "再让你骑"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "好的",
-        "若有机会",
-        "再让你骑"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
-      "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "好的",
-        "若有机会",
-        "再让你骑"
-      ]
+      "scriptf_body_en": ""
     },
     {
       "offset": 536,
@@ -2522,24 +2406,12 @@
       "scriptf_vm_block_start": 528,
       "scriptf_vm_block_end": 562,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "不下来吗？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "不下来吗？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "不下来吗？"
-      ],
       "body_en": ""
     },
     {
@@ -2905,25 +2777,9 @@
       "scriptf_vm_block_start": 562,
       "scriptf_vm_block_end": 590,
       "english": "",
-      "script_part_lines": [
-        "那就",
-        "再多骑",
-        "一会儿吧",
-        "放心",
-        "老夫尚未",
-        "感到疲倦"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "那就",
-        "再多骑",
-        "一会儿吧",
-        "放心",
-        "老夫尚未",
-        "感到疲倦"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -3121,24 +2977,12 @@
       "scriptf_vm_block_start": 593,
       "scriptf_vm_block_end": 627,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "…嗯？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "…嗯？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "…嗯？"
-      ],
       "body_en": ""
     },
     {
@@ -3330,17 +3174,9 @@
       "scriptf_vm_block_start": 627,
       "scriptf_vm_block_end": 638,
       "english": "",
-      "script_part_lines": [
-        "怎么了你个混蛋",
-        "想下去了吗∪"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "怎么了你个混蛋",
-        "想下去了吗∪"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -3520,25 +3356,13 @@
       "scriptf_vm_block_start": 638,
       "scriptf_vm_block_end": 677,
       "english": "",
-      "script_part_lines": [
-        "抱歉，让我下去",
-        "还想继续骑"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "抱歉，让我下去",
-        "还想继续骑"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "body_en": "",
-      "part_lines": [
-        "抱歉，让我下去",
-        "还想继续骑"
-      ]
+      "body_en": ""
     },
     {
       "offset": 677,
@@ -3690,15 +3514,9 @@
       "scriptf_vm_block_start": 677,
       "scriptf_vm_block_end": 707,
       "english": "",
-      "script_part_lines": [
-        "哎呀"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -3846,22 +3664,13 @@
       "scriptf_vm_block_start": 707,
       "scriptf_vm_block_end": 714,
       "english": "",
-      "script_part_lines": [
-        "还不想下"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "还不想下"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "body_en": "",
-      "part_lines": [
-        "还不想下"
-      ]
+      "body_en": ""
     },
     {
       "offset": 716,
@@ -4088,27 +3897,12 @@
       "scriptf_vm_block_start": 714,
       "scriptf_vm_block_end": 745,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "哦想下去啊",
-        "你个混蛋！"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "哦想下去啊",
-        "你个混蛋！"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "哦想下去啊",
-        "你个混蛋！"
-      ],
       "body_en": ""
     },
     {
@@ -4333,19 +4127,9 @@
       "scriptf_vm_block_start": 745,
       "scriptf_vm_block_end": 759,
       "english": "",
-      "script_part_lines": [
-        "那就赶快",
-        "给我滚下去",
-        "章鱼！"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "那就赶快",
-        "给我滚下去",
-        "章鱼！"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -4609,30 +4393,12 @@
       "scriptf_vm_block_start": 796,
       "scriptf_vm_block_end": 836,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "这样这样",
-        "还不想下去啊",
-        "章鱼！"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "这样这样",
-        "还不想下去啊",
-        "章鱼！"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "这样这样",
-        "还不想下去啊",
-        "章鱼！"
-      ],
       "body_en": ""
     },
     {
@@ -4857,19 +4623,9 @@
       "scriptf_vm_block_start": 836,
       "scriptf_vm_block_end": 850,
       "english": "",
-      "script_part_lines": [
-        "…随你便",
-        "想骑多久骑多久",
-        "你个混蛋！"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "…随你便",
-        "想骑多久骑多久",
-        "你个混蛋！"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -5067,24 +4823,12 @@
       "scriptf_vm_block_start": 853,
       "scriptf_vm_block_end": 887,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "…啊？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "…啊？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "…啊？"
-      ],
       "body_en": ""
     },
     {
@@ -5276,17 +5020,9 @@
       "scriptf_vm_block_start": 887,
       "scriptf_vm_block_end": 898,
       "english": "",
-      "script_part_lines": [
-        "主人",
-        "已经想下来了吗？"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "主人",
-        "已经想下来了吗？"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -5466,25 +5202,13 @@
       "scriptf_vm_block_start": 898,
       "scriptf_vm_block_end": 937,
       "english": "",
-      "script_part_lines": [
-        "不好意思，让我下去",
-        "还想继续骑"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "不好意思，让我下去",
-        "还想继续骑"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "body_en": "",
-      "part_lines": [
-        "不好意思，让我下去",
-        "还想继续骑"
-      ]
+      "body_en": ""
     },
     {
       "offset": 937,
@@ -5651,15 +5375,9 @@
       "scriptf_vm_block_start": 937,
       "scriptf_vm_block_end": 968,
       "english": "",
-      "script_part_lines": [
-        "哎呀"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "哎呀"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -5863,17 +5581,9 @@
       "english": "",
       "body_en": "",
       "speaker_en": "",
-      "script_part_lines": [
-        "…明白了",
-        "放主人下来"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "…明白了",
-        "放主人下来"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": ""
@@ -6108,19 +5818,9 @@
       "english": "",
       "body_en": "",
       "speaker_en": "",
-      "script_part_lines": [
-        "下次有机会",
-        "本大爷的背",
-        "再骑上来吧"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "下次有机会",
-        "本大爷的背",
-        "再骑上来吧"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": ""
@@ -6383,30 +6083,12 @@
       "scriptf_vm_block_start": 1056,
       "scriptf_vm_block_end": 1096,
       "english": "",
-      "script_part_lines": [
-        "<FF><04>",
-        "嘎嗷嘎嗷",
-        "主人",
-        "还不下来"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "<FF><04>",
-        "嘎嗷嘎嗷",
-        "主人",
-        "还不下来"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
-      "part_lines": [
-        "<FF><04>",
-        "嘎嗷嘎嗷",
-        "主人",
-        "还不下来"
-      ],
       "body_en": ""
     },
     {
@@ -6565,15 +6247,9 @@
       "scriptf_vm_block_start": 1096,
       "scriptf_vm_block_end": 1104,
       "english": "",
-      "script_part_lines": [
-        "本大爷会加油的！"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "本大爷会加油的！"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": "",
@@ -7250,45 +6926,9 @@
       "english": "",
       "speaker_en": "",
       "body_en": "",
-      "script_part_lines": [
-        "快让我下去啦",
-        "老子不下，傻瓜！",
-        "让我下去",
-        "还不想下",
-        "再让你骑哦",
-        "快让我下去啦",
-        "老子不下，傻瓜！",
-        "让我下去",
-        "还不想下",
-        "让我下去啊，章鱼！",
-        "闭嘴往前走！",
-        "让我下去",
-        "大腿疼，要下去",
-        "前进，波奇！",
-        "想下去",
-        "还不想下"
-      ],
       "script_english": "",
       "script_speaker_en": "",
       "script_body_en": "",
-      "scriptf_part_lines": [
-        "快让我下去啦",
-        "老子不下，傻瓜！",
-        "让我下去",
-        "还不想下",
-        "再让你骑哦",
-        "快让我下去啦",
-        "老子不下，傻瓜！",
-        "让我下去",
-        "还不想下",
-        "让我下去啊，章鱼！",
-        "闭嘴往前走！",
-        "让我下去",
-        "大腿疼，要下去",
-        "前进，波奇！",
-        "想下去",
-        "还不想下"
-      ],
       "scriptf_english": "",
       "scriptf_speaker_en": "",
       "scriptf_body_en": ""

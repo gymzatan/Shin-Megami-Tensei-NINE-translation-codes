@@ -4624,8 +4624,8 @@ def generate_translation_template(results: Dict, output_dir: Path):
     # 写入共同文本模板
     with open(common_file, 'w', encoding='utf-8') as f:
         f.write("# SMT NINE 共同文本翻译模板\n")
-        f.write("# 格式: 日文|||中文\n")
-        f.write("# 请在|||后面填写中文翻译\n\n")
+        f.write("# 格式: 日文|||英文\n")
+        f.write("# 请在|||后面填写英文翻译\n\n")
 
         for text in sorted(common_texts):
             # 保留换行符
@@ -4639,8 +4639,8 @@ def generate_translation_template(results: Dict, output_dir: Path):
         f.write("# 格式: \n")
         f.write("# [FILE:文件名]\n")
         f.write("# @OFFSET:偏移\n")
-        f.write("# SCRIPT:日文|||中文\n")
-        f.write("# SCRIPTF:日文|||中文\n\n")
+        f.write("# SCRIPT:日文|||英文\n")
+        f.write("# SCRIPTF:日文|||英文\n\n")
 
         current_file = None
         for item in different_texts:
@@ -4682,8 +4682,8 @@ def main():
         # 尝试默认位置
         possible_tbls = [
             args.base_dir / 'Media' / 'SysFont' / 'sysfont.tbl',
-            args.base_dir / 'reference' / 'sysfont.tbl',
-            args.base_dir / 'font_pipeline' / 'sysfont.tbl',
+            args.base_dir / 'sysfont.tbl',
+            Path(__file__).parent.parent / 'font_pipeline' / 'sysfont.tbl',
         ]
         for p in possible_tbls:
             if p.exists():

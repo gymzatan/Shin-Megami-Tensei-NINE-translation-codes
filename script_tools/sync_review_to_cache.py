@@ -12,9 +12,10 @@ from rebuild_cache_from_extracted import _collect_json_files, _iter_cache_entrie
 
 
 SCRIPT_DIR = Path(__file__).parent
+CACHE_DIR = SCRIPT_DIR / "cache"
 DEFAULT_TRANSLATED_DIR = SCRIPT_DIR / "translated"
 DEFAULT_REVIEW_DIR = SCRIPT_DIR / "review"
-DEFAULT_CACHE_PATH = SCRIPT_DIR / "cache" / "translation_cache.json"
+DEFAULT_CACHE_PATH = CACHE_DIR / "translation_cache.json"
 KANA_RE = re.compile(r"[ぁ-ゟァ-ヶヷ-ヺ]")
 
 
@@ -50,19 +51,19 @@ def _copy_review_record(
     side: str,
     offset: Optional[int],
     jp: object,
-    en: object,
+    cn: object,
     speaker_en: object = "",
     body_en: object = "",
     part_lines: object = None,
 ) -> Optional[dict]:
-    if not isinstance(jp, str) or not isinstance(en, str):
+    if not isinstance(jp, str) or not isinstance(cn, str):
         return None
     record = {
         "file": file_name,
         "side": side,
         "offset": offset,
         "jp": jp,
-        "en": en,
+        "en": cn,
         "speaker_en": str(speaker_en or ""),
         "body_en": str(body_en or ""),
     }
@@ -92,7 +93,7 @@ def _iter_review_entries(review_path: Path) -> Iterable[dict]:
                 side="common",
                 offset=offset,
                 jp=item.get("jp"),
-                en=item.get("en"),
+                cn=item.get("en"),
                 speaker_en=item.get("speaker_en"),
                 body_en=item.get("body_en"),
                 part_lines=item.get("part_lines"),
@@ -105,7 +106,7 @@ def _iter_review_entries(review_path: Path) -> Iterable[dict]:
                 side=side,
                 offset=offset,
                 jp=item.get("jp"),
-                en=item.get("en"),
+                cn=item.get("en"),
                 speaker_en=item.get("speaker_en"),
                 body_en=item.get("body_en"),
                 part_lines=item.get("part_lines"),
@@ -119,7 +120,7 @@ def _iter_review_entries(review_path: Path) -> Iterable[dict]:
                 side=side_name,
                 offset=offset,
                 jp=item.get(f"{side_name}_jp", item.get(f"{side_name}_text")),
-                en=item.get(f"{side_name}_cn", item.get(f"{side_name}_english")),
+                cn=item.get(f"{side_name}_en", item.get(f"{side_name}_english")),
                 speaker_en=item.get(f"{side_name}_speaker_en"),
                 body_en=item.get(f"{side_name}_body_en"),
                 part_lines=item.get(f"{side_name}_part_lines", item.get("part_lines")),
@@ -250,10 +251,10 @@ def _translated_entries_by_file_side(
             for target, entry in _iter_cache_entries(json_path):
                 if target != target_cache:
                     continue
-                en = str(entry.get("en") or "")
+                cn = str(entry.get("en") or "")
                 speaker_en = str(entry.get("speaker_en") or "")
                 body_en = str(entry.get("body_en") or "")
-                if not (en or speaker_en or body_en):
+                if not (cn or speaker_en or body_en):
                     continue
                 key = (str(entry["file"]), str(entry["side"]))
                 grouped.setdefault(key, []).append(entry)
@@ -276,8 +277,8 @@ def _cache_entries_by_file_side(
         file_name = str(entry.get("file") or "")
         side = _normalize_side(entry.get("side"))
         jp = str(entry.get("jp") or "")
-        en = str(entry.get("en") or "")
-        if not file_name or side is None or not jp or not en:
+        cn = str(entry.get("en") or "")
+        if not file_name or side is None or not jp or not cn:
             continue
         if not any(Path(file_name).match(pattern) for pattern in patterns):
             continue
@@ -301,35 +302,35 @@ def _cache_structured_sources(
         file_name = str(entry.get("file") or "")
         side = _normalize_side(entry.get("side"))
         full_jp = str(entry.get("jp") or "")
-        full_cn = str(entry.get("en") or "")
-        if not file_name or side is None or not full_jp or not full_cn:
+        full_en = str(entry.get("en") or "")
+        if not file_name or side is None or not full_jp or not full_en:
             continue
         if not any(Path(file_name).match(pattern) for pattern in patterns):
             continue
-        grouped.setdefault((file_name, side), []).append((full_jp, full_cn))
+        grouped.setdefault((file_name, side), []).append((full_jp, full_en))
     return grouped
 
 
-def _project_unique_cn_slice(target_jp: str, sources: Sequence[Tuple[str, str]]) -> Optional[str]:
+def _project_unique_en_slice(target_jp: str, sources: Sequence[Tuple[str, str]]) -> Optional[str]:
     target_lines = target_jp.split("\n")
     candidates: set[str] = set()
-    for full_jp, full_cn in sources:
+    for full_jp, full_en in sources:
         source_lines = full_jp.split("\n")
-        cn_lines = full_cn.split("\n")
-        if len(source_lines) != len(cn_lines):
+        en_lines = full_en.split("\n")
+        if len(source_lines) != len(en_lines):
             continue
         if len(source_lines) < len(target_lines):
             continue
         for start in range(len(source_lines) - len(target_lines) + 1):
             if source_lines[start:start + len(target_lines)] != target_lines:
                 continue
-            candidates.add("\n".join(cn_lines[start:start + len(target_lines)]))
+            candidates.add("\n".join(en_lines[start:start + len(target_lines)]))
     if len(candidates) == 1:
         return next(iter(candidates))
     return None
 
 
-def _project_unique_structured_cn_slice(current_entry: dict, sources: Sequence[Tuple[str, str]]) -> Optional[str]:
+def _project_unique_structured_en_slice(current_entry: dict, sources: Sequence[Tuple[str, str]]) -> Optional[str]:
     speaker = str(current_entry.get("speaker") or "").strip()
     body_text = str(current_entry.get("body_text") or "")
     if not speaker or not body_text:
@@ -337,21 +338,21 @@ def _project_unique_structured_cn_slice(current_entry: dict, sources: Sequence[T
 
     body_lines = body_text.split("\n")
     candidates: set[str] = set()
-    for full_jp, full_cn in sources:
-        if full_jp == body_text and full_cn:
-            candidates.add(full_cn)
+    for full_jp, full_en in sources:
+        if full_jp == body_text and full_en:
+            candidates.add(full_en)
         source_lines = full_jp.split("\n")
-        cn_lines = full_cn.split("\n")
-        if len(source_lines) != len(cn_lines):
+        en_lines = full_en.split("\n")
+        if len(source_lines) != len(en_lines):
             continue
         if len(source_lines) < len(body_lines) + 1:
             continue
         if not source_lines or source_lines[0].strip() != speaker:
             continue
 
-        source_speaker_en = cn_lines[0]
+        source_speaker_en = en_lines[0]
         source_body_lines = source_lines[1:]
-        source_body_en_lines = cn_lines[1:]
+        source_body_en_lines = en_lines[1:]
         for start in range(len(source_body_lines) - len(body_lines) + 1):
             if source_body_lines[start:start + len(body_lines)] != body_lines:
                 continue
@@ -374,12 +375,12 @@ def _project_unique_structured_speaker_en(
 
     body_lines = body_text.split("\n") if body_text else []
     candidates: set[str] = set()
-    for full_jp, full_cn in sources:
-        if full_jp.strip() == speaker and full_cn:
-            candidates.add(full_cn.split("\n")[0])
+    for full_jp, full_en in sources:
+        if full_jp.strip() == speaker and full_en:
+            candidates.add(full_en.split("\n")[0])
         source_lines = full_jp.split("\n")
-        cn_lines = full_cn.split("\n")
-        if len(source_lines) != len(cn_lines):
+        en_lines = full_en.split("\n")
+        if len(source_lines) != len(en_lines):
             continue
         if not source_lines or source_lines[0].strip() != speaker:
             continue
@@ -391,8 +392,8 @@ def _project_unique_structured_speaker_en(
             )
             if not matched:
                 continue
-        if cn_lines[0]:
-            candidates.add(cn_lines[0])
+        if en_lines[0]:
+            candidates.add(en_lines[0])
     if len(candidates) == 1:
         return next(iter(candidates))
     return None
@@ -405,7 +406,7 @@ def _is_structured_cache_entry(entry: dict) -> bool:
     )
 
 
-def _compose_projected_cn(cache_entry: dict, speaker_en: str, body_en: str) -> str:
+def _compose_projected_en(cache_entry: dict, speaker_en: str, body_en: str) -> str:
     speaker_source = str(cache_entry.get("speaker_source") or "")
     if speaker_source == "inherited":
         return body_en
@@ -415,13 +416,13 @@ def _compose_projected_cn(cache_entry: dict, speaker_en: str, body_en: str) -> s
 
 
 def _project_source_entry_to_cache_shape(cache_entry: dict, source_entry: dict) -> dict:
-    source_cn = str(source_entry.get("en") or "")
+    source_en = str(source_entry.get("en") or "")
     source_speaker_en = str(source_entry.get("speaker_en") or "")
     source_body_en = str(source_entry.get("body_en") or "")
     source_part_lines = _normalize_part_lines(source_entry.get("part_lines"))
     if not _is_structured_cache_entry(cache_entry):
         projected = {
-            "en": source_cn,
+            "en": source_en,
             "speaker_en": source_speaker_en,
             "body_en": source_body_en,
         }
@@ -433,29 +434,29 @@ def _project_source_entry_to_cache_shape(cache_entry: dict, source_entry: dict) 
     body_text = str(cache_entry.get("body_text") or "")
     source_jp = str(source_entry.get("jp") or "")
     if not source_body_en:
-        source_body_en = _project_unique_structured_cn_slice(
+        source_body_en = _project_unique_structured_en_slice(
             cache_entry,
-            [(source_jp, source_cn)],
+            [(source_jp, source_en)],
         ) or ""
         if not source_body_en and source_jp == body_text:
-            source_body_en = source_cn
+            source_body_en = source_en
 
     if not source_speaker_en:
         source_jp_lines = source_jp.split("\n")
-        source_cn_lines = source_cn.split("\n")
+        source_en_lines = source_en.split("\n")
         if (
             speaker
             and source_jp_lines
-            and source_cn_lines
-            and len(source_jp_lines) == len(source_cn_lines)
+            and source_en_lines
+            and len(source_jp_lines) == len(source_en_lines)
             and source_jp_lines[0].strip() == speaker
         ):
-            source_speaker_en = source_cn_lines[0]
+            source_speaker_en = source_en_lines[0]
         else:
             source_speaker_en = str(cache_entry.get("speaker_en") or "")
 
     projected = {
-        "en": _compose_projected_cn(cache_entry, source_speaker_en, source_body_en),
+        "en": _compose_projected_en(cache_entry, source_speaker_en, source_body_en),
         "speaker_en": source_speaker_en,
         "body_en": source_body_en,
     }
@@ -477,10 +478,10 @@ def _structured_slices_from_entries(entries: Sequence[dict]) -> List[Tuple[str, 
         if not isinstance(entry, dict):
             continue
         jp = str(entry.get("jp") or "")
-        en = str(entry.get("en") or "")
-        if not jp or not en:
+        cn = str(entry.get("en") or "")
+        if not jp or not cn:
             continue
-        slices.append((jp, en))
+        slices.append((jp, cn))
     return slices
 
 
@@ -493,8 +494,8 @@ def _build_global_exact_source_index(
             if not isinstance(entry, dict):
                 continue
             jp = str(entry.get("jp") or "")
-            en = str(entry.get("en") or "")
-            if not jp or not en:
+            cn = str(entry.get("en") or "")
+            if not jp or not cn:
                 continue
             grouped.setdefault(jp, []).append(entry)
     return grouped
@@ -505,11 +506,11 @@ def _resolve_unique_exact_source_entry(entries: Sequence[dict]) -> Optional[dict
     for entry in entries:
         if not isinstance(entry, dict):
             continue
-        en = str(entry.get("en") or "")
-        if not en:
+        cn = str(entry.get("en") or "")
+        if not cn:
             continue
         key = (
-            en,
+            cn,
             str(entry.get("speaker_en") or ""),
             str(entry.get("body_en") or ""),
         )
@@ -526,7 +527,7 @@ def _normalize_cache_speaker_fields(cache_entries: Sequence[dict]) -> None:
     for entry in cache_entries:
         if not isinstance(entry, dict):
             continue
-        en = str(entry.get("en") or "")
+        cn = str(entry.get("en") or "")
         speaker_en = str(entry.get("speaker_en") or "")
         body_en = str(entry.get("body_en") or "")
         speaker_source = str(entry.get("speaker_source") or "")
@@ -535,15 +536,92 @@ def _normalize_cache_speaker_fields(cache_entries: Sequence[dict]) -> None:
 
         if speaker_source == "inherited":
             if body_en:
-                en = body_en
+                cn = body_en
         elif speaker_en:
-            en = speaker_en + ("\n" + body_en if body_en else "")
+            cn = speaker_en + ("\n" + body_en if body_en else "")
         elif body_en:
-            en = body_en
+            cn = body_en
 
-        entry["en"] = en
+        entry["en"] = cn
         entry["speaker_en"] = speaker_en
         entry["body_en"] = body_en
+
+
+def _prune_redundant_common_side_entries(cache_data: dict) -> int:
+    entries = cache_data.get("entries")
+    if not isinstance(entries, list):
+        return 0
+
+    base_candidates: Dict[Tuple[str, str], List[dict]] = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        if str(entry.get("category") or "") != "common":
+            continue
+        if _normalize_side(entry.get("side")) != "common":
+            continue
+        file_name = str(entry.get("file") or "")
+        jp = str(entry.get("jp") or "")
+        if not file_name or not jp:
+            continue
+        base_candidates.setdefault((file_name, jp), []).append(entry)
+
+    unique_base_payload: Dict[Tuple[str, str], Tuple[str, str, str, Optional[Tuple[str, ...]]]] = {}
+    for key, values in base_candidates.items():
+        payloads = {
+            (
+                str(value.get("en") or ""),
+                str(value.get("speaker_en") or ""),
+                str(value.get("body_en") or ""),
+                tuple(part_lines) if (part_lines := _normalize_part_lines(value.get("part_lines"))) is not None else None,
+            )
+            for value in values
+        }
+        if len(payloads) == 1:
+            unique_base_payload[key] = next(iter(payloads))
+
+    kept: List[dict] = []
+    pruned = 0
+    for entry in entries:
+        if not isinstance(entry, dict):
+            kept.append(entry)
+            continue
+        if str(entry.get("category") or "") != "common":
+            kept.append(entry)
+            continue
+        side = _normalize_side(entry.get("side"))
+        if side not in {"script", "scriptf"}:
+            kept.append(entry)
+            continue
+        entry_en = str(entry.get("en") or "")
+        entry_speaker_en = str(entry.get("speaker_en") or "")
+        entry_body_en = str(entry.get("body_en") or "")
+        entry_jp = str(entry.get("jp") or "")
+        if not entry_en and not entry_body_en:
+            pruned += 1
+            continue
+        if "\n" in entry_jp and entry_speaker_en and not entry_body_en and entry_en == entry_speaker_en:
+            pruned += 1
+            continue
+        base_payload = unique_base_payload.get((str(entry.get("file") or ""), str(entry.get("jp") or "")))
+        if base_payload is None:
+            kept.append(entry)
+            continue
+        side_part_lines = _normalize_part_lines(entry.get("part_lines"))
+        side_payload = (
+            str(entry.get("en") or ""),
+            str(entry.get("speaker_en") or ""),
+            str(entry.get("body_en") or ""),
+            tuple(side_part_lines) if side_part_lines is not None else None,
+        )
+        if side_payload == base_payload:
+            pruned += 1
+            continue
+        kept.append(entry)
+
+    if pruned:
+        cache_data["entries"] = kept
+    return pruned
 
 
 def sync_review_to_cache(
@@ -702,7 +780,7 @@ def sync_review_to_cache(
                 ]
             )
             apply_fn = _apply_review_to_cache_entry_fill_only if fill_only else _apply_review_to_cache_entry
-            if exact_variant_entry is not None and not structured_target:
+            if exact_variant_entry is not None:
                 slice_hits += 1
                 projected_source_entry = _project_source_entry_to_cache_shape(cache_entry, exact_variant_entry)
                 if apply_fn(cache_entry, projected_source_entry):
@@ -712,13 +790,21 @@ def sync_review_to_cache(
                 continue
 
             if structured_target:
-                projected_body_en = _project_unique_structured_cn_slice(current_entry, source_slices)
+                projected_body_en = _project_unique_structured_en_slice(current_entry, source_slices)
                 projected_speaker_en = _project_unique_structured_speaker_en(current_entry, source_slices)
                 current_speaker_en = str(cache_entry.get("speaker_en") or "")
                 current_body_en = str(cache_entry.get("body_en") or "")
                 resolved_speaker_en = projected_speaker_en or current_speaker_en
                 resolved_body_en = projected_body_en or current_body_en
+                body_text = str(current_entry.get("body_text") or "")
+                can_apply_structured_projection = bool(projected_body_en)
+                if not body_text.strip() and projected_speaker_en:
+                    can_apply_structured_projection = True
+                if current_body_en and projected_speaker_en:
+                    can_apply_structured_projection = True
                 if (
+                    can_apply_structured_projection
+                    and
                     (projected_speaker_en or projected_body_en)
                     and (
                         resolved_speaker_en != current_speaker_en
@@ -726,7 +812,7 @@ def sync_review_to_cache(
                     )
                 ):
                     projected_entry = {
-                        "en": _compose_projected_cn(
+                        "en": _compose_projected_en(
                             cache_entry,
                             resolved_speaker_en,
                             resolved_body_en,
@@ -741,22 +827,20 @@ def sync_review_to_cache(
                         slice_noop_matches += 1
                     continue
             else:
-                exact_cn = {
+                exact_en = {
                     str(source_entry.get("en") or "").strip()
                     for source_entry in variant_entries
                     if str(source_entry.get("jp") or "") == target_jp
                     and str(source_entry.get("en") or "").strip()
                 }
-                if len(exact_cn) == 1:
-                    candidates.add(next(iter(exact_cn)))
+                if len(exact_en) == 1:
+                    candidates.add(next(iter(exact_en)))
 
-                projected_cn = _project_unique_cn_slice(target_jp, source_slices)
-                if projected_cn:
-                    candidates.add(projected_cn)
+                projected_en = _project_unique_en_slice(target_jp, source_slices)
+                if projected_en:
+                    candidates.add(projected_en)
 
             if len(candidates) != 1:
-                if structured_target:
-                    continue
                 exact_source_entry = _resolve_unique_exact_source_entry(
                     global_exact_sources.get(target_jp, [])
                 )
@@ -777,13 +861,13 @@ def sync_review_to_cache(
                     _project_unique_structured_speaker_en(current_entry, source_slices)
                     or projected_speaker_en
                 )
-            projected_cn = _compose_projected_cn(
+            projected_en = _compose_projected_en(
                 cache_entry,
                 projected_speaker_en,
                 projected_body_en,
             )
             projected_entry = {
-                "en": projected_cn,
+                "en": projected_en,
                 "speaker_en": projected_speaker_en,
                 "body_en": projected_body_en,
             }
@@ -801,6 +885,7 @@ def sync_review_to_cache(
                 stale_source_entries += 1
 
     _normalize_cache_speaker_fields(cache_entries)
+    pruned_entries = _prune_redundant_common_side_entries(cache_data)
     cache_path.write_text(json.dumps(cache_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return {
         "exact_hits": exact_hits,
@@ -815,6 +900,7 @@ def sync_review_to_cache(
         "created_entries": created_entries,
         "stale_source_entries": stale_source_entries,
         "normalized_exact_variants": 0,
+        "pruned_redundant_common_side_entries": pruned_entries,
     }
 
 
@@ -835,7 +921,7 @@ def main() -> None:
         help="当前 translated 里要投影的目标缓存类型",
     )
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE_PATH)
-    parser.add_argument("--fill-only", action="store_true", help="只填充 cache 中仍为空的中文字段")
+    parser.add_argument("--fill-only", action="store_true", help="只填充 cache 中仍为空的英文字段")
     parser.add_argument(
         "--pattern",
         action="append",
@@ -868,6 +954,7 @@ def main() -> None:
         "created_entries",
         "stale_source_entries",
         "normalized_exact_variants",
+        "pruned_redundant_common_side_entries",
     ):
         print(f"  {key}: {report[key]}")
 

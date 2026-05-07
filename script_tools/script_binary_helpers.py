@@ -33,7 +33,7 @@ from fullwidth_ascii import normalize_visible_ascii, to_fullwidth_char
 SCRIPT_DIR = Path(__file__).parent
 TRANSLATED_DIR = SCRIPT_DIR / "translated"
 OUTPUT_DIR = SCRIPT_DIR / "output"
-RL_WINDOW_CACHE: Path | None = None
+RL_WINDOW_CACHE = SCRIPT_DIR / "windowed_rewrite_state" / "RL.mgp.json.cache.json"
 TBL_CANDIDATES = [
     SCRIPT_DIR.parent / "font_pipeline" / "final_game_f24_full.tbl",
     SCRIPT_DIR.parent / "font_pipeline" / "final_game_f24.tbl",
@@ -45,8 +45,7 @@ FALLBACK_TRANSLATION_DIRS = [
 ]
 ORIGINAL_BINARY_TBL_CANDIDATES = [
     SCRIPT_DIR.parent / "backup" / "Media" / "SysFont" / "sysfont.tbl",
-    SCRIPT_DIR.parent / "font_pipeline" / "_backup_pre_expand" / "sysfont.tbl",
-    SCRIPT_DIR.parent / "font_pipeline" / "sysfont.tbl",
+        SCRIPT_DIR.parent / "font_pipeline" / "sysfont.tbl",
 ]
 BACKUP_DIR = SCRIPT_DIR.parent / "backup" / "Media"
 INVALID_TRANSLATION_PREFIXES = (
@@ -88,7 +87,7 @@ ORIGINAL_GLYPH_BYTES = {
     "⊿": bytes.fromhex("8799"),
 }
 # MGP speaker name records referenced by speaker opcodes (07/08/09).
-# Maps Japanese name (cp932) → Chinese translation.
+# Maps Japanese name (cp932) → English translation.
 SPEAKER_NAME_TABLE: Dict[str, str] = {
     # Main characters (from translation_glossary.md)
     "ミランダ": "米兰达",
@@ -176,10 +175,10 @@ SPEAKER_NAME_TABLE: Dict[str, str] = {
 # Pre-compute raw bytes → JP/CN mappings for fast lookup during apply.
 _SPEAKER_RAW_TO_CN: Dict[bytes, str] = {}
 _SPEAKER_RAW_TO_JP: Dict[bytes, str] = {}
-for _jp, _cn in SPEAKER_NAME_TABLE.items():
+for _jp, _en in SPEAKER_NAME_TABLE.items():
     try:
         _raw = _jp.encode('cp932')
-        _SPEAKER_RAW_TO_CN[_raw] = _cn
+        _SPEAKER_RAW_TO_CN[_raw] = _en
         _SPEAKER_RAW_TO_JP[_raw] = _jp
     except UnicodeEncodeError:
         pass
@@ -273,7 +272,7 @@ def raise_writeback_failure(
     if japanese:
         lines.append(f"jp: {japanese}")
     if english:
-        lines.append(f"en: {english}")
+        lines.append(f"cn: {english}")
     if attempted_candidate and attempted_candidate != english:
         lines.append(f"attempted: {attempted_candidate}")
     raise WritebackFailure("\n".join(lines))
@@ -573,12 +572,12 @@ def load_generic_exact_translation_memory() -> Dict[str, str]:
     except Exception:
         cache = {}
 
-    for jp, en in cache.items():
+    for jp, cn in cache.items():
         jp_text = str(jp or "").strip()
-        cn_text = sanitize_translation_text(str(en or "")).strip()
-        if not jp_text or not cn_text or is_bad_translation_text(cn_text):
+        en_text = sanitize_translation_text(str(cn or "")).strip()
+        if not jp_text or not en_text or is_bad_translation_text(en_text):
             continue
-        memory.setdefault(jp_text, cn_text)
+        memory.setdefault(jp_text, en_text)
 
     _GENERIC_EXACT_TRANSLATION_MEMORY = memory
     return memory
@@ -590,12 +589,12 @@ def load_rl_exact_translation_memory() -> Dict[str, str]:
         return _RL_EXACT_TRANSLATION_MEMORY
 
     memory: Dict[str, str] = {}
-    for jp, en in RL_EXACT_SLOT_OVERRIDES.items():
+    for jp, cn in RL_EXACT_SLOT_OVERRIDES.items():
         jp_text = jp.strip()
-        cn_text = sanitize_translation_text(en).strip()
-        if not jp_text or not cn_text or is_bad_translation_text(cn_text):
+        en_text = sanitize_translation_text(cn).strip()
+        if not jp_text or not en_text or is_bad_translation_text(en_text):
             continue
-        memory.setdefault(jp_text, cn_text)
+        memory.setdefault(jp_text, en_text)
 
     _RL_EXACT_TRANSLATION_MEMORY = memory
     return memory
@@ -611,30 +610,30 @@ def load_rl_exact_group_translation_memory() -> List[Dict[str, object]]:
 
     def add_entry(
         jp_text: str,
-        cn_text: str,
+        en_text: str,
         *,
         speaker_en: str = "",
     ) -> None:
         jp_clean = sanitize_translation_text(jp_text)
-        cn_clean = sanitize_translation_text(cn_text)
+        en_clean = sanitize_translation_text(en_text)
         speaker_clean = sanitize_translation_text(speaker_en)
-        if not jp_clean or not cn_clean or is_bad_translation_text(cn_clean):
+        if not jp_clean or not en_clean or is_bad_translation_text(en_clean):
             return
-        key = (jp_clean, cn_clean, speaker_clean)
+        key = (jp_clean, en_clean, speaker_clean)
         if key in seen:
             return
         seen.add(key)
         entries.append({
             'jp_lines': jp_clean.split('\n'),
-            'cn_lines': cn_clean.split('\n'),
+            'en_lines': en_clean.split('\n'),
             'speaker_en': speaker_clean,
             'jp_text': jp_clean,
         })
 
-    for jp_text, cn_text in RL_EXACT_SLOT_OVERRIDES.items():
-        add_entry(jp_text, cn_text)
+    for jp_text, en_text in RL_EXACT_SLOT_OVERRIDES.items():
+        add_entry(jp_text, en_text)
 
-    if RL_WINDOW_CACHE is not None and RL_WINDOW_CACHE.exists():
+    if RL_WINDOW_CACHE.exists():
         try:
             cache_data = json.loads(RL_WINDOW_CACHE.read_text(encoding='utf-8'))
         except (OSError, json.JSONDecodeError):
@@ -644,9 +643,9 @@ def load_rl_exact_group_translation_memory() -> List[Dict[str, object]]:
             for jp_text, payload in raw_entries.items():
                 if not isinstance(payload, dict):
                     continue
-                cn_text = str(payload.get('en') or payload.get('text') or "")
+                en_text = str(payload.get('en') or payload.get('text') or "")
                 speaker_en = str(payload.get('speaker_en') or "")
-                add_entry(str(jp_text), cn_text, speaker_en=speaker_en)
+                add_entry(str(jp_text), en_text, speaker_en=speaker_en)
 
     entries.sort(
         key=lambda item: (
@@ -713,8 +712,8 @@ def patch_rl_scene_exact_groups(
                 continue
 
             record_indices, speaker_jp = matched_group
-            cn_lines = list(entry.get('cn_lines') or [])
-            if len(cn_lines) > len(record_indices):
+            en_lines = list(entry.get('en_lines') or [])
+            if len(en_lines) > len(record_indices):
                 continue
 
             speaker_en = ""
@@ -725,7 +724,7 @@ def patch_rl_scene_exact_groups(
 
             encoded_records: List[bytes] = []
             try:
-                material_lines = list(cn_lines)
+                material_lines = list(en_lines)
                 if speaker_en and material_lines:
                     material_lines[0] = f"{speaker_en}「{material_lines[0]}" if material_lines[0] else f"{speaker_en}「"
                     jp_text = '\n'.join(str(line) for line in (entry.get('jp_lines') or []))
@@ -784,12 +783,12 @@ def _insert_mid_speakers(
         if idx == 0 and has_line0_speaker:
             continue
         sp_jp = ms.get('speaker_jp', '')
-        sp_cn = SPEAKER_NAME_TABLE.get(sp_jp, sp_jp)
+        sp_en = SPEAKER_NAME_TABLE.get(sp_jp, sp_jp)
 
         if english:
-            cn_lines = english.split('\n')
-            cn_lines.insert(idx, sp_cn)
-            english = '\n'.join(cn_lines)
+            en_lines = english.split('\n')
+            en_lines.insert(idx, sp_en)
+            english = '\n'.join(en_lines)
 
         if jp_text:
             jp_lines = jp_text.split('\n')
@@ -2041,7 +2040,7 @@ def apply_translation_rl_entry_reflow(
     part_lines: Optional[List[object]] = None,
 ) -> Tuple[bool, str]:
     """
-    RL fallback: preserve the logical Chinese lines, but allow one line to span
+    RL fallback: preserve the logical English lines, but allow one line to span
     multiple original spans inside the same entry.
 
     This is for entries like:
@@ -2194,12 +2193,12 @@ def patch_rl_exact_untranslated_slots(
         if not jp_text:
             continue
 
-        cn_text = lookup_rl_exact_slot_translation(jp_text)
-        if not cn_text:
+        en_text = lookup_rl_exact_slot_translation(jp_text)
+        if not en_text:
             continue
 
         try:
-            encoded = encode_rl_exact_slot_text(cn_text, char_map)
+            encoded = encode_rl_exact_slot_text(en_text, char_map)
         except KeyError:
             continue
         if len(encoded) > (slot_end - slot_start):
@@ -3897,7 +3896,7 @@ def infer_hidden_mgp_page_groups(
 
     Some ordinary-MGP windows still have no explicit `marker_offset` metadata in
     active JSON even though the bytecode clearly contains fixed 5-byte `0x04`
-    blocks between consecutive visible text refs. When Chinese uses fewer lines
+    blocks between consecutive visible text refs. When English uses fewer lines
     than the original part count, those hidden separators keep advancing through
     padded empty records and produce long blank tails in game.
 
@@ -4348,7 +4347,7 @@ def apply_json_to_mgp(
                         if expanded_part_lines is None:
                             raise_writeback_failure(
                                 backup_path.name,
-                                "EVE条目缺少精确part_lines，当前中文行数不匹配精确页面布局",
+                                "EVE条目缺少精确part_lines，当前英文行数不匹配精确页面布局",
                                 offset=offset,
                                 japanese=original_text,
                                 english=english,
@@ -4506,11 +4505,11 @@ def apply_json_to_mgp(
             if local_idx in replacements:
                 continue
             raw = bytes(local_text['raw'])
-            cn_text = _SPEAKER_RAW_TO_CN.get(raw)
-            if cn_text is None:
+            en_text = _SPEAKER_RAW_TO_CN.get(raw)
+            if en_text is None:
                 continue
             try:
-                encoded = encode_writeback_text(cn_text, char_map)
+                encoded = encode_writeback_text(en_text, char_map)
             except KeyError:
                 continue
             if len(encoded) + 1 <= 0xFF:
@@ -4924,11 +4923,11 @@ def apply_json_to_rl_mgp(
                 jp_text = raw.decode('cp932')
             except (UnicodeDecodeError, ValueError):
                 continue
-            cn_text = RL_RECORD_LABEL_TRANSLATIONS.get(jp_text)
-            if cn_text is None:
+            en_text = RL_RECORD_LABEL_TRANSLATIONS.get(jp_text)
+            if en_text is None:
                 continue
             try:
-                encoded = encode_writeback_text(cn_text, char_map)
+                encoded = encode_writeback_text(en_text, char_map)
             except KeyError:
                 continue
             if len(encoded) + 1 <= 0xFF:
@@ -4940,11 +4939,11 @@ def apply_json_to_rl_mgp(
             if local_idx in replacements:
                 continue
             raw = bytes(local_text['raw'])
-            cn_text = _SPEAKER_RAW_TO_CN.get(raw)
-            if cn_text is None:
+            en_text = _SPEAKER_RAW_TO_CN.get(raw)
+            if en_text is None:
                 continue
             try:
-                encoded = encode_writeback_text(cn_text, char_map)
+                encoded = encode_writeback_text(en_text, char_map)
             except KeyError:
                 continue
             if len(encoded) + 1 <= 0xFF:
@@ -6070,10 +6069,10 @@ def normalize_rl_linebreak_text(
     width: int = RL_STREAM_LINE_WIDTH,
 ) -> str:
     """
-    Repack explicit RL line breaks into natural Chinese lines.
+    Repack explicit RL line breaks into natural English lines.
 
     This is deterministic post-processing, not translation. It exists because
-    old RL JSON often keeps Japanese-style manual breaks even when the Chinese
+    old RL JSON often keeps Japanese-style manual breaks even when the English
     sentence fits naturally on fewer lines.
     """
     if not text or "\n" not in text:
@@ -6112,7 +6111,7 @@ def collapse_rl_repeated_speaker_lines(
 
     Keeping the second `妈妈「` is garbage on screen. Track the active speaker
     across the run and strip repeated prefixes; later compaction/reflow will
-    merge the resulting natural Chinese fragments.
+    merge the resulting natural English fragments.
     """
     collapsed: List[List[Tuple[str, object]]] = []
     active_speaker = ""

@@ -21,7 +21,7 @@ from rts_scripts_common import (
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT_DIR = SCRIPT_DIR.parent
 BACKUP_INPUT = ROOT_DIR / "backup" / "Media" / "RTS" / "Scripts" / "RTSScript.bin"
-TRANSLATED_INPUT = SCRIPT_DIR / "sources" / "rts_messages.json"
+TRANSLATED_INPUT = SCRIPT_DIR / "translated_rts" / "rts_messages.json"
 OUTPUT_PATH = SCRIPT_DIR / "output" / "RTS" / "Scripts" / "RTSScript.bin"
 LIVE_PATH = ROOT_DIR / "Media" / "RTS" / "Scripts" / "RTSScript.bin"
 TBL_CANDIDATES = [
@@ -64,20 +64,20 @@ def apply_menu_translations(
     pairs: list[tuple[bytes, bytes]] = []
     for entry in menu_strings:
         jp_text = str(entry.get("text") or "")
-        cn_text = str(entry.get("english") or "")
-        if not jp_text or not cn_text:
+        en_text = str(entry.get("english") or "")
+        if not jp_text or not en_text:
             continue
         jp_bytes = b'"' + jp_text.encode("cp932") + b'"'
-        cn_bytes = b'"' + encode_visible_text(cn_text, char_map) + b'"'
-        pairs.append((jp_bytes, cn_bytes))
+        en_bytes = b'"' + encode_visible_text(en_text, char_map) + b'"'
+        pairs.append((jp_bytes, en_bytes))
 
     pairs.sort(key=lambda p: -len(p[0]))
 
     result = decoded
     changed = 0
-    for jp_bytes, cn_bytes in pairs:
+    for jp_bytes, en_bytes in pairs:
         if jp_bytes in result:
-            result = result.replace(jp_bytes, cn_bytes)
+            result = result.replace(jp_bytes, en_bytes)
             changed += 1
 
     return result, changed

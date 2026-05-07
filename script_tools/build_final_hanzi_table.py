@@ -15,7 +15,7 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 FONT_DIR = SCRIPT_DIR.parent / "font_pipeline"
 
-FREQ_TXT = SCRIPT_DIR / "data" / "hanzi_frequency.txt"
+FREQ_TXT = SCRIPT_DIR / "hanzi_frequency.txt"
 
 OUT_CSV = FONT_DIR / "final_game_hanzi_table.csv"
 OUT_TXT = FONT_DIR / "final_game_hanzi.txt"

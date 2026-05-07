@@ -12,7 +12,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT_DIR = SCRIPT_DIR.parent
 DEFAULT_INPUT = ROOT_DIR / "backup" / "Media" / "RTS" / "Scripts" / "RTSScript.bin"
 DEFAULT_EXTRACTED_DIR = SCRIPT_DIR / "extracted_rts"
-DEFAULT_TRANSLATED_PATH = SCRIPT_DIR / "sources" / "rts_messages.json"
+DEFAULT_TRANSLATED_DIR = SCRIPT_DIR / "translated_rts"
 DEFAULT_REPORT = ROOT_DIR / "rts_script_investigation.md"
 
 
@@ -174,17 +174,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Extract visible RTS Message(...) text from RTSScript.bin")
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="Path to baseline RTSScript.bin")
     parser.add_argument("--extracted-dir", type=Path, default=DEFAULT_EXTRACTED_DIR, help="Directory for extracted JSON")
-    parser.add_argument("--translated", type=Path, default=DEFAULT_TRANSLATED_PATH, help="Editable translated JSON path")
+    parser.add_argument("--translated-dir", type=Path, default=DEFAULT_TRANSLATED_DIR, help="Directory for editable translated JSON")
     parser.add_argument("--report", type=Path, default=DEFAULT_REPORT, help="Markdown report path")
     args = parser.parse_args()
 
     extracted = build_index(args.input)
 
     args.extracted_dir.mkdir(parents=True, exist_ok=True)
-    args.translated.parent.mkdir(parents=True, exist_ok=True)
+    args.translated_dir.mkdir(parents=True, exist_ok=True)
 
     extracted_path = args.extracted_dir / "rts_messages.json"
-    translated_path = args.translated
+    translated_path = args.translated_dir / "rts_messages.json"
 
     existing_translated: dict[str, Any] | None = None
     if translated_path.exists():
